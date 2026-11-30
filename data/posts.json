@@ -2,202 +2,6 @@
  "alerted": {},
  "last_successful_crawl": "2026-11-17T13:31:19+00:00",
  "posts": {
-  "t3_1wv1ns8": {
-   "author": "Commercial-Sir-6639",
-   "author_url": "https://www.reddit.com/user/Commercial-Sir-6639",
-   "comments": null,
-   "created_utc": 1790866688,
-   "domain": "",
-   "excerpt": "",
-   "external_url": "/r/OntRealEstateInvestor/comments/1wurxtl/closing_escrow_tomorrow_on_sf_bay_area_duplex/",
-   "first_seen": "2026-10-01T19:34:14+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "escrow",
-    "duplex",
-    "rental property"
-   ],
-   "id": "t3_1wv1ns8",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-18T14:37:36+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1wv1ns8/closing_escrow_tomorrow_on_sf_bay_area_duplex/",
-   "relevance": 14,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "duplex",
-      "rental property"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "escrow"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "Closing Escrow tomorrow on SF Bay Area Duplex Rental property owned since 1975",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1wv6013": {
-   "author": "_TurboHome",
-   "author_url": "https://www.reddit.com/user/_TurboHome",
-   "comments": null,
-   "created_utc": 1790876515,
-   "domain": "reddit.com",
-   "excerpt": "Good morning! You may have seen one of my data analysis posts this summer. I’m a CM at a brokerage startup and I’ve been working on a series of simple data analysis posts to (hopefully) help homebuyers and sellers get a more accurate read on local comps. Trying to keep this short & sweet while keeping the visuals informative. Detailed...",
-   "external_url": "https://www.reddit.com/gallery/1wv6013",
-   "first_seen": "2026-10-01T19:34:14+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "under asking",
-    "days on market",
-    "mls",
-    "comps",
-    "sfh",
-    "berkeley",
-    "east bay",
-    "palo alto",
-    "cupertino",
-    "san jose",
-    "the peninsula",
-    "Inner Sunset"
-   ],
-   "id": "t3_1wv6013",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-19T01:21:01+00:00",
-   "neighborhoods": [
-    "Inner Sunset"
-   ],
-   "out_of_area": [
-    "berkeley",
-    "cupertino",
-    "east bay",
-    "north bay",
-    "palo alto",
-    "san jose",
-    "south bay",
-    "the peninsula"
-   ],
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1wv6013/summer_2026_market_data_analysis_bay_area_price/",
-   "relevance": 15,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "comps",
-      "sfh"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Inner Sunset"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    },
-    "out_of_area": {
-     "count": 8,
-     "hits": [
-      "berkeley",
-      "east bay",
-      "palo alto",
-      "cupertino",
-      "san jose",
-      "the peninsula",
-      "south bay",
-      "north bay"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "transaction": {
-     "count": 3,
-     "hits": [
-      "under asking",
-      "days on market",
-      "mls"
-     ],
-     "label": "Transaction mechanics",
-     "points": 10.5
-    }
-   },
-   "title": "Summer 2026 Market Data Analysis: Bay Area price growth year over year",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1wv83bn": {
-   "author": "SFChronicle",
-   "author_url": "https://www.reddit.com/user/SFChronicle",
-   "comments": null,
-   "created_utc": 1790881258,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php/?utm_source=reddit",
-   "first_seen": "2026-10-01T19:32:25+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1wv83bn",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-03T23:53:58+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1wv83bn/troubled_sf_housing_nonprofit_is_shutting_down/",
-   "relevance": 13,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1wvjqiv": {
    "author": "RateEagle",
    "author_url": "https://www.reddit.com/user/RateEagle",
@@ -11967,66 +11771,6 @@
     "old.reddit.com": "HTTP 403",
     "teamhowe-reddit-watch.teamhowe.workers.dev": "HTTP 403"
    },
-   "considered": 380,
-   "duration_seconds": 193.0,
-   "fetch_log": [
-    "HTTP 403 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F%3Flimit%3D100",
-    "HTTP 403 https://old.reddit.com/r/sanfrancisco/new/?limit=100",
-    "HTTP 403 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fsearch%2F%3Fq%3Dsubreddit%253Asanfrancisco%2Bhome%2Bprices%26sort%3Dnew%26t%3Dmonth%26restrict_sr%3Don",
-    "SKIPPING teamhowe-reddit-watch.teamhowe.workers.dev for the rest of this run (403 refused 2 times)",
-    "HTTP 403 https://old.reddit.com/search/?q=subreddit%3Asanfrancisco+home+prices&sort=new&t=month&restrict_sr=on",
-    "SKIPPING old.reddit.com for the rest of this run (403 refused 2 times)",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "rate-limit wait budget spent; giving up on this request, next run will pick it up"
-   ],
-   "fetched": 411,
-   "finished_at": "2026-11-17T03:58:13+00:00",
-   "healthy": true,
-   "hot": 8,
-   "kept": 48,
-   "last_successful_crawl": "2026-11-17T03:58:13+00:00",
-   "leads": 7,
-   "new": 4,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 120.0,
-   "rate_limited": 6,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "SouthBay"
-   ],
-   "subreddits_ok": 5,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "sweeps_this_run": [
-    "home prices",
-    "first time home buyer",
-    "condo",
-    "tenants in common"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 411
-   }
-  },
-  {
-   "blocked_hosts": {
-    "old.reddit.com": "HTTP 403",
-    "teamhowe-reddit-watch.teamhowe.workers.dev": "HTTP 403"
-   },
    "considered": 480,
    "duration_seconds": 200.7,
    "fetch_log": [
@@ -14467,9 +14211,72 @@
     "pullpush": 0,
     "rss": 0
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 0,
+   "duration_seconds": 388.2,
+   "fetch_log": [
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
+    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
+   ],
+   "fetched": 0,
+   "finished_at": "2026-11-30T23:31:24+00:00",
+   "healthy": false,
+   "hot": 0,
+   "kept": 0,
+   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
+   "leads": 0,
+   "new": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 3,
+   "rate_limit_wait_seconds": 40.0,
+   "rate_limited": 2,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "marincounty",
+    "SouthBay"
+   ],
+   "subreddits_ok": 0,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "marincounty",
+    "SouthBay"
+   ],
+   "sweeps_this_run": [
+    "property tax",
+    "hoa",
+    "should i buy",
+    "rent vs buy"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 11,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 15,
  "version": 1
 }
