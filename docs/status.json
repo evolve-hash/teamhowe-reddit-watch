@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:31:24+00:00",
+ "generated_at": "2026-12-01T16:13:25+00:00",
  "last_run": {
   "subreddits_ok": 0,
   "subreddits_failed": [
@@ -7,8 +7,8 @@
    "AskSF",
    "SFBayHousing",
    "BayAreaRealEstate",
-   "marincounty",
-   "SouthBay"
+   "RealEstate",
+   "FirstTimeHomeBuyer"
   ],
   "fetched": 0,
   "considered": 0,
@@ -23,23 +23,23 @@
    "pullpush": 0
   },
   "sweeps_this_run": [
-   "property tax",
-   "hoa",
-   "should i buy",
-   "rent vs buy"
+   "escrow",
+   "down payment",
+   "realtor",
+   "real estate agent"
   ],
   "subreddits_this_run": [
    "sanfrancisco",
    "AskSF",
    "SFBayHousing",
    "BayAreaRealEstate",
-   "marincounty",
-   "SouthBay"
+   "RealEstate",
+   "FirstTimeHomeBuyer"
   ],
   "subreddits_configured": 12,
-  "pruned": 3,
-  "duration_seconds": 388.2,
-  "finished_at": "2026-11-30T23:31:24+00:00",
+  "pruned": 2,
+  "duration_seconds": 388.7,
+  "finished_at": "2026-12-01T16:13:25+00:00",
   "blocked_hosts": {},
   "rate_limited": 2,
   "rate_limit_wait_seconds": 40.0,
@@ -53,11 +53,11 @@
    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-   "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
+   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+   "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
+   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
+   "HTTP 429 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100",
+   "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
   ],
   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
   "healthy": false,
