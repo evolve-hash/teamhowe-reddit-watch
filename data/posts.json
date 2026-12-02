@@ -2,289 +2,6 @@
  "alerted": {},
  "last_successful_crawl": "2026-11-17T13:31:19+00:00",
  "posts": {
-  "t3_1wvyzo8": {
-   "author": "txhenry",
-   "author_url": "https://www.reddit.com/user/txhenry",
-   "comments": null,
-   "created_utc": 1790960243,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/bayarea/article/homerise-close-22453605.php",
-   "first_seen": "2026-10-03T02:02:13+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1wvyzo8",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-04T17:38:23+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1wvyzo8/troubled_sf_housing_nonprofit_is_shutting_down/",
-   "relevance": 13,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Troubled S.F. housing nonprofit is shutting down amid investigation into deaths, financial dysfunction",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1ww0z3d": {
-   "author": "sfgate",
-   "author_url": "https://www.reddit.com/user/sfgate",
-   "comments": null,
-   "created_utc": 1790964939,
-   "domain": "sfgate.com",
-   "excerpt": "",
-   "external_url": "https://www.sfgate.com/49ers/article/49ers-owner-jed-york-suspension-22444350.php",
-   "first_seen": "2026-10-03T02:02:13+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "sfgate.com",
-    "$500k"
-   ],
-   "id": "t3_1ww0z3d",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-04T17:38:23+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1ww0z3d/nfl_finally_punishes_jed_york_49ers_owner_gets/",
-   "relevance": 12,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfgate.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$500k"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "NFL finally punishes Jed York: 49ers owner gets $500K fine, 6-game suspension",
-   "unplaced": true,
-   "verdict": "watch"
-  },
-  "t3_1ww8w54": {
-   "author": "DrRealBug",
-   "author_url": "https://www.reddit.com/user/DrRealBug",
-   "comments": null,
-   "created_utc": 1790985137,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Everything below is grouped by neighborhood, better-known areas first, and sorted most expensive first inside each one, so you can jump straight to your own pocket of the map. This weekend there are 122 open houses across 46 San Francisco neighborhoods. Asking prices run from $0.55M in Outer Mission to $8.00M in Pacific Heights , and the...",
-   "external_url": "",
-   "first_seen": "2026-10-03T02:00:44+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "real estate",
-    "renovation",
-    "$0.55m",
-    "800 square feet",
-    "santa rosa",
-    "Bernal Heights",
-    "Noe Valley",
-    "Parkside",
-    "Hayes Valley",
-    "Eureka Valley / Dolores Heights",
-    "Excelsior"
-   ],
-   "id": "t3_1ww8w54",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-20T00:23:26+00:00",
-   "neighborhoods": [
-    "Bernal Heights",
-    "Noe Valley",
-    "Parkside",
-    "Hayes Valley",
-    "Eureka Valley / Dolores Heights",
-    "Excelsior",
-    "Lake Street",
-    "Miraloma Park",
-    "Outer Sunset",
-    "Glen Park",
-    "Inner Richmond",
-    "Duboce Triangle",
-    "Outer Richmond",
-    "Sunnyside",
-    "Central Richmond",
-    "Inner Parkside",
-    "Midtown Terrace",
-    "Portola",
-    "Central Sunset",
-    "Ingleside",
-    "Outer Mission",
-    "Outer Parkside",
-    "Golden Gate Heights",
-    "Mission Terrace",
-    "Russian Hill",
-    "Potrero Hill",
-    "Pacific Heights",
-    "Ingleside Heights",
-    "Nob Hill",
-    "Cole Valley",
-    "Cow Hollow",
-    "Haight Ashbury",
-    "Crocker Amazon",
-    "Diamond Heights",
-    "Merced Heights",
-    "Westwood Highlands",
-    "SoMa",
-    "St. Francis Wood",
-    "North Beach",
-    "Twin Peaks"
-   ],
-   "out_of_area": [
-    "santa rosa"
-   ],
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ww8w54/open_houses_oct_34_san_francisco_cow_hollow/",
-   "relevance": 14,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "real estate",
-      "renovation"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "neighborhoods": {
-     "count": 40,
-     "hits": [
-      "Bernal Heights",
-      "Noe Valley",
-      "Parkside",
-      "Hayes Valley",
-      "Eureka Valley / Dolores Heights",
-      "Excelsior",
-      "Lake Street",
-      "Miraloma Park"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 6.0
-    },
-    "out_of_area": {
-     "count": 1,
-     "hits": [
-      "santa rosa"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$0.55m",
-      "800 square feet"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    }
-   },
-   "title": "Open Houses Oct 3-4: San Francisco: Cow Hollow, Marina, Nob Hill, Noe Valley, Castro / Eureka Valley",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1wwb96r": {
-   "author": "Okbro24",
-   "author_url": "https://www.reddit.com/user/Okbro24",
-   "comments": null,
-   "created_utc": 1790992406,
-   "domain": "self.sanfrancisco",
-   "excerpt": "What if the SF/California halves the property tax for anyone who owns the newly built property for the next 15-20 years until it exchanges hands. Not rebuilds, not renovation just mint new builds and first owners. Condos/SFH/Multifamily doesn't matter what kind of new build. Most likely it will be condo owners who benefit the most sine...",
-   "external_url": "",
-   "first_seen": "2026-10-03T01:58:54+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "property tax",
-    "housing",
-    "housing supply",
-    "sfh",
-    "housing crisis",
-    "renovation",
-    "prop 13"
-   ],
-   "id": "t3_1wwb96r",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-05T07:04:04+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1wwb96r/voter_friendly_way_to_get_more_housing_supply/",
-   "relevance": 20,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "market": {
-     "count": 6,
-     "hits": [
-      "property tax",
-      "housing",
-      "housing supply",
-      "sfh",
-      "housing crisis",
-      "renovation"
-     ],
-     "label": "Market talk",
-     "points": 12.0
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "prop 13"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    }
-   },
-   "title": "Voter friendly way to get more housing supply",
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1wwob4a": {
    "author": "Specific_Ear2264",
    "author_url": "https://www.reddit.com/user/Specific_Ear2264",
@@ -11642,76 +11359,6 @@
     "teamhowe-reddit-watch.teamhowe.workers.dev": "HTTP 403"
    },
    "considered": 0,
-   "duration_seconds": 290.3,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 403 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fsearch%2F%3Fq%3Dsubreddit%253Abayarea%2Brent%2Bvs%2Bbuy%26sort%3Dnew%26t%3Dmonth%26restrict_sr%3Don",
-    "HTTP 403 https://old.reddit.com/search/?q=subreddit%3Abayarea+rent+vs+buy&sort=new&t=month&restrict_sr=on",
-    "HTTP 403 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fsearch%2F%3Fq%3Dsubreddit%253Abayarea%2Bescrow%26sort%3Dnew%26t%3Dmonth%26restrict_sr%3Don",
-    "SKIPPING teamhowe-reddit-watch.teamhowe.workers.dev for the rest of this run (403 refused 2 times)",
-    "HTTP 403 https://old.reddit.com/search/?q=subreddit%3Abayarea+escrow&sort=new&t=month&restrict_sr=on",
-    "SKIPPING old.reddit.com for the rest of this run (403 refused 2 times)",
-    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-17T22:29:40+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 6,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "sweeps_this_run": [
-    "hoa",
-    "should i buy",
-    "rent vs buy",
-    "escrow"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
-  {
-   "blocked_hosts": {
-    "old.reddit.com": "HTTP 403",
-    "teamhowe-reddit-watch.teamhowe.workers.dev": "HTTP 403"
-   },
-   "considered": 0,
    "duration_seconds": 198.1,
    "fetch_log": [
     "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
@@ -14147,9 +13794,71 @@
     "pullpush": 0,
     "rss": 0
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 0,
+   "duration_seconds": 422.3,
+   "fetch_log": [
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
+   ],
+   "fetched": 0,
+   "finished_at": "2026-12-02T14:00:28+00:00",
+   "healthy": false,
+   "hot": 0,
+   "kept": 0,
+   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
+   "leads": 0,
+   "new": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 4,
+   "rate_limit_wait_seconds": 20.0,
+   "rate_limited": 1,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "bayarea",
+    "sanfranciscohousing"
+   ],
+   "subreddits_ok": 0,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "bayarea",
+    "sanfranciscohousing"
+   ],
+   "sweeps_this_run": [
+    "buying a house",
+    "selling my house",
+    "home prices",
+    "first time home buyer"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 2,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 6,
  "version": 1
 }
