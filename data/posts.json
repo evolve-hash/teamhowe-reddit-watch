@@ -2,209 +2,6 @@
  "alerted": {},
  "last_successful_crawl": "2026-11-17T13:31:19+00:00",
  "posts": {
-  "t3_1x04h51": {
-   "author": "_TurboHome",
-   "author_url": "https://www.reddit.com/user/_TurboHome",
-   "comments": null,
-   "created_utc": 1791398165,
-   "domain": "reddit.com",
-   "excerpt": "Hi folks, wanted to crosspost this writeup to share this info with a wider audience. For context: I’m a CM at a brokerage startup and I’ve been working on a series of simple data analysis posts to (hopefully) help homebuyers and sellers get a more accurate read on local comps. This content is meant to strictly educational/informative,...",
-   "external_url": "https://www.reddit.com/gallery/1x04h51",
-   "first_seen": "2026-10-08T16:33:06+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "under asking",
-    "days on market",
-    "mls",
-    "real estate",
-    "comps",
-    "sfh",
-    "berkeley",
-    "east bay",
-    "palo alto",
-    "cupertino",
-    "san jose",
-    "the peninsula"
-   ],
-   "id": "t3_1x04h51",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-09T16:16:30+00:00",
-   "neighborhoods": [
-    "Inner Sunset"
-   ],
-   "out_of_area": [
-    "berkeley",
-    "cupertino",
-    "east bay",
-    "north bay",
-    "palo alto",
-    "san jose",
-    "south bay",
-    "the peninsula"
-   ],
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1x04h51/summer_2026_real_estate_price_growth_medians_year/",
-   "relevance": 16,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "market": {
-     "count": 3,
-     "hits": [
-      "real estate",
-      "comps",
-      "sfh"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Inner Sunset"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    },
-    "out_of_area": {
-     "count": 8,
-     "hits": [
-      "berkeley",
-      "east bay",
-      "palo alto",
-      "cupertino",
-      "san jose",
-      "the peninsula",
-      "south bay",
-      "north bay"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "transaction": {
-     "count": 3,
-     "hits": [
-      "under asking",
-      "days on market",
-      "mls"
-     ],
-     "label": "Transaction mechanics",
-     "points": 10.5
-    }
-   },
-   "title": "Summer 2026 real estate price growth medians year over year",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x06213": {
-   "author": "Joy-Attitude5974",
-   "author_url": "https://www.reddit.com/user/Joy-Attitude5974",
-   "comments": null,
-   "created_utc": 1791402010,
-   "domain": "self.AskSF",
-   "excerpt": "Two people are planning to move to San Francisco from abroad for 1-2 years to conduct academic research at UCSF. We would appreciate locals' perspectives on budgeting and housing. Budget: We are currently planning for a total net budget of USD 120,000 per year for two people, covering housing, groceries, and other day-to-day expenses....",
-   "external_url": "",
-   "first_seen": "2026-10-07T22:00:14+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "moving to sf",
-    "move to san francisco",
-    "housing"
-   ],
-   "id": "t3_1x06213",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-12T17:57:16+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1x06213/moving_to_sf_for_12_years_for_academic_research/",
-   "relevance": 16,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "AskSF",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "relocation": {
-     "count": 2,
-     "hits": [
-      "moving to sf",
-      "move to san francisco"
-     ],
-     "label": "Moving to the area",
-     "points": 10.0
-    }
-   },
-   "title": "Moving to SF for 1-2 years for academic research: budget and housing advice",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x09wqk": {
-   "author": "Helena7x7",
-   "author_url": "https://www.reddit.com/user/Helena7x7",
-   "comments": null,
-   "created_utc": 1791410965,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Interesting San Francisco Chronicle piece by Kathleen Pender on whether mortgage rates above 7% will cool San Francisco’s housing market. Higher rates certainly affect financed buyers, but the luxury segment continues to be shaped by cash buyers, limited inventory and accumulated wealth. San Francisco’s buyer pool is also broader than...",
-   "external_url": "",
-   "first_seen": "2026-10-08T01:58:40+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "real estate",
-    "housing market",
-    "mortgage rates",
-    "housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1x09wqk",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-24T05:57:32+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x09wqk/will_surging_mortgage_rates_cool_san_franciscos/",
-   "relevance": 18,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 4,
-     "hits": [
-      "real estate",
-      "housing market",
-      "mortgage rates",
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 10.5
-    }
-   },
-   "title": "Will surging mortgage rates cool San Francisco’s real estate boom?",
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x0e9x0": {
    "author": "knockdowncenter",
    "author_url": "https://www.reddit.com/user/knockdowncenter",
@@ -10708,68 +10505,6 @@
   {
    "blocked_hosts": {},
    "considered": 0,
-   "duration_seconds": 374.4,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-21T02:22:44+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "sweeps_this_run": [
-    "real estate agent",
-    "buying a house",
-    "selling my house",
-    "home prices"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
-  {
-   "blocked_hosts": {},
-   "considered": 0,
    "duration_seconds": 284.4,
    "fetch_log": [
     "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
@@ -13204,9 +12939,71 @@
     "pullpush": 0,
     "rss": 0
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 0,
+   "duration_seconds": 326.4,
+   "fetch_log": [
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
+   ],
+   "fetched": 0,
+   "finished_at": "2026-12-06T23:28:45+00:00",
+   "healthy": false,
+   "hot": 0,
+   "kept": 0,
+   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
+   "leads": 0,
+   "new": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 3,
+   "rate_limit_wait_seconds": 20.0,
+   "rate_limited": 1,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "marincounty",
+    "SouthBay"
+   ],
+   "subreddits_ok": 0,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "marincounty",
+    "SouthBay"
+   ],
+   "sweeps_this_run": [
+    "mortgage",
+    "open house",
+    "housing market",
+    "property tax"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 8,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 12,
  "version": 1
 }
