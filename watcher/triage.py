@@ -56,7 +56,18 @@ _AGENT_SEEK_RE = re.compile(
 _ROUNDUP_RE = re.compile(r"^\s*(?:open houses?\b|\[oc\]|weekly (?:market|open house))", re.I)
 
 
-def triage(record, config):
+def load_reviews(path):
+    """Claude's reviews (data/ai_reviews.json), written by a scheduled Claude task."""
+    try:
+        import json
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+        return data.get("reviews", data) if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def triage(record, config, reviews=None):
     """Set record['verdict'], record['is_lead'] and record['triage'] in place."""
     rules = config.get("triage") or {}
     max_age = float(rules.get("reply_max_age_days", 5))
@@ -102,6 +113,22 @@ def triage(record, config):
     record["triage"] = reasons
     record["owner_leasing"] = owner and not reasons
     record["city_unknown"] = city_unknown and not reasons
+
+    # Claude's read of the thread, when there is one, has the last word: it
+    # read the post the way Sherri would, which no keyword list can.
+    review = (reviews or {}).get(record.get("id"))
+    record["review"] = None
+    if isinstance(review, dict) and "worth_reply" in review:
+        record["review"] = {"worth_reply": bool(review.get("worth_reply")),
+                            "kind": review.get("kind") or "",
+                            "why": review.get("why") or ""}
+        if review.get("worth_reply") and created and \
+                (time.time() - created) / 86400.0 <= max_age:
+            record["verdict"] = "hot"
+            record["is_lead"] = review.get("kind") in ("buyer", "seller", "owner")
+        else:
+            record["verdict"] = "watch" if record.get("verdict") == "hot" else record.get("verdict")
+            record["is_lead"] = False
     return record
 
 

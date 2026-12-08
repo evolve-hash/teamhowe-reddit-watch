@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 
 from . import transports
 from .scoring import Scorer, classify
-from .triage import triage
+from .triage import triage, load_reviews
 
 
 def run(config, keywords, store, verbose=True, neighborhoods=None):
@@ -42,6 +42,8 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
     # rotate a couple at a time. Core coverage stays at the schedule interval,
     # the long tail comes round every hour or so, and no run gets throttled.
     subreddit_plan = _plan_subreddits(config, store, crawler)
+    reviews = load_reviews(os.path.join(os.path.dirname(store.path) if hasattr(store, "path") else "data",
+                                        "ai_reviews.json"))
 
     # Safari mode. Since reddit switched off RSS (17 Nov 2026) the crawl reads a
     # snapshot a signed-in Safari on the Mac just took (local/safari_run.sh).
@@ -86,6 +88,7 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
         "subreddits_configured": len(config.get("subreddits", [])),
     }
     new_records = []
+    bodies = {}
 
     if verbose:
         print("Crawling {} of {} subreddit(s) this run...".format(
@@ -194,12 +197,13 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
                 verdict = "watch"
 
             record = _record(post, result, verdict, name)
+            bodies[record["id"]] = (post.get("body") or "").strip()
             record["unplaced"] = unplaced
             # The keyword verdict is the base; triage below decides what is
             # really worth a reply. Clear stale copies so the new base sticks.
             record["base_verdict"] = verdict
             record["base_is_lead"] = bool(result["is_lead"])
-            triage(record, config)
+            triage(record, config, reviews)
             saved = store.upsert(record)
             stats["kept"] += 1
             if saved.get("is_new"):
@@ -209,13 +213,15 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
     # Re-run triage over everything stored: a thread that was worth a reply
     # yesterday can be too old or too crowded today.
     for stored in store.posts():
-        triage(stored, config)
+        triage(stored, config, reviews)
     fresh_ids = {r["id"] for r in new_records}
     new_records = [r for r in new_records if r.get("verdict") == "hot" or r.get("is_lead")]
     stats["hot"] = sum(1 for r in store.posts() if r.get("verdict") == "hot")
     stats["leads"] = sum(1 for r in store.posts() if r.get("is_lead"))
     stats["new_worth_reply"] = len([i for i in fresh_ids
                                     if (store.get(i) or {}).get("verdict") == "hot"])
+
+    _write_review_queue(store, reviews, bodies, config)
 
     removed = store.prune(config.get("dashboard", {}).get("history_days", 60))
     stats["pruned"] = removed
@@ -297,3 +303,35 @@ def _excerpt(body, limit=340):
         return ""
     text = " ".join(body.split())
     return text if len(text) <= limit else text[:limit].rsplit(" ", 1)[0] + "..."
+
+
+def _write_review_queue(store, reviews, bodies, config):
+    """
+    data/review_queue.json: recent candidate threads Claude has not reviewed
+    yet. A scheduled Claude task reads it, reads each thread like Sherri would,
+    and writes data/ai_reviews.json, which triage() then treats as final.
+    """
+    import json
+    max_age = float((config.get("triage") or {}).get("reply_max_age_days", 10))
+    floor = config.get("thresholds", {}).get("include_score", 11)
+    now = time.time()
+    queue = []
+    for record in store.posts():
+        created = record.get("created_utc") or 0
+        if not created or (now - created) / 86400.0 > max_age:
+            continue
+        if record.get("id") in reviews or (record.get("relevance") or 0) < floor:
+            continue
+        body = bodies.get(record["id"]) or record.get("excerpt") or ""
+        queue.append({
+            "id": record["id"], "subreddit": record.get("subreddit"),
+            "title": record.get("title"), "body": body[:3000],
+            "permalink": record.get("permalink"), "comments": record.get("comments"),
+            "age_days": round((now - created) / 86400.0, 1),
+            "rule_verdict": record.get("verdict"), "rule_reasons": record.get("triage") or [],
+            "neighborhoods": record.get("neighborhoods") or [],
+        })
+    path = os.path.join(os.path.dirname(store.path), "review_queue.json")
+    with open(path, "w", encoding="utf-8") as handle:
+        json.dump({"generated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
+                   "items": queue}, handle, indent=1, ensure_ascii=False)

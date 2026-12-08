@@ -448,6 +448,9 @@ html[data-theme="dark"] #chart .bar{fill:#f4f4f2}
 .badge.lead{background:#fff;color:#211f1f;border:1px solid #211f1f}
 .badge.new{background:rgba(0,0,0,.05);color:var(--ink);border-color:rgba(0,0,0,.1)}
 .badge.quiet{background:#fff;color:#211f1f;border:1px dashed #211f1f}
+.review-note{margin:14px 0 0;padding:12px 16px;border-radius:16px;background:rgba(0,0,0,.04);font-size:14px;line-height:1.55;max-width:78ch}
+.review-note b{display:block;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+html[data-theme="dark"] .review-note{background:rgba(255,255,255,.06)}
 .badge.reason{background:transparent;color:var(--muted);border:1px solid #d6d6d3;opacity:1}
 .chip{border-radius:999px;padding:5px 11px;background:rgba(255,255,255,.7);border:1px solid #e2e2e0}
 .excerpt{font-weight:400;color:var(--ink-soft);font-size:15px}
@@ -863,6 +866,8 @@ __STALE_BANNER__
         '<h3><a href="' + esc(p.permalink) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a></h3>" +
         '<div class="meta">' + meta.join("") + "</div>" +
         (p.excerpt ? '<p class="excerpt">' + esc(p.excerpt) + "</p>" : "") +
+        (p.review && p.review.why ? '<p class="review-note"><b>' + (p.review.worth_reply ? "Why reply" : "Why not") +
+          '</b>' + esc(p.review.why) + "</p>" : "") +
         (chips ? '<div class="chips">' + chips + "</div>" : "") +
         '<div class="actions">' + actions + "</div>" +
       "</div></article>";
@@ -1136,6 +1141,7 @@ def build(config, store, out_path):
             "triage": record.get("triage") or [],
             "owner_leasing": bool(record.get("owner_leasing")),
             "city_unknown": bool(record.get("city_unknown")),
+            "review": record.get("review"),
         })
 
     daily = _daily_series(records, chart_days)

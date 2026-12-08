@@ -1,0 +1,78 @@
+{
+ "reviewed_by": "Claude",
+ "updated_at": "2026-12-08T17:19:38+00:00",
+ "reviews": {
+  "t3_1y8nhwo": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Renter looking for a 1BR or studio under $3,000. Not a buyer, seller or owner.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1y8wiyc": {
+   "worth_reply": true,
+   "kind": "buyer",
+   "why": "Ready to buy and asking how to choose a buyer's agent, with an employer-assisted loan. City not stated; a short, useful answer on how to interview agents fits Sherri well.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1y9hvgg": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "A complaint about short-term rentals in one Albany building. Outside San Francisco.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1ya5ejb": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "National market commentary about Blackstone. Nobody here is buying or selling in San Francisco.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1ya87wp": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "A landlord advertising a rental unit to tenants. Not a client situation for Team Howe.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1ycun12": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Another agent's weekly open house roundup. Competitor content, no question to answer.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1yd70bd": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Kitchen renovation quotes, no city and no buying or selling decision.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1ydujix": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Price drop on an unnamed listing outside San Francisco by the look of it; curiosity, not a decision.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1yeqw7x": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News on cutting the San Francisco transfer tax. Not a client, but a good topic for an expert comment from Sherri.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1yf6i7e": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Housing policy article with nearly 200 comments. Too crowded and not a client question.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1yf961b": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Statewide cost-of-living article, not San Francisco specific, already crowded.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1yg10fx": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Opinion piece on San Francisco housing policy. Not a client question.",
+   "reviewed_at": "2026-12-08T17:19:38+00:00"
+  }
+ }
+}
