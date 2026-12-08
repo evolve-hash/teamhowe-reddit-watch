@@ -46,6 +46,13 @@ _BUYER_RE = re.compile(
     r"\b(?:buy|buying|purchase|purchasing|down payment|mortgage|pre-?approv\w*|first[- ]time (?:home ?)?buyer)\b",
     re.I)
 
+# Someone asking how to find an agent is worth Sherri's eyes even in a Bay-wide
+# subreddit that never names the city: she can tell from the thread.
+_AGENT_SEEK_RE = re.compile(
+    r"\b(?:find|finding|looking for|need|choose|choosing|pick|picking|recommend\w*|interview\w*)\s+"
+    r"(?:a |an |the |my |our )?(?:good |right |great |solid )?"
+    r"(?:buyer'?s?'? |listing |seller'?s?'? |real estate )?(?:agent|realtor)s?\b", re.I)
+
 _ROUNDUP_RE = re.compile(r"^\s*(?:open houses?\b|\[oc\]|weekly (?:market|open house))", re.I)
 
 
@@ -63,9 +70,14 @@ def triage(record, config):
     reasons = []
     owner = bool(_OWNER_RE.search(text))
 
+    agent_seek = bool(_AGENT_SEEK_RE.search(text))
+    city_unknown = False
     if record.get("unplaced") or record.get("out_of_area"):
         if not (record.get("neighborhoods") or []):
-            reasons.append("Not clearly San Francisco")
+            if agent_seek and not record.get("out_of_area"):
+                city_unknown = True
+            else:
+                reasons.append("Not clearly San Francisco")
     created = record.get("created_utc") or 0
     if created and (time.time() - created) / 86400.0 > max_age:
         reasons.append("Older than {:g} days".format(max_age))
@@ -84,11 +96,12 @@ def triage(record, config):
         record["is_lead"] = False
     else:
         record["verdict"] = base
-        record["is_lead"] = base_lead or owner
-        if owner:
+        record["is_lead"] = base_lead or owner or agent_seek
+        if owner or agent_seek:
             record["verdict"] = "hot"
     record["triage"] = reasons
     record["owner_leasing"] = owner and not reasons
+    record["city_unknown"] = city_unknown and not reasons
     return record
 
 
