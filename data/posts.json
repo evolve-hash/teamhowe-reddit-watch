@@ -1,143 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-08T18:52:45+00:00",
+ "last_successful_crawl": "2026-12-08T20:07:24+00:00",
  "posts": {
-  "t3_1x1u813": {
-   "author": "DrRealBug",
-   "author_url": "https://www.reddit.com/user/DrRealBug",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791573292,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Everything below is grouped by neighborhood, better-known areas first, and sorted most expensive first inside each one, so you can jump straight to your own pocket of the map. This weekend there are 110 open houses across 45 San Francisco neighborhoods. Asking prices run from $0.79M in Excelsior to $7.00M in North Beach , and the homes...",
-   "external_url": "",
-   "first_seen": "2026-10-09T20:58:51+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "real estate",
-    "renovation",
-    "$0.79m",
-    "800 square feet",
-    "san bruno",
-    "san jose",
-    "Bernal Heights",
-    "Noe Valley",
-    "Parkside",
-    "Lower Pacific Heights",
-    "Eureka Valley / Dolores Heights",
-    "Excelsior"
-   ],
-   "id": "t3_1x1u813",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-25T19:40:10+00:00",
-   "neighborhoods": [
-    "Bernal Heights",
-    "Noe Valley",
-    "Parkside",
-    "Lower Pacific Heights",
-    "Eureka Valley / Dolores Heights",
-    "Excelsior",
-    "Lake Street",
-    "Miraloma Park",
-    "Outer Sunset",
-    "Glen Park",
-    "Inner Richmond",
-    "Outer Richmond",
-    "Sunnyside",
-    "Central Richmond",
-    "Inner Parkside",
-    "Midtown Terrace",
-    "Portola",
-    "Central Sunset",
-    "Ingleside",
-    "Outer Mission",
-    "Outer Parkside",
-    "Golden Gate Heights",
-    "Forest Hill",
-    "Potrero Hill",
-    "Pacific Heights",
-    "Corona Heights",
-    "Ingleside Heights",
-    "Nob Hill",
-    "Cow Hollow",
-    "Haight Ashbury",
-    "Crocker Amazon",
-    "Diamond Heights",
-    "Merced Heights",
-    "Little Hollywood",
-    "Mt. Davidson Manor",
-    "Clarendon Heights",
-    "North Beach",
-    "Twin Peaks"
-   ],
-   "out_of_area": [
-    "san bruno",
-    "san jose"
-   ],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x1u813/open_houses_oct_1011_san_francisco_cow_hollow_noe/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "real estate",
-      "renovation"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "neighborhoods": {
-     "count": 38,
-     "hits": [
-      "Bernal Heights",
-      "Noe Valley",
-      "Parkside",
-      "Lower Pacific Heights",
-      "Eureka Valley / Dolores Heights",
-      "Excelsior",
-      "Lake Street",
-      "Miraloma Park"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 6.0
-    },
-    "out_of_area": {
-     "count": 2,
-     "hits": [
-      "san bruno",
-      "san jose"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$0.79m",
-      "800 square feet"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    }
-   },
-   "title": "Open Houses Oct 10-11: San Francisco: Cow Hollow, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Potrero Hill",
-   "triage": [
-    "Older than 10 days",
-    "Roundup or data post"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x1xo6o": {
    "author": "lakemischief",
    "author_url": "https://www.reddit.com/user/lakemischief",
@@ -11571,7 +11435,7 @@
    "id": "t3_1y3zgq2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:31+00:00",
+   "last_seen": "2026-12-08T20:07:12+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11628,7 +11492,7 @@
    "id": "t3_1y47726",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:31+00:00",
+   "last_seen": "2026-12-08T20:07:12+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11680,7 +11544,7 @@
    "id": "t3_1y53n1j",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:30+00:00",
+   "last_seen": "2026-12-08T20:07:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11748,7 +11612,7 @@
    "id": "t3_1y59710",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:30+00:00",
+   "last_seen": "2026-12-08T20:07:11+00:00",
    "neighborhoods": [
     "Inner Mission",
     "Mission Bay"
@@ -11820,7 +11684,7 @@
    "id": "t3_1y5ge9y",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:30+00:00",
+   "last_seen": "2026-12-08T20:07:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11881,7 +11745,7 @@
    "id": "t3_1y5r8z8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:30+00:00",
+   "last_seen": "2026-12-08T20:07:11+00:00",
    "neighborhoods": [
     "Sunnyside"
    ],
@@ -11960,7 +11824,7 @@
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:29+00:00",
+   "last_seen": "2026-12-08T20:07:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12042,7 +11906,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:37+00:00",
+   "last_seen": "2026-12-08T20:07:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12119,7 +11983,7 @@
    "id": "t3_1y6fssr",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:29+00:00",
+   "last_seen": "2026-12-08T20:07:10+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12206,7 +12070,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:22+00:00",
+   "last_seen": "2026-12-08T20:07:06+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -12280,7 +12144,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:22+00:00",
+   "last_seen": "2026-12-08T20:07:05+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12359,7 +12223,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:28+00:00",
+   "last_seen": "2026-12-08T20:07:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12413,7 +12277,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:28+00:00",
+   "last_seen": "2026-12-08T20:07:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12485,7 +12349,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:36+00:00",
+   "last_seen": "2026-12-08T20:07:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12550,7 +12414,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:21+00:00",
+   "last_seen": "2026-12-08T20:07:05+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -12644,7 +12508,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:27+00:00",
+   "last_seen": "2026-12-08T20:07:08+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12750,7 +12614,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:26+00:00",
+   "last_seen": "2026-12-08T20:07:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12811,7 +12675,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:26+00:00",
+   "last_seen": "2026-12-08T20:07:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12872,7 +12736,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:25+00:00",
+   "last_seen": "2026-12-08T20:07:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12917,7 +12781,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 199,
+   "comments": 201,
    "created_utc": 1796658510,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12933,7 +12797,7 @@
    "id": "t3_1yf6i7e",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:06+00:00",
+   "last_seen": "2026-12-08T20:06:57+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12944,7 +12808,7 @@
     "why": "Housing policy article with nearly 200 comments. Too crowded and not a client question.",
     "worth_reply": false
    },
-   "score": 204,
+   "score": 205,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12979,7 +12843,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 190,
+   "comments": 195,
    "created_utc": 1796664694,
    "domain": "sfgate.com",
    "excerpt": "",
@@ -12995,7 +12859,7 @@
    "id": "t3_1yf961b",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:17+00:00",
+   "last_seen": "2026-12-08T20:07:03+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -13006,7 +12870,7 @@
     "why": "Statewide cost-of-living article, not San Francisco specific, already crowded.",
     "worth_reply": false
    },
-   "score": 194,
+   "score": 196,
    "sources": "safari",
    "subreddit": "bayarea",
    "tiers": {
@@ -13042,7 +12906,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 49,
+   "comments": 68,
    "created_utc": 1796746149,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -13058,7 +12922,7 @@
    "id": "t3_1yg10fx",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T18:52:05+00:00",
+   "last_seen": "2026-12-08T20:06:55+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -13069,7 +12933,7 @@
     "why": "Opinion piece on San Francisco housing policy. Not a client question.",
     "worth_reply": false
    },
-   "score": 25,
+   "score": 26,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -13092,6 +12956,7 @@
    },
    "title": "San Francisco is sabotaging its own comeback. The BUILD Act will help fix that",
    "triage": [
+    "50+ comments already",
     "News or article link"
    ],
    "unplaced": false,
@@ -13103,7 +12968,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 2,
+   "comments": 16,
    "created_utc": 1796754736,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "The Bay Area is quite a unique real estate market, with its own culture, strategies, and processes. Those countless pages of disclosure packages can be overwhelming sometimes, right? But beyond the paperwork, what's something about buying a home here that you wish you had known beforehand? Maybe pricing, insurance, the actual costs of...",
@@ -13122,15 +12987,15 @@
    ],
    "id": "t3_1yg4mjm",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T18:52:25+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T20:07:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yg4mjm/what_do_you_wish_you_had_known_before_buying_your/",
    "relevance": 28,
    "review": null,
-   "score": 3,
+   "score": 6,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -13164,68 +13029,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 422.3,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-25T23:44:27+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "sweeps_this_run": [
-    "condo",
-    "tenants in common",
-    "mortgage",
-    "open house"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15555,9 +15358,62 @@
     "rss": 0,
     "safari": 666
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 458,
+   "duration_seconds": 29.5,
+   "fetch_log": [],
+   "fetched": 542,
+   "finished_at": "2026-12-08T20:07:24+00:00",
+   "healthy": true,
+   "hot": 1,
+   "kept": 23,
+   "last_successful_crawl": "2026-12-08T20:07:24+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 1,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "should i buy",
+    "rent vs buy",
+    "escrow",
+    "down payment"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 542
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 13,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 0,
  "version": 1
 }
