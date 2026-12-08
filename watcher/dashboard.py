@@ -704,9 +704,13 @@ __STALE_BANNER__
     if (!rows.length){
       list.innerHTML = '<div class="empty"><strong>' +
         (state.review ? "Nothing dismissed yet."
-                      : "Nothing matches those filters.") + "</strong>" +
+         : (state.view === "hot" && !state.q && !state.sub)
+           ? "Nothing worth a reply right now."
+           : "Nothing matches those filters.") + "</strong>" +
         (state.review ? "Use \u201cNot relevant\u201d on a thread and it will stop appearing here."
-                      : "Try widening the time range, or switch to Everything.") + "</div>";
+         : (state.view === "hot" && !state.q && !state.sub)
+           ? "Reddit is checked every hour. Only recent San Francisco threads where someone is deciding to buy, sell or rent out a home show up here. Everything else is under Everything."
+           : "Try widening the time range, or switch to Everything.") + "</div>";
     } else {
       list.innerHTML = rows.map(card).join("");
     }
@@ -839,6 +843,9 @@ __STALE_BANNER__
     state.range = 9999;
     document.getElementById("range").value = "9999";
     if (posts.filter(matches).length) return;
+    // An empty "Worth a reply" is an answer, not a problem: say so instead of
+    // silently switching to Everything and showing the noise.
+    if (state.view === "hot") return;
     state.view = "all";
     Array.prototype.forEach.call(document.querySelectorAll(".seg button"), function(btn){
       btn.setAttribute("aria-pressed", btn.getAttribute("data-view") === "all" ? "true" : "false");
