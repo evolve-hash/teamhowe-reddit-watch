@@ -365,9 +365,11 @@ body{background:#f5f5f3}
 h1,h2,h3{letter-spacing:-.005em}
 
 /* hero */
-.hero{position:relative;color:#fff;display:flex;flex-direction:column;min-height:min(760px,92vh);
-  background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.36) 36%,rgba(0,0,0,.48) 68%,rgba(0,0,0,.86) 100%),
-  url("https://cdn.openhomesphotography.com/uploads/39-hartford-street.1f0b2ca7-9ba9-6fd0-881d-02ffd8b76bfd/manualBatchUploads/p2k.1f0b2ca7-9bec-64de-abaf-02ffd8b76bfd/pictures/web/39-hartford-street.85896.p2k.013.a.web.jpg") center/cover no-repeat #1a1a1a}
+.hero{position:relative;color:#fff;display:flex;flex-direction:column;min-height:min(640px,86vh);
+  /* No photo: a quiet dark gradient, with soft light so the glass has depth. */
+  background:radial-gradient(900px 520px at 15% 10%,rgba(255,255,255,.14) 0%,transparent 65%),
+    radial-gradient(800px 560px at 90% 85%,rgba(255,255,255,.10) 0%,transparent 70%),
+    linear-gradient(180deg,#1c1c1c 0%,#121212 100%)}
 .topbar{display:flex;align-items:center;gap:20px;width:min(1280px,calc(100% - 40px));margin:20px auto 0;padding:12px 14px 12px 22px;
   border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));
   -webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);

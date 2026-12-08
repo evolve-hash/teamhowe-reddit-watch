@@ -2,7 +2,7 @@
  "_comment": "Team Howe Reddit Watch - main settings. Everything here is safe to edit by hand.",
  "site": {
   "title": "Reddit Watch",
-  "subtitle": "San Francisco real estate conversations, as they happen",
+  "subtitle": "Every hour, Reddit Watch reads twelve San Francisco and Bay Area communities and keeps the threads where someone is deciding to buy, sell or rent out a home.",
   "public_url": "https://evolve-hash.github.io/teamhowe-reddit-watch",
   "repo_url": "https://github.com/evolve-hash/teamhowe-reddit-watch",
   "timezone": "America/Los_Angeles",
