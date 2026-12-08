@@ -648,6 +648,10 @@ __STALE_BANNER__
     var badges = [];
     if (p.verdict === "hot") badges.push('<span class="badge hot">&#9873; Worth a reply</span>');
     if (p.is_lead) badges.push('<span class="badge lead">&#9679; Possible client</span>');
+    if (p.owner_leasing) badges.push('<span class="badge lead">Owner thinking of renting out</span>');
+    (p.triage || []).forEach(function(reason){
+      badges.push('<span class="badge" style="opacity:.7">' + esc(reason) + '</span>');
+    });
     if (p.fresh) badges.push('<span class="badge new">New</span>');
     (p.places || []).slice(0,3).forEach(function(place){
       badges.push('<span class="badge new">' + esc(place) + '</span>');
@@ -948,6 +952,8 @@ def build(config, store, out_path):
             "also_in": record.get("also_in") or [],
             "places": record.get("neighborhoods") or [],
             "elsewhere": record.get("out_of_area") or [],
+            "triage": record.get("triage") or [],
+            "owner_leasing": bool(record.get("owner_leasing")),
         })
 
     daily = _daily_series(records, chart_days)

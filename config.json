@@ -182,5 +182,10 @@
   "sherri howe",
   "team howe"
  ],
- "_sf_proof_note": "Terms that prove a thread is about San Francisco even when the city is never named. Kept deliberately narrow: rent control, ADU and Prop 13 are NOT here because they are statewide, and putting them here would rescue out-of-area threads."
+ "_sf_proof_note": "Terms that prove a thread is about San Francisco even when the city is never named. Kept deliberately narrow: rent control, ADU and Prop 13 are NOT here because they are statewide, and putting them here would rescue out-of-area threads.",
+ "triage": {
+  "_note": "A thread that trips any rule stays under Everything with the reason shown, but is never Worth a reply. Owners thinking of renting out a home are lifted (Team Howe does leasing); renters looking for an apartment are not.",
+  "reply_max_age_days": 5,
+  "crowded_comments": 50
+ }
 }

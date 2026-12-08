@@ -1,10 +1,12 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-08T16:22:48+00:00",
+ "last_successful_crawl": "2026-12-08T16:35:12+00:00",
  "posts": {
   "t3_1x1u813": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791573292,
    "domain": "self.BayAreaRealEstate",
@@ -76,6 +78,7 @@
     "san bruno",
     "san jose"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x1u813/open_houses_oct_1011_san_francisco_cow_hollow_noe/",
    "relevance": 14,
    "score": null,
@@ -126,12 +129,18 @@
     }
    },
    "title": "Open Houses Oct 10-11: San Francisco: Cow Hollow, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Potrero Hill",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x1xo6o": {
    "author": "lakemischief",
    "author_url": "https://www.reddit.com/user/lakemischief",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791581630,
    "domain": "self.FirstTimeHomeBuyer",
@@ -151,6 +160,7 @@
    "last_seen": "2026-10-13T07:46:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1x1xo6o/another_am_i_crazy_post/",
    "relevance": 11,
    "score": null,
@@ -175,12 +185,17 @@
     }
    },
    "title": "Another Am I Crazy? post",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x1ypjr": {
    "author": "DeckSniper",
    "author_url": "https://www.reddit.com/user/DeckSniper",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791584330,
    "domain": "self.BayAreaRealEstate",
@@ -200,6 +215,7 @@
    "last_seen": "2026-10-26T13:16:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x1ypjr/i_read_22_bay_area_inspection_reports_front_to/",
    "relevance": 12,
    "score": null,
@@ -224,12 +240,18 @@
     }
    },
    "title": "I read 22 Bay Area inspection reports front to back. Turns out ~32 \"problems\" is just normal in",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x20hgc": {
    "author": "FootballGloomy3635",
    "author_url": "https://www.reddit.com/user/FootballGloomy3635",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791589239,
    "domain": "self.BayAreaRealEstate",
@@ -250,6 +272,7 @@
    "last_seen": "2026-10-26T19:23:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x20hgc/house_disclosures/",
    "relevance": 23,
    "score": null,
@@ -275,12 +298,18 @@
     }
    },
    "title": "House Disclosures",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x21f5i": {
    "author": "coolguymcbignuts",
    "author_url": "https://www.reddit.com/user/coolguymcbignuts",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791591895,
    "domain": "sfchronicle.com",
@@ -302,6 +331,7 @@
    "last_seen": "2026-10-13T00:41:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x21f5i/a_public_bank_could_be_key_to_fixing_san/",
    "relevance": 16,
    "score": null,
@@ -328,12 +358,18 @@
     }
    },
    "title": "A public bank could be key to fixing San Francisco’s affordable housing crisis",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x2361s": {
    "author": "SF_Surf",
    "author_url": "https://www.reddit.com/user/SF_Surf",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791597185,
    "domain": "self.BayAreaRealEstate",
@@ -353,6 +389,7 @@
    "last_seen": "2026-10-26T19:23:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x2361s/oof_not_sure_on_this_renovation/",
    "relevance": 13,
    "score": null,
@@ -377,12 +414,17 @@
     }
    },
    "title": "Oof not sure on this renovation",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x265tq": {
    "author": "Latter-Foot-8790",
    "author_url": "https://www.reddit.com/user/Latter-Foot-8790",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791606934,
    "domain": "self.BayAreaRealEstate",
@@ -408,6 +450,7 @@
     "Central Sunset"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x265tq/this_realtorflipper_is_delulu/",
    "relevance": 22,
    "score": null,
@@ -449,12 +492,17 @@
     }
    },
    "title": "This realtor/Flipper is delulu",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x26m0t": {
    "author": "1234aviiva4321",
    "author_url": "https://www.reddit.com/user/1234aviiva4321",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791608466,
    "domain": "missionlocal.org",
@@ -474,6 +522,7 @@
    "last_seen": "2026-10-13T16:00:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x26m0t/after_6_years_and_37_million_historic_mission/",
    "relevance": 12,
    "score": null,
@@ -498,12 +547,18 @@
     }
    },
    "title": "After 6 years and $37 million, historic Mission Branch Library to reopen",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x2thkk": {
    "author": "SitaBird",
    "author_url": "https://www.reddit.com/user/SitaBird",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1791675944,
    "domain": "self.RealEstate",
@@ -518,13 +573,14 @@
     "Lakeside"
    ],
    "id": "t3_1x2thkk",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-30T01:03:25+00:00",
    "neighborhoods": [
     "Lakeside"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/RealEstate/comments/1x2thkk/the_dream_house_at_the_right_price_with_one_catch/",
    "relevance": 15,
    "score": null,
@@ -549,12 +605,17 @@
     }
    },
    "title": "The dream house at the right price… with one catch: an in-ground pool. Would you buy it?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x2vwgo": {
    "author": "Upset-Cheetah9052",
    "author_url": "https://www.reddit.com/user/Upset-Cheetah9052",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1791683284,
    "domain": "self.BayAreaRealEstate",
@@ -571,11 +632,12 @@
     "$3m"
    ],
    "id": "t3_1x2vwgo",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-27T10:38:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x2vwgo/property_tax_decline_in_value/",
    "relevance": 26,
    "score": null,
@@ -609,12 +671,17 @@
     }
    },
    "title": "Property Tax Decline in Value",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x3i266": {
    "author": "gamescan",
    "author_url": "https://www.reddit.com/user/gamescan",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1791749165,
    "domain": "self.BayAreaRealEstate",
@@ -636,11 +703,12 @@
     "dbi"
    ],
    "id": "t3_1x3i266",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-27T16:42:21+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x3i266/what_if_any_obligation_does_a_realtor_have_when/",
    "relevance": 41,
    "score": null,
@@ -686,12 +754,17 @@
     }
    },
    "title": "What (if any) obligation does a Realtor have when listing a property w/illegal work?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x3vgbr": {
    "author": "Scary_Percentage1294",
    "author_url": "https://www.reddit.com/user/Scary_Percentage1294",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1791789988,
    "domain": "self.sanfrancisco",
@@ -705,11 +778,12 @@
     "should i buy"
    ],
    "id": "t3_1x3vgbr",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-14T20:42:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x3vgbr/how_to_order_driverless_taxis_in_sf_as_an_european/",
    "relevance": 14,
    "score": null,
@@ -726,12 +800,17 @@
     }
    },
    "title": "how to order driverless taxis in SF as an European ?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x4fvuv": {
    "author": "larryinthesky",
    "author_url": "https://www.reddit.com/user/larryinthesky",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791843983,
    "domain": "self.sanfrancisco",
@@ -751,6 +830,7 @@
    "last_seen": "2026-10-15T15:02:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x4fvuv/what_can_sf_learn_from_nyc_on_housing/",
    "relevance": 14,
    "score": null,
@@ -775,12 +855,17 @@
     }
    },
    "title": "What can SF learn from NYC on housing?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x4wjnp": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791897859,
    "domain": "sfgate.com",
@@ -803,6 +888,7 @@
     "Sea Cliff"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x4wjnp/jack_dorseys_14year_renovation_is_far_from_the/",
    "relevance": 14,
    "score": null,
@@ -835,12 +921,18 @@
     }
    },
    "title": "Jack Dorsey's 14-year renovation is far from the only construction project in SF's ultrawealthy Sea Cliff. At least 24 homes on one street have filed permits since 2025.",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x564n2": {
    "author": "mindlace",
    "author_url": "https://www.reddit.com/user/mindlace",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791919465,
    "domain": "i.redd.it",
@@ -860,6 +952,7 @@
    "last_seen": "2026-10-16T12:26:41+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x564n2/sf_housing_simulator/",
    "relevance": 14,
    "score": null,
@@ -884,12 +977,17 @@
     }
    },
    "title": "SF housing simulator",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x58y9p": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791926026,
    "domain": "self.BayAreaRealEstate",
@@ -914,6 +1012,7 @@
     "Noe Valley"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x58y9p/san_francisco_does_anyone_actually_question_the/",
    "relevance": 22,
    "score": null,
@@ -955,12 +1054,17 @@
     }
    },
    "title": "San Francisco - Does anyone actually question the CMA their agent gives them?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x5c18r": {
    "author": "AndrewUnicorn",
    "author_url": "https://www.reddit.com/user/AndrewUnicorn",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791934066,
    "domain": "self.bayarea",
@@ -1001,6 +1105,7 @@
     "oakland",
     "palo alto"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1x5c18r/5_days_in_the_bay_area_im_considering_it_as_a/",
    "relevance": 17,
    "score": null,
@@ -1049,12 +1154,17 @@
     }
    },
    "title": "5 days in the Bay Area. I’m considering it as a place to live",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x5hcy5": {
    "author": "Remarkable_Host6827",
    "author_url": "https://www.reddit.com/user/Remarkable_Host6827",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791949969,
    "domain": "sfchronicle.com",
@@ -1075,6 +1185,7 @@
    "last_seen": "2026-10-16T23:36:59+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x5hcy5/mayor_daniel_lurie_touted_a_key_housing_reform/",
    "relevance": 14,
    "score": null,
@@ -1100,12 +1211,18 @@
     }
    },
    "title": "Mayor Daniel Lurie touted a key housing reform. Critics say it changes almost nothing (pseudo single stair reform)",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x5hvo6": {
    "author": "HolidayBird26",
    "author_url": "https://www.reddit.com/user/HolidayBird26",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791951693,
    "domain": "self.BayAreaRealEstate",
@@ -1124,6 +1241,7 @@
    "last_seen": "2026-10-28T16:07:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x5hvo6/home_insurance_recommendations/",
    "relevance": 14,
    "score": null,
@@ -1140,12 +1258,18 @@
     }
    },
    "title": "Home insurance recommendations?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x5ll8w": {
    "author": "CapableMinute6913",
    "author_url": "https://www.reddit.com/user/CapableMinute6913",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791965565,
    "domain": "self.BayAreaRealEstate",
@@ -1167,6 +1291,7 @@
    "last_seen": "2026-10-29T01:00:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x5ll8w/sfusd_votes_to_overhaul_current_lottery_system/",
    "relevance": 22,
    "score": null,
@@ -1200,12 +1325,17 @@
     }
    },
    "title": "SFUSD votes to overhaul current lottery system starting in 2028",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x5uf0i": {
    "author": "HolidayBird26",
    "author_url": "https://www.reddit.com/user/HolidayBird26",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1791992091,
    "domain": "self.bayarea",
@@ -1224,6 +1354,7 @@
    "last_seen": "2026-10-16T17:27:58+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1x5uf0i/home_insurance_recommendations_in_bayarea/",
    "relevance": 14,
    "score": null,
@@ -1240,12 +1371,18 @@
     }
    },
    "title": "Home insurance recommendations in BayArea?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x64c16": {
    "author": "RateEagle",
    "author_url": "https://www.reddit.com/user/RateEagle",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792015046,
    "domain": "self.BayAreaRealEstate",
@@ -1267,6 +1404,7 @@
    "last_seen": "2026-10-29T14:23:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x64c16/jumbo_loan_832k_rate_survey_10142026_76_arm/",
    "relevance": 15,
    "score": null,
@@ -1293,12 +1431,18 @@
     }
    },
    "title": "Jumbo Loan (832K+) Rate Survey – 10/14/2026 | 7/6 ARM",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x65ydo": {
    "author": "throeaway1990",
    "author_url": "https://www.reddit.com/user/throeaway1990",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792019312,
    "domain": "sfexaminer.com",
@@ -1322,6 +1466,7 @@
    "out_of_area": [
     "florida"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x65ydo/new_sf_housing_project_321_florida_to_transform/",
    "relevance": 15,
    "score": null,
@@ -1362,12 +1507,19 @@
     }
    },
    "title": "New SF housing project [321 Florida] to transform Mission-district parking lot",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x66j7s": {
    "author": "bagelthebeagles",
    "author_url": "https://www.reddit.com/user/bagelthebeagles",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792020911,
    "domain": "self.BayAreaRealEstate",
@@ -1389,6 +1541,7 @@
    "last_seen": "2026-10-29T20:21:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x66j7s/200k_attic_conversion_worth_it/",
    "relevance": 14,
    "score": null,
@@ -1415,12 +1568,18 @@
     }
    },
    "title": "$200k Attic conversion worth it?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x6dns6": {
    "author": "OpportunityKindly270",
    "author_url": "https://www.reddit.com/user/OpportunityKindly270",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792043323,
    "domain": "self.AskSF",
@@ -1443,13 +1602,14 @@
     "Inner Sunset"
    ],
    "id": "t3_1x6dns6",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-19T15:37:51+00:00",
    "neighborhoods": [
     "Inner Sunset"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1x6dns6/should_i_buy_a_house/",
    "relevance": 45,
    "score": null,
@@ -1503,12 +1663,17 @@
     }
    },
    "title": "Should I buy a house?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x6redl": {
    "author": "SightInverted",
    "author_url": "https://www.reddit.com/user/SightInverted",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792084113,
    "domain": "sfyimby.com",
@@ -1533,6 +1698,7 @@
     "Van Ness / Civic Center"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x6redl/36story_tower_proposed_for_1301_van_ness_avenue/",
    "relevance": 20,
    "score": null,
@@ -1574,12 +1740,18 @@
     }
    },
    "title": "36-Story Tower Proposed For 1301 Van Ness Avenue, San Francisco - San Francisco YIMBY",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x6xvq2": {
    "author": "Helena7x7",
    "author_url": "https://www.reddit.com/user/Helena7x7",
+   "base_is_lead": false,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792099020,
    "domain": "self.bayarea",
@@ -1605,6 +1777,7 @@
    "last_seen": "2026-10-17T22:23:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1x6xvq2/nearly_92_of_san_francisco_homes_sold_above/",
    "relevance": 31,
    "score": null,
@@ -1649,12 +1822,17 @@
     }
    },
    "title": "Nearly 92% of San Francisco homes sold above asking last month",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x6y4n5": {
    "author": "Ok-Cartographer-5544",
    "author_url": "https://www.reddit.com/user/Ok-Cartographer-5544",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792099642,
    "domain": "self.RealEstate",
@@ -1677,7 +1855,7 @@
     "boston"
    ],
    "id": "t3_1x6y4n5",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-05T06:51:12+00:00",
    "neighborhoods": [],
@@ -1687,6 +1865,7 @@
     "miami",
     "palo alto"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/RealEstate/comments/1x6y4n5/cmv_housing_prices_gains_in_the_most_popular/",
    "relevance": 23,
    "score": null,
@@ -1733,12 +1912,18 @@
     }
    },
    "title": "CMV: Housing prices gains in the most popular metros will outpace price gains over all other metros over the long-term.",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x74op9": {
    "author": "Rare-Amphibian6285",
    "author_url": "https://www.reddit.com/user/Rare-Amphibian6285",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792118181,
    "domain": "self.BayAreaRealEstate",
@@ -1761,6 +1946,7 @@
    "last_seen": "2026-10-30T07:10:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x74op9/sf_prop_tax_dropped_40_from_last_year/",
    "relevance": 23,
    "score": null,
@@ -1795,12 +1981,17 @@
     }
    },
    "title": "SF Prop Tax Dropped 40% from last year",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7a3ts": {
    "author": "External_Koala971",
    "author_url": "https://www.reddit.com/user/External_Koala971",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792137009,
    "domain": "sfexaminer.com",
@@ -1820,6 +2011,7 @@
    "last_seen": "2026-10-16T12:26:38+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7a3ts/sf_gentrification_fueling_new_office_leases/",
    "relevance": 13,
    "score": null,
@@ -1844,12 +2036,18 @@
     }
    },
    "title": "SF Gentrification fueling new office leases",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7g6is": {
    "author": "BadBoyMikeBarnes",
    "author_url": "https://www.reddit.com/user/BadBoyMikeBarnes",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792157162,
    "domain": "sfstandard.com",
@@ -1870,6 +2068,7 @@
    "last_seen": "2026-10-18T18:07:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7g6is/manny_yekutiels_campaign_hasnt_repaid_255k_in/",
    "relevance": 13,
    "score": null,
@@ -1895,12 +2094,18 @@
     }
    },
    "title": "Manny Yekutiel’s campaign hasn’t repaid $255k in public financing yet, city says - Manny Yekutiel says suspended, not ended — a distinction that could determine whether he must return $255,000 in taxpayer funds.",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7hv6d": {
    "author": "Royzin_",
    "author_url": "https://www.reddit.com/user/Royzin_",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792161242,
    "domain": "sfstandard.com",
@@ -1920,6 +2125,7 @@
    "last_seen": "2026-10-18T18:07:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7hv6d/ai_group_pours_millions_into_race_for_pelosis/",
    "relevance": 12,
    "score": null,
@@ -1944,12 +2150,18 @@
     }
    },
    "title": "AI group pours millions into race for Pelosi’s seat. Its pick: Scott Wiener",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7n3wk": {
    "author": "PoolSmart582",
    "author_url": "https://www.reddit.com/user/PoolSmart582",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792173271,
    "domain": "self.BayAreaRealEstate",
@@ -1979,6 +2191,7 @@
     "daly city",
     "east bay"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x7n3wk/sf_housing_market_a_strange_bubble/",
    "relevance": 19,
    "score": null,
@@ -2024,12 +2237,18 @@
     }
    },
    "title": "SF housing market: a strange bubble",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7qs12": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792181746,
    "domain": "self.BayAreaRealEstate",
@@ -2104,6 +2323,7 @@
     "san bruno",
     "san jose"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x7qs12/open_houses_oct_1718_san_francisco_cow_hollow_noe/",
    "relevance": 14,
    "score": null,
@@ -2154,12 +2374,18 @@
     }
    },
    "title": "Open Houses Oct 17-18: San Francisco: Cow Hollow, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7x0c3": {
    "author": "bloobityblurp",
    "author_url": "https://www.reddit.com/user/bloobityblurp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792198341,
    "domain": "sfchronicle.com",
@@ -2179,6 +2405,7 @@
    "last_seen": "2026-10-19T07:47:56+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7x0c3/louis_vuitton_parent_company_just_bought_a_48m/",
    "relevance": 12,
    "score": null,
@@ -2203,12 +2430,18 @@
     }
    },
    "title": "Louis Vuitton parent company just bought a [$48M] building in S.F. Is a flagship store coming?",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x7zz0j": {
    "author": "TylerFortier_Photo",
    "author_url": "https://www.reddit.com/user/TylerFortier_Photo",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792207786,
    "domain": "abc7news.com",
@@ -2228,6 +2461,7 @@
    "last_seen": "2026-10-19T15:37:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7zz0j/sf_retiree_loses_500000_in_pig_butcher_scam_then/",
    "relevance": 12,
    "score": null,
@@ -2252,12 +2486,18 @@
     }
    },
    "title": "SF retiree loses $500,000 in pig butcher scam, then falls for the same scam again",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x8jnj2": {
    "author": "gumbos",
    "author_url": "https://www.reddit.com/user/gumbos",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792267130,
    "domain": "self.sanfrancisco",
@@ -2279,6 +2519,7 @@
     "Noe Valley"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x8jnj2/what_were_they_filming_in_noe_valley/",
    "relevance": 11,
    "score": null,
@@ -2303,12 +2544,17 @@
     }
    },
    "title": "What were they filming in Noe Valley?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x8loqu": {
    "author": "gjb1",
    "author_url": "https://www.reddit.com/user/gjb1",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792272320,
    "domain": "self.BayAreaRealEstate",
@@ -2324,11 +2570,12 @@
     "realtors"
    ],
    "id": "t3_1x8loqu",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-02T23:33:44+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x8loqu/how_do_you_start_working_with_a_realtor_to_buy_a/",
    "relevance": 22,
    "score": null,
@@ -2354,12 +2601,17 @@
     }
    },
    "title": "How do you start working with a realtor to buy a home in SF?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x8o3el": {
    "author": "Visual-Phrase-8597",
    "author_url": "https://www.reddit.com/user/Visual-Phrase-8597",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792278999,
    "domain": "self.SFBayHousing",
@@ -2383,6 +2635,7 @@
     "Cole Valley"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1x8o3el/offer_1br1ba_cole_valley_mt_sutro_san_francisco/",
    "relevance": 14,
    "score": null,
@@ -2416,12 +2669,18 @@
     }
    },
    "title": "[Offer] 1BR/1BA Cole Valley / Mt. Sutro, San Francisco — $3,795/mo + $1,500 move-in bonus",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1x97clu": {
    "author": "Ibcnu59",
    "author_url": "https://www.reddit.com/user/Ibcnu59",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792340587,
    "domain": "self.BayAreaRealEstate",
@@ -2441,6 +2700,7 @@
    "last_seen": "2026-11-02T23:33:44+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x97clu/reasonable_timeline_for_reno/",
    "relevance": 11,
    "score": null,
@@ -2465,12 +2725,18 @@
     }
    },
    "title": "Reasonable timeline for reno?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1x9el2p": {
    "author": "Weird-Highway-3958",
    "author_url": "https://www.reddit.com/user/Weird-Highway-3958",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792358017,
    "domain": "self.FirstTimeHomeBuyer",
@@ -2488,13 +2754,14 @@
     "boston"
    ],
    "id": "t3_1x9el2p",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-20T17:11:01+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "boston"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1x9el2p/is_this_weird_or_am_i_overthinking_things/",
    "relevance": 24,
    "score": null,
@@ -2536,12 +2803,18 @@
     }
    },
    "title": "Is this weird or am I overthinking things?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1x9njvz": {
    "author": "sp00ky_diva",
    "author_url": "https://www.reddit.com/user/sp00ky_diva",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792384659,
    "domain": "self.BayAreaRealEstate",
@@ -2560,6 +2833,7 @@
    "last_seen": "2026-11-04T17:19:41+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x9njvz/if_a_house_has_knob_and_tube_does_that_have/",
    "relevance": 14,
    "score": null,
@@ -2576,12 +2850,18 @@
     }
    },
    "title": "If a house has knob and tube, does that have impact on offer pricing?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xaasyr": {
    "author": "ServiceOk1839",
    "author_url": "https://www.reddit.com/user/ServiceOk1839",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792448011,
    "domain": "zillow.com",
@@ -2601,6 +2881,7 @@
    "last_seen": "2026-10-20T20:38:02+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xaasyr/rental_home/",
    "relevance": 12,
    "score": null,
@@ -2625,12 +2906,18 @@
     }
    },
    "title": "Rental Home",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xahynp": {
    "author": "Imaginary_Truth_3865",
    "author_url": "https://www.reddit.com/user/Imaginary_Truth_3865",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792468257,
    "domain": "self.BayAreaRealEstate",
@@ -2650,7 +2937,7 @@
     "Downtown SF"
    ],
    "id": "t3_1xahynp",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-22T23:25:14+00:00",
    "neighborhoods": [
@@ -2660,6 +2947,7 @@
     "daly city",
     "east bay"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xahynp/selling_sf_home_and_buying_a_condo_instead/",
    "relevance": 18,
    "score": null,
@@ -2703,12 +2991,17 @@
     }
    },
    "title": "Selling SF home and buying a condo instead. Thoughts?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xauukr": {
    "author": "Dafty_duck",
    "author_url": "https://www.reddit.com/user/Dafty_duck",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792509358,
    "domain": "sfstandard.com",
@@ -2729,6 +3022,7 @@
    "last_seen": "2026-10-22T23:23:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xauukr/nimbys_lost_the_big_arguments_now_theyre_fighting/",
    "relevance": 14,
    "score": null,
@@ -2754,12 +3048,18 @@
     }
    },
    "title": "NIMBYs lost the big arguments. Now they’re fighting over fine print",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xawmbe": {
    "author": "SFStandard",
    "author_url": "https://www.reddit.com/user/SFStandard",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792513293,
    "domain": "sfstandard.com",
@@ -2779,6 +3079,7 @@
    "last_seen": "2026-10-22T23:23:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xawmbe/doxxed_but_not_deterred_the_72yearold_embroiled/",
    "relevance": 13,
    "score": null,
@@ -2803,12 +3104,18 @@
     }
    },
    "title": "‘Doxxed but not deterred’: The 72-year-old embroiled in SF’s pettiest real estate drama",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xay2w5": {
    "author": "LegitimateWorry",
    "author_url": "https://www.reddit.com/user/LegitimateWorry",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792516529,
    "domain": "self.AskSF",
@@ -2822,11 +3129,12 @@
     "should we buy"
    ],
    "id": "t3_1xay2w5",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-10-24T18:10:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xay2w5/halloween_night_out_should_we_buy_tickets_or_can/",
    "relevance": 14,
    "score": null,
@@ -2843,12 +3151,17 @@
     }
    },
    "title": "Halloween night out — should we buy tickets or can we bar hop?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xb37cs": {
    "author": "Reasonable-Comb9717",
    "author_url": "https://www.reddit.com/user/Reasonable-Comb9717",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792527976,
    "domain": "reddit.com",
@@ -2878,6 +3191,7 @@
     "Van Ness / Civic Center"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xb37cs/1_bed_1_ba_renovated_unit_available_in_san/",
    "relevance": 18,
    "score": null,
@@ -2915,12 +3229,18 @@
     }
    },
    "title": "1 Bed 1 Ba renovated unit available in San Francsico Cow Hollow/Marina (avail Nov 12th)",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xbccng": {
    "author": "ArmSilly3987",
    "author_url": "https://www.reddit.com/user/ArmSilly3987",
+   "base_is_lead": false,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792552905,
    "domain": "self.bayarea",
@@ -2942,6 +3262,7 @@
    "last_seen": "2026-10-22T10:15:02+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xbccng/difficulty_remaining_in_san_francisco/",
    "relevance": 24,
    "score": null,
@@ -2975,12 +3296,17 @@
     }
    },
    "title": "Difficulty remaining in San Francisco",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xbnwh1": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792591092,
    "domain": "sfgate.com",
@@ -3000,6 +3326,7 @@
    "last_seen": "2026-10-23T04:54:10+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xbnwh1/home_values_soar_in_san_francisco_continue_rising/",
    "relevance": 13,
    "score": null,
@@ -3024,12 +3351,18 @@
     }
    },
    "title": "Home values soar in San Francisco, continue rising all across 9 Bay Area counties",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xbo1qm": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792591436,
    "domain": "sfgate.com",
@@ -3049,6 +3382,7 @@
    "last_seen": "2026-10-24T00:46:05+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xbo1qm/instacart_to_pay_5m_to_settle_allegations_it/",
    "relevance": 12,
    "score": null,
@@ -3073,12 +3407,18 @@
     }
    },
    "title": "Instacart to pay $5M to settle allegations it favored foreign visa workers over US applicants",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xbqkb5": {
    "author": "Inner-Commercial-398",
    "author_url": "https://www.reddit.com/user/Inner-Commercial-398",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792597195,
    "domain": "self.BayAreaRealEstate",
@@ -3099,6 +3439,7 @@
    "last_seen": "2026-11-05T22:01:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xbqkb5/am_i_crazy_to_buy_million_dollar_house_on_a/",
    "relevance": 14,
    "score": null,
@@ -3124,12 +3465,18 @@
     }
    },
    "title": "Am I crazy to buy million dollar house on a single $205,000 salary?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xc1nw6": {
    "author": "huckleberry-pie123",
    "author_url": "https://www.reddit.com/user/huckleberry-pie123",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792622176,
    "domain": "self.BayAreaRealEstate",
@@ -3143,11 +3490,12 @@
     "listing agent"
    ],
    "id": "t3_1xc1nw6",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-06T18:00:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xc1nw6/preemptive_offers_in_sf/",
    "relevance": 14,
    "score": null,
@@ -3164,12 +3512,17 @@
     }
    },
    "title": "Preemptive offers in SF",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xc5vmp": {
    "author": "Queasy-Ad2193",
    "author_url": "https://www.reddit.com/user/Queasy-Ad2193",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792633970,
    "domain": "self.BayAreaRealEstate",
@@ -3190,6 +3543,7 @@
    "last_seen": "2026-11-07T10:14:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xc5vmp/multifamily_reno_project_manager_making_130_k_how/",
    "relevance": 12,
    "score": null,
@@ -3215,12 +3569,18 @@
     }
    },
    "title": "Multifamily reno project manager making 130 K, how do I make 200 K?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xcmahi": {
    "author": "ary31415",
    "author_url": "https://www.reddit.com/user/ary31415",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792684209,
    "domain": "nytimes.com",
@@ -3240,6 +3600,7 @@
    "last_seen": "2026-10-24T23:16:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xcmahi/in_san_francisco_a_family_earning_325000/",
    "relevance": 11,
    "score": null,
@@ -3264,12 +3625,18 @@
     }
    },
    "title": "In San Francisco, a Family Earning $325,000 Qualifies for Government Aid (Gift Article)",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xd5nsu": {
    "author": "Total-Business7070",
    "author_url": "https://www.reddit.com/user/Total-Business7070",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792734286,
    "domain": "self.SFBayHousing",
@@ -3297,6 +3664,7 @@
     "North Beach"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xd5nsu/sf_apartments_listed_this_week_updated_daily/",
    "relevance": 17,
    "score": null,
@@ -3332,12 +3700,18 @@
     }
    },
    "title": "SF Apartments Listed This Week (Updated Daily!)",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xd9s08": {
    "author": "noodlekrebs",
    "author_url": "https://www.reddit.com/user/noodlekrebs",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792749358,
    "domain": "self.AskSF",
@@ -3358,6 +3732,7 @@
    "last_seen": "2026-10-28T16:05:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xd9s08/considering_a_move_from_dallas_to_sf_looking_for/",
    "relevance": 19,
    "score": null,
@@ -3390,12 +3765,18 @@
     }
    },
    "title": "Considering a move from Dallas to SF — looking for honest advice",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xdg9tw": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792767254,
    "domain": "sfgate.com",
@@ -3415,6 +3796,7 @@
    "last_seen": "2026-10-26T06:15:59+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xdg9tw/this_25m_san_francisco_mansion_has_been_an_opium/",
    "relevance": 12,
    "score": null,
@@ -3439,12 +3821,18 @@
     }
    },
    "title": "This $25M San Francisco mansion has been an opium den, a brothel, an officers’ club and a Netflix filming location",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xdiofb": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792772608,
    "domain": "sfchronicle.com",
@@ -3466,6 +3854,7 @@
    "last_seen": "2026-10-26T06:15:59+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xdiofb/do_chan_and_wiener_nimby_or_yimby_records_heres/",
    "relevance": 16,
    "score": null,
@@ -3492,12 +3881,18 @@
     }
    },
    "title": "Do Chan and Wiener 'NIMBY' or ‘YIMBY’ records? Here’s the data",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xef8q1": {
    "author": "bloobityblurp",
    "author_url": "https://www.reddit.com/user/bloobityblurp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792864622,
    "domain": "missionlocal.org",
@@ -3521,6 +3916,7 @@
     "North Beach"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xef8q1/is_the_inner_sunset_the_new_north_beach/",
    "relevance": 11,
    "score": null,
@@ -3546,12 +3942,18 @@
     }
    },
    "title": "Is the Inner Sunset the new North Beach?",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xeqhe9": {
    "author": "joelaguero",
    "author_url": "https://www.reddit.com/user/joelaguero",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792894796,
    "domain": "reddit.com",
@@ -3574,6 +3976,7 @@
     "Mission Dolores"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xeqhe9/offer_neighbors_furnished_1br_by_dolores_park_nov/",
    "relevance": 14,
    "score": null,
@@ -3606,12 +4009,18 @@
     }
    },
    "title": "[Offer] Neighbor’s furnished 1BR by Dolores Park | Nov 1-Jan 31 | $4,500 full-time / $3,450 part-time",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xet509": {
    "author": "ElCochinoFeo",
    "author_url": "https://www.reddit.com/user/ElCochinoFeo",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1792903274,
    "domain": "self.RealEstate",
@@ -3629,11 +4038,12 @@
     "housing"
    ],
    "id": "t3_1xet509",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-15T01:59:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/RealEstate/comments/1xet509/what_is_a_house_or_land_feature_that_wasnt_put_in/",
    "relevance": 32,
    "score": null,
@@ -3668,12 +4078,17 @@
     }
    },
    "title": "What is a house or land feature that wasn't put in the listing, but if it was, it could have increased the asking price or triggered a bidding war?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xf71y8": {
    "author": "ncsudrn",
    "author_url": "https://www.reddit.com/user/ncsudrn",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792946279,
    "domain": "i.redd.it",
@@ -3701,6 +4116,7 @@
     "Sea Cliff"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xf71y8/secret_mansion_streets_of_san_francisco/",
    "relevance": 13,
    "score": null,
@@ -3728,12 +4144,17 @@
     }
    },
    "title": "“Secret” mansion streets of San Francisco",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xfb14p": {
    "author": "Excellent_Water7391",
    "author_url": "https://www.reddit.com/user/Excellent_Water7391",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792955678,
    "domain": "self.AskSF",
@@ -3753,6 +4174,7 @@
    "last_seen": "2026-10-28T16:05:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xfb14p/unpermitted_roof_replacement_questions/",
    "relevance": 14,
    "score": null,
@@ -3777,12 +4199,17 @@
     }
    },
    "title": "Unpermitted roof replacement questions",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xfjxrv": {
    "author": "Vegetable-Roy-2244",
    "author_url": "https://www.reddit.com/user/Vegetable-Roy-2244",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1792978704,
    "domain": "zillow.com",
@@ -3805,6 +4232,7 @@
     "West Portal"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xfjxrv/why_is_this_house_in_sf_near_west_portal_not/",
    "relevance": 17,
    "score": null,
@@ -3837,12 +4265,17 @@
     }
    },
    "title": "Why is this house in SF near West Portal not selling?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xfvqng": {
    "author": "ftwin",
    "author_url": "https://www.reddit.com/user/ftwin",
+   "base_is_lead": false,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793018554,
    "domain": "self.RealEstate",
@@ -3868,6 +4301,7 @@
     "Parkside"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/RealEstate/comments/1xfvqng/last_house_in_new_subdivision_unsold_for_over_a/",
    "relevance": 24,
    "score": null,
@@ -3910,12 +4344,17 @@
     }
    },
    "title": "Last house in new subdivision, unsold for over a year. Do we have any leverage?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xg19v4": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793031214,
    "domain": "sfgate.com",
@@ -3935,6 +4374,7 @@
    "last_seen": "2026-11-12T03:02:13+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xg19v4/plans_to_turn_tanforan_mall_from_death_spiral/",
    "relevance": 13,
    "score": null,
@@ -3959,12 +4399,19 @@
     }
    },
    "title": "Plans to turn Tanforan mall from 'death spiral' into housing moves forward",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xg7ahu": {
    "author": "Desert2Louisiana",
    "author_url": "https://www.reddit.com/user/Desert2Louisiana",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793044410,
    "domain": "self.BayAreaRealEstate",
@@ -3984,6 +4431,7 @@
    "last_seen": "2026-11-12T03:02:13+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xg7ahu/would_you_buy_a_house_on_a_semibusy_road/",
    "relevance": 20,
    "score": null,
@@ -4008,12 +4456,18 @@
     }
    },
    "title": "Would you buy a house on a semi-busy road?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xg98uk": {
    "author": "External_Koala971",
    "author_url": "https://www.reddit.com/user/External_Koala971",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793048835,
    "domain": "frbsf.org",
@@ -4038,6 +4492,7 @@
    "last_seen": "2026-10-29T14:21:40+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xg98uk/housing_market_interventions_and_residential/",
    "relevance": 20,
    "score": null,
@@ -4068,12 +4523,18 @@
     }
    },
    "title": "Housing Market Interventions and Residential Mobility in the San Francisco Bay Area - San Francisco Fed",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xgulbm": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793112612,
    "domain": "sfchronicle.com",
@@ -4093,6 +4554,7 @@
    "last_seen": "2026-10-28T08:37:10+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xgulbm/california_court_opens_door_to_lawsuits_over/",
    "relevance": 15,
    "score": null,
@@ -4117,12 +4579,19 @@
     }
    },
    "title": "California court opens door to lawsuits over delayed ADU permits",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xgum52": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793112667,
    "domain": "sfchronicle.com",
@@ -4142,6 +4611,7 @@
    "last_seen": "2026-11-12T18:59:33+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xgum52/california_court_opens_door_to_lawsuits_over/",
    "relevance": 15,
    "score": null,
@@ -4166,12 +4636,19 @@
     }
    },
    "title": "California court opens door to lawsuits over delayed ADU permits",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xgvofk": {
    "author": "DeepScale4399",
    "author_url": "https://www.reddit.com/user/DeepScale4399",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793115074,
    "domain": "self.SFBayHousing",
@@ -4191,6 +4668,7 @@
    "last_seen": "2026-11-17T13:29:47+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xgvofk/looking_for_flatmates_and_housing/",
    "relevance": 14,
    "score": null,
@@ -4215,12 +4693,17 @@
     }
    },
    "title": "Looking for flatmates and housing!",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xhfiog": {
    "author": "Auditor1993",
    "author_url": "https://www.reddit.com/user/Auditor1993",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793164918,
    "domain": "self.BayAreaRealEstate",
@@ -4240,6 +4723,7 @@
    "last_seen": "2026-11-02T15:57:33+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xhfiog/would_you_give_up_a_big_home_and_low_interest/",
    "relevance": 19,
    "score": null,
@@ -4264,12 +4748,18 @@
     }
    },
    "title": "Would you give up a big home and low interest rate for a condo?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xhszr3": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793205135,
    "domain": "sfstandard.com",
@@ -4289,6 +4779,7 @@
    "last_seen": "2026-11-14T21:33:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xhszr3/the_scammer_posed_as_the_landlord_to_her_and_as/",
    "relevance": 13,
    "score": null,
@@ -4313,12 +4804,19 @@
     }
    },
    "title": "The scammer posed as the landlord to her — and as her to the landlord",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xhudf4": {
    "author": "_TurboHome",
    "author_url": "https://www.reddit.com/user/_TurboHome",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793208056,
    "domain": "self.BayAreaRealEstate",
@@ -4338,6 +4836,7 @@
    "last_seen": "2026-11-15T01:58:35+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xhudf4/pending_home_sales_hit_the_lowest_level_redfin/",
    "relevance": 13,
    "score": null,
@@ -4362,12 +4861,17 @@
     }
    },
    "title": "Pending home sales hit the lowest level Redfin has on record",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xhxc5d": {
    "author": "CapableMinute6913",
    "author_url": "https://www.reddit.com/user/CapableMinute6913",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793214386,
    "domain": "self.BayAreaRealEstate",
@@ -4390,6 +4894,7 @@
     "Sea Cliff"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xhxc5d/pretty_good_deal_for_this_area/",
    "relevance": 14,
    "score": null,
@@ -4422,12 +4927,17 @@
     }
    },
    "title": "Pretty good deal for this area",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xhxoy8": {
    "author": "KiwiEducational5300",
    "author_url": "https://www.reddit.com/user/KiwiEducational5300",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793215143,
    "domain": "self.SFBayHousing",
@@ -4456,6 +4966,7 @@
     "South Beach"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xhxoy8/planning_a_move_to_sf_from_la/",
    "relevance": 21,
    "score": null,
@@ -4491,12 +5002,17 @@
     }
    },
    "title": "Planning a move to SF from LA",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xhxug0": {
    "author": "srekai",
    "author_url": "https://www.reddit.com/user/srekai",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793215482,
    "domain": "self.BayAreaRealEstate",
@@ -4518,6 +5034,7 @@
    "last_seen": "2026-11-15T01:58:35+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xhxug0/my_experience_selling_my_home_with_a_flatfee/",
    "relevance": 28,
    "score": null,
@@ -4551,12 +5068,18 @@
     }
    },
    "title": "My experience selling my home with a flat-fee service",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xhys0k": {
    "author": "lazalaffs",
    "author_url": "https://www.reddit.com/user/lazalaffs",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793217558,
    "domain": "self.sanfrancisco",
@@ -4579,6 +5102,7 @@
    "last_seen": "2026-10-30T23:48:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xhys0k/what_is_affordable_housing/",
    "relevance": 12,
    "score": null,
@@ -4599,12 +5123,17 @@
     }
    },
    "title": "What is “affordable housing”",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xi0wsk": {
    "author": "HolidayBird26",
    "author_url": "https://www.reddit.com/user/HolidayBird26",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793222375,
    "domain": "self.BayAreaRealEstate",
@@ -4625,6 +5154,7 @@
    "last_seen": "2026-11-15T01:58:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xi0wsk/seller_keeps_delaying_inspection_reports_and_we/",
    "relevance": 23,
    "score": null,
@@ -4650,12 +5180,18 @@
     }
    },
    "title": "Seller keeps delaying inspection reports, and we keep extending our contingency. Should we be concerned?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xi7tzr": {
    "author": "nickyslicks02",
    "author_url": "https://www.reddit.com/user/nickyslicks02",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793240294,
    "domain": "self.AskSF",
@@ -4675,6 +5211,7 @@
    "last_seen": "2026-11-02T23:31:58+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xi7tzr/moving_to_sf_from_nj_is_it_as_hard_as_people_say/",
    "relevance": 14,
    "score": null,
@@ -4699,12 +5236,17 @@
     }
    },
    "title": "Moving to SF from NJ. Is it as hard as people say to get an apartment quickly?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xibql8": {
    "author": "External-Apricot-100",
    "author_url": "https://www.reddit.com/user/External-Apricot-100",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793252868,
    "domain": "self.BayAreaRealEstate",
@@ -4724,6 +5266,7 @@
    "last_seen": "2026-11-15T21:52:36+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xibql8/cambrian_vs_berryessa/",
    "relevance": 20,
    "score": null,
@@ -4748,12 +5291,18 @@
     }
    },
    "title": "Cambrian vs Berryessa",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xih65a": {
    "author": "jhustin90",
    "author_url": "https://www.reddit.com/user/jhustin90",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793272651,
    "domain": "self.AskSF",
@@ -4776,6 +5325,7 @@
     "Mission Bay"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xih65a/moving_to_sf_from_canada_how_quickly_can_i_find/",
    "relevance": 15,
    "score": null,
@@ -4808,12 +5358,17 @@
     }
    },
    "title": "Moving to SF from Canada. How quickly can I find my first rental?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xiqlbv": {
    "author": "Ange415",
    "author_url": "https://www.reddit.com/user/Ange415",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793295282,
    "domain": "self.AskSF",
@@ -4829,11 +5384,12 @@
     "hoa"
    ],
    "id": "t3_1xiqlbv",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-03T21:00:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xiqlbv/condo_inspector_recommendation/",
    "relevance": 24,
    "score": null,
@@ -4859,12 +5415,17 @@
     }
    },
    "title": "Condo Inspector Recommendation",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xitr5k": {
    "author": "bobtheblob728",
    "author_url": "https://www.reddit.com/user/bobtheblob728",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793302385,
    "domain": "missionlocal.org",
@@ -4884,6 +5445,7 @@
    "last_seen": "2026-11-01T01:11:41+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xitr5k/realestate_money_floods_fight_against_san/",
    "relevance": 13,
    "score": null,
@@ -4908,12 +5470,18 @@
     }
    },
    "title": "Real-estate money floods fight against San Francisco ‘social housing’ measure",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xj0db1": {
    "author": "Focus_Standard",
    "author_url": "https://www.reddit.com/user/Focus_Standard",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793318257,
    "domain": "self.BayAreaRealEstate",
@@ -4930,13 +5498,14 @@
     "Inner Mission"
    ],
    "id": "t3_1xj0db1",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-04T01:25:07+00:00",
    "neighborhoods": [
     "Inner Mission"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xj0db1/35_for_realtor/",
    "relevance": 24,
    "score": null,
@@ -4970,12 +5539,17 @@
     }
    },
    "title": "3.5% for realtor ??",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xj0zpb": {
    "author": "runnergirl0129",
    "author_url": "https://www.reddit.com/user/runnergirl0129",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793319850,
    "domain": "i.redd.it",
@@ -4990,11 +5564,12 @@
     "real estate"
    ],
    "id": "t3_1xj0zpb",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": true,
    "last_seen": "2026-10-30T23:51:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1xj0zpb/i_did_it_san_francisco_ca_24m_625/",
    "relevance": 20,
    "score": null,
@@ -5019,12 +5594,17 @@
     }
    },
    "title": "I did it! San Francisco, CA - 2.4m @ 6.25%",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xj4z3i": {
    "author": "Okbro24",
    "author_url": "https://www.reddit.com/user/Okbro24",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793331476,
    "domain": "self.sanfrancisco",
@@ -5046,6 +5626,7 @@
    "last_seen": "2026-10-30T07:08:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xj4z3i/why_prop_i_is_nimby_policy_masquerading_as_pro/",
    "relevance": 17,
    "score": null,
@@ -5072,12 +5653,17 @@
     }
    },
    "title": "Why prop I is NIMBY policy masquerading as pro housing policy",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xjie9h": {
    "author": "Medical-Decision-125",
    "author_url": "https://www.reddit.com/user/Medical-Decision-125",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793374017,
    "domain": "missionlocal.org",
@@ -5097,6 +5683,7 @@
    "last_seen": "2026-11-01T01:14:03+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xjie9h/realestate_money_floods_fight_against_san/",
    "relevance": 13,
    "score": null,
@@ -5121,12 +5708,18 @@
     }
    },
    "title": "Real-estate money floods fight against San Francisco ‘social housing’ measure",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xjp666": {
    "author": "Total-Business7070",
    "author_url": "https://www.reddit.com/user/Total-Business7070",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793389152,
    "domain": "self.SFBayHousing",
@@ -5156,6 +5749,7 @@
     "North Beach"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xjp666/sf_apartments_listed_this_week_updated_daily/",
    "relevance": 18,
    "score": null,
@@ -5192,12 +5786,17 @@
     }
    },
    "title": "SF Apartments Listed This Week (Updated Daily!)",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xjpl1c": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793390135,
    "domain": "self.BayAreaRealEstate",
@@ -5267,6 +5866,7 @@
     "moraga",
     "san jose"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xjpl1c/open_houses_oct_31nov_1_san_francisco_noe_valley/",
    "relevance": 17,
    "score": null,
@@ -5318,12 +5918,18 @@
     }
    },
    "title": "Open Houses Oct 31-Nov 1: San Francisco: Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission, Bernal Heights",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xjsqny": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793397658,
    "domain": "sfgate.com",
@@ -5343,6 +5949,7 @@
    "last_seen": "2026-11-02T06:06:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xjsqny/chinatowns_historic_reds_place_bar_to_close_due/",
    "relevance": 12,
    "score": null,
@@ -5367,12 +5974,18 @@
     }
    },
    "title": "Chinatown's historic Red's Place bar to close due to $500K upgrade cost",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xjvhz8": {
    "author": "Positive-Lobster-158",
    "author_url": "https://www.reddit.com/user/Positive-Lobster-158",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793404847,
    "domain": "self.BayAreaRealEstate",
@@ -5392,6 +6005,7 @@
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xjvhz8/anyone_nervous_about_how_the_anthropic_ipo_is/",
    "relevance": 20,
    "score": null,
@@ -5416,12 +6030,18 @@
     }
    },
    "title": "Anyone nervous about how the Anthropic IPO is going to make everything more expensive?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xkdsgv": {
    "author": "LosIsosceles",
    "author_url": "https://www.reddit.com/user/LosIsosceles",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793462161,
    "domain": "sfchronicle.com",
@@ -5442,6 +6062,7 @@
    "last_seen": "2026-11-02T23:31:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xkdsgv/i_studied_las_mansion_tax_for_affordable_housing/",
    "relevance": 14,
    "score": null,
@@ -5467,12 +6088,18 @@
     }
    },
    "title": "I studied L.A.’s ‘mansion tax’ for affordable housing. Here’s what it can teach S.F. voters about Prop I",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xkitwa": {
    "author": "Medical-Decision-125",
    "author_url": "https://www.reddit.com/user/Medical-Decision-125",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793474270,
    "domain": "sfstandard.com",
@@ -5492,6 +6119,7 @@
    "last_seen": "2026-11-02T23:31:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xkitwa/the_real_reason_nothing_gets_built_in_san/",
    "relevance": 13,
    "score": null,
@@ -5516,12 +6144,18 @@
     }
    },
    "title": "The real reason nothing gets built in San Francisco",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xkiudv": {
    "author": "Medical-Decision-125",
    "author_url": "https://www.reddit.com/user/Medical-Decision-125",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793474303,
    "domain": "sfstandard.com",
@@ -5541,6 +6175,7 @@
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xkiudv/the_real_reason_nothing_gets_built_in_san/",
    "relevance": 13,
    "score": null,
@@ -5565,12 +6200,18 @@
     }
    },
    "title": "The real reason nothing gets built in San Francisco",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xl4ufo": {
    "author": "LosIsosceles",
    "author_url": "https://www.reddit.com/user/LosIsosceles",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793544362,
    "domain": "sfchronicle.com",
@@ -5590,6 +6231,7 @@
    "last_seen": "2026-11-03T21:00:08+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xl4ufo/san_franciscans_are_voting_on_5_housing_measures/",
    "relevance": 13,
    "score": null,
@@ -5614,12 +6256,18 @@
     }
    },
    "title": "San Franciscans are voting on 5 housing measures this election. Will it make a difference?",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xl8a4p": {
    "author": "Spacecowboy3541",
    "author_url": "https://www.reddit.com/user/Spacecowboy3541",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793552594,
    "domain": "self.AskSF",
@@ -5636,11 +6284,12 @@
     "hoa"
    ],
    "id": "t3_1xl8a4p",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-06T02:27:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xl8a4p/rent_is_so_expensive_is_it_better_to_just_buy_a/",
    "relevance": 30,
    "score": null,
@@ -5674,12 +6323,17 @@
     }
    },
    "title": "Rent is so expensive is it better to just buy a condo",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xl951v": {
    "author": "Spacecowboy3541",
    "author_url": "https://www.reddit.com/user/Spacecowboy3541",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793554569,
    "domain": "self.BayAreaRealEstate",
@@ -5696,11 +6350,12 @@
     "hoa"
    ],
    "id": "t3_1xl951v",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xl951v/rent_is_so_expensive_is_it_better_to_just_buy_a/",
    "relevance": 30,
    "score": null,
@@ -5734,12 +6389,17 @@
     }
    },
    "title": "Rent is so expensive is it better to just buy a condo",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xlaodu": {
    "author": "Qpac18",
    "author_url": "https://www.reddit.com/user/Qpac18",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793558144,
    "domain": "sfstandard.com",
@@ -5759,6 +6419,7 @@
    "last_seen": "2026-11-03T21:00:08+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xlaodu/marina_safeway_lawsuit_hinges_on_this_klanera_law/",
    "relevance": 13,
    "score": null,
@@ -5783,12 +6444,18 @@
     }
    },
    "title": "Marina Safeway lawsuit hinges on this Klan-era law",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xlhdfk": {
    "author": "holdontoyourbuttress",
    "author_url": "https://www.reddit.com/user/holdontoyourbuttress",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793574702,
    "domain": "self.sanfrancisco",
@@ -5811,6 +6478,7 @@
    "last_seen": "2026-11-01T23:37:02+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xlhdfk/even_if_you_know_nothing_about_their_positions/",
    "relevance": 16,
    "score": null,
@@ -5852,12 +6520,17 @@
     }
    },
    "title": "Even if you know nothing about their positions, Chan's donors vs. Weiner's should tell you a lot.",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xlsrnn": {
    "author": "Particular_Pound3286",
    "author_url": "https://www.reddit.com/user/Particular_Pound3286",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793611947,
    "domain": "self.AskSF",
@@ -5877,6 +6550,7 @@
    "last_seen": "2026-11-06T17:58:30+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xlsrnn/howwhere_to_find_housing/",
    "relevance": 14,
    "score": null,
@@ -5901,12 +6575,17 @@
     }
    },
    "title": "How/Where to Find Housing",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xltk9g": {
    "author": "marinagirl101",
    "author_url": "https://www.reddit.com/user/marinagirl101",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793614907,
    "domain": "self.BayAreaRealEstate",
@@ -5926,6 +6605,7 @@
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xltk9g/anthropic/",
    "relevance": 20,
    "score": null,
@@ -5950,12 +6630,18 @@
     }
    },
    "title": "Anthropic",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xlxe9m": {
    "author": "PacificaPal",
    "author_url": "https://www.reddit.com/user/PacificaPal",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793626666,
    "domain": "missionlocal.org",
@@ -5976,6 +6662,7 @@
    "last_seen": "2026-11-04T09:17:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xlxe9m/housing_affordability_here_are_san_francisco/",
    "relevance": 14,
    "score": null,
@@ -6001,12 +6688,18 @@
     }
    },
    "title": "Housing affordability: Here are San Francisco officials' plans",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xm0br8": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793633534,
    "domain": "missionlocal.org",
@@ -6027,6 +6720,7 @@
    "last_seen": "2026-11-04T01:23:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xm0br8/we_asked_every_sf_politician_and_major_candidate/",
    "relevance": 14,
    "score": null,
@@ -6052,12 +6746,18 @@
     }
    },
    "title": "We asked every S.F. politician and major candidate: How would you fix housing affordability?",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xmd0l6": {
    "author": "ken-reddit",
    "author_url": "https://www.reddit.com/user/ken-reddit",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793661995,
    "domain": "self.AskSF",
@@ -6077,6 +6777,7 @@
    "last_seen": "2026-11-08T15:14:12+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xmd0l6/city_says_lower_duplex_unit_currently_used_by/",
    "relevance": 14,
    "score": null,
@@ -6101,12 +6802,17 @@
     }
    },
    "title": "City says lower duplex unit, currently used by family as a residence, is an abandoned storefront",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xme8dd": {
    "author": "Nothingther3",
    "author_url": "https://www.reddit.com/user/Nothingther3",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793665095,
    "domain": "self.AskSF",
@@ -6126,6 +6832,7 @@
    "last_seen": "2026-11-08T15:14:12+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xme8dd/advice_application_sent_and_showing_for_an/",
    "relevance": 14,
    "score": null,
@@ -6150,12 +6857,17 @@
     }
    },
    "title": "Advice: application sent and showing for an apartment unit (1bd1br) and they already bumped the rent 30%",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xmeajl": {
    "author": "Nothingther3",
    "author_url": "https://www.reddit.com/user/Nothingther3",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793665257,
    "domain": "self.SFBayHousing",
@@ -6175,6 +6887,7 @@
    "last_seen": "2026-11-03T06:50:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xmeajl/advice_application_sent_and_showing_for_an/",
    "relevance": 14,
    "score": null,
@@ -6199,12 +6912,18 @@
     }
    },
    "title": "Advice: Application sent and showing for an apartment done. Waiting for landlord approval but now the rent price went up 30%",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xmf5p1": {
    "author": "sulgridzeli",
    "author_url": "https://www.reddit.com/user/sulgridzeli",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793667662,
    "domain": "self.BayAreaRealEstate",
@@ -6220,11 +6939,12 @@
     "housing"
    ],
    "id": "t3_1xmf5p1",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xmf5p1/how_to_learn_about_sf_real_estate/",
    "relevance": 22,
    "score": null,
@@ -6250,12 +6970,17 @@
     }
    },
    "title": "How to Learn about SF Real Estate",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xmlqjn": {
    "author": "OmniGecko",
    "author_url": "https://www.reddit.com/user/OmniGecko",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793687613,
    "domain": "self.BayAreaRealEstate",
@@ -6274,6 +6999,7 @@
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xmlqjn/getting_to_40_down/",
    "relevance": 14,
    "score": null,
@@ -6290,12 +7016,18 @@
     }
    },
    "title": "Getting to 40% down...",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xmngte": {
    "author": "Own_Original_1770",
    "author_url": "https://www.reddit.com/user/Own_Original_1770",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793694145,
    "domain": "i.redd.it",
@@ -6314,6 +7046,7 @@
    "last_seen": "2026-11-17T13:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xmngte/looking_for_suggestions_on_buying_a_house_in_the/",
    "relevance": 14,
    "score": null,
@@ -6330,12 +7063,18 @@
     }
    },
    "title": "Looking for suggestions on buying a house in the East Richmond Heights area?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xntd3j": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793811374,
    "domain": "sfchronicle.com",
@@ -6356,6 +7095,7 @@
    "last_seen": "2026-11-05T15:31:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xntd3j/san_francisco_just_voted_to_increase_its/",
    "relevance": 14,
    "score": null,
@@ -6381,12 +7121,18 @@
     }
    },
    "title": "San Francisco just voted to increase its affordable housing fund to $125 million annually.",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xnuhj9": {
    "author": "isis285",
    "author_url": "https://www.reddit.com/user/isis285",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793813851,
    "domain": "self.BayAreaRealEstate",
@@ -6411,6 +7157,7 @@
    "last_seen": "2026-11-17T13:30:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xnuhj9/sell_condo_in_sj_or_keep/",
    "relevance": 31,
    "score": null,
@@ -6447,12 +7194,18 @@
     }
    },
    "title": "Sell condo in SJ or keep",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xo4tl5": {
    "author": "FunHour3717",
    "author_url": "https://www.reddit.com/user/FunHour3717",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793838861,
    "domain": "redfin.com",
@@ -6472,6 +7225,7 @@
    "last_seen": "2026-11-17T13:30:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xo4tl5/why_this_house_not_selling/",
    "relevance": 12,
    "score": null,
@@ -6496,12 +7250,18 @@
     }
    },
    "title": "Why this house not selling?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xo7rnd": {
    "author": "External_Koala971",
    "author_url": "https://www.reddit.com/user/External_Koala971",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793847429,
    "domain": "sfchronicle.com",
@@ -6521,6 +7281,7 @@
    "last_seen": "2026-11-07T20:53:47+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xo7rnd/sf_voters_boost_affordablehousing_funding_but/",
    "relevance": 13,
    "score": null,
@@ -6545,12 +7306,18 @@
     }
    },
    "title": "S.F. voters boost affordable-housing funding, but plan to tap property-sale taxes undecided",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xo9ltv": {
    "author": "Alternative_Stage306",
    "author_url": "https://www.reddit.com/user/Alternative_Stage306",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793853078,
    "domain": "self.sanfrancisco",
@@ -6567,7 +7334,7 @@
     "Ingleside"
    ],
    "id": "t3_1xo9ltv",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-08T00:37:22+00:00",
    "neighborhoods": [
@@ -6577,6 +7344,7 @@
    "out_of_area": [
     "south bay"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xo9ltv/most_underrated_up_and_coming_neighborhoods/",
    "relevance": 12,
    "score": null,
@@ -6610,12 +7378,17 @@
     }
    },
    "title": "most underrated, up and coming neighborhoods?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xopjhh": {
    "author": "jillianiles",
    "author_url": "https://www.reddit.com/user/jillianiles",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793901654,
    "domain": "sfstandard.com",
@@ -6635,6 +7408,7 @@
    "last_seen": "2026-11-08T15:14:05+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xopjhh/one_of_market_streets_most_iconic_buildings_faces/",
    "relevance": 13,
    "score": null,
@@ -6659,12 +7433,18 @@
     }
    },
    "title": "One of Market Street's most iconic buildings faces an uncertain future",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xoss0j": {
    "author": "skippy2k",
    "author_url": "https://www.reddit.com/user/skippy2k",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793909126,
    "domain": "self.BayAreaRealEstate",
@@ -6684,6 +7464,7 @@
    "last_seen": "2026-11-17T13:30:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xoss0j/renovation_update_process_things_i_should_know/",
    "relevance": 20,
    "score": null,
@@ -6708,12 +7489,18 @@
     }
    },
    "title": "Renovation / Update Process? Things I should know?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xossng": {
    "author": "SanFranciscoMan89",
    "author_url": "https://www.reddit.com/user/SanFranciscoMan89",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793909168,
    "domain": "redf.in",
@@ -6732,7 +7519,7 @@
     "Downtown SF"
    ],
    "id": "t3_1xossng",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:30:18+00:00",
    "neighborhoods": [
@@ -6743,6 +7530,7 @@
     "oakland",
     "the peninsula"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xossng/you_can_still_buy_in_the_east_bay_for_under_1m/",
    "relevance": 14,
    "score": null,
@@ -6785,12 +7573,18 @@
     }
    },
    "title": "You can still buy in the East Bay for under $1M",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xozwl1": {
    "author": "unknown",
    "author_url": null,
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793927520,
    "domain": "hoodline.com",
@@ -6810,6 +7604,7 @@
    "last_seen": "2026-11-17T13:30:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xozwl1/someone_should_post_this_on_the_san_francisco_sub/",
    "relevance": 13,
    "score": null,
@@ -6834,12 +7629,18 @@
     }
    },
    "title": "Someone should post this on the San Francisco sub",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xphjqi": {
    "author": "FlowMastersPlumbing",
    "author_url": "https://www.reddit.com/user/FlowMastersPlumbing",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1793983490,
    "domain": "self.BayAreaRealEstate",
@@ -6862,7 +7663,7 @@
     "millbrae"
    ],
    "id": "t3_1xphjqi",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:30:17+00:00",
    "neighborhoods": [],
@@ -6876,6 +7677,7 @@
     "san bruno",
     "south san francisco"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xphjqi/selling_a_house_in_san_mateo_county_a_lot_of/",
    "relevance": 24,
    "score": null,
@@ -6924,12 +7726,18 @@
     }
    },
    "title": "Selling a house in San Mateo County? A lot of cities make you test or fix your sewer line first. Here’s the city by city list.",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xpkqup": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793990853,
    "domain": "self.BayAreaRealEstate",
@@ -7002,6 +7810,7 @@
     "san bruno",
     "san jose"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xpkqup/open_houses_nov_78_san_francisco_pacific_heights/",
    "relevance": 19,
    "score": null,
@@ -7062,12 +7871,18 @@
     }
    },
    "title": "Open Houses Nov 7-8: San Francisco: Pacific Heights, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xpkr2i": {
    "author": "_TurboHome",
    "author_url": "https://www.reddit.com/user/_TurboHome",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793990869,
    "domain": "self.BayAreaRealEstate",
@@ -7091,6 +7906,7 @@
    "last_seen": "2026-11-17T13:30:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xpkr2i/prop_37_passed_with_a_61_majority_will_it_provide/",
    "relevance": 35,
    "score": null,
@@ -7133,12 +7949,18 @@
     }
    },
    "title": "Prop 37 Passed with a 61% majority. Will it provide a viable alternative to conventional financing?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xplo1z": {
    "author": "Remarkable_Host6827",
    "author_url": "https://www.reddit.com/user/Remarkable_Host6827",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1793993008,
    "domain": "missionlocal.org",
@@ -7158,6 +7980,7 @@
    "last_seen": "2026-11-10T01:32:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xplo1z/sf_to_get_925_million_gift_to_tackle_conditions/",
    "relevance": 12,
    "score": null,
@@ -7182,12 +8005,18 @@
     }
    },
    "title": "S.F. to get $9.25 million gift to tackle conditions at Mission BART plazas",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xptsl9": {
    "author": "Total-Business7070",
    "author_url": "https://www.reddit.com/user/Total-Business7070",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794014316,
    "domain": "self.SFBayHousing",
@@ -7222,6 +8051,7 @@
     "daly city",
     "oakland"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xptsl9/sf_apartments_tours_this_weekend_updated/",
    "relevance": 12,
    "score": null,
@@ -7267,12 +8097,17 @@
     }
    },
    "title": "SF Apartments Tours This Weekend (Updated Continuously!)",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xpynyg": {
    "author": "350HP",
    "author_url": "https://www.reddit.com/user/350HP",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794029789,
    "domain": "redfin.com",
@@ -7293,6 +8128,7 @@
    "last_seen": "2026-11-17T13:30:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xpynyg/why_is_this_house_not_selling_300k_price_drop/",
    "relevance": 19,
    "score": null,
@@ -7325,12 +8161,18 @@
     }
    },
    "title": "Why is this house not selling? $300k price drop over a year in a great zip code with nothing obviously wrong",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xq2xl1": {
    "author": "Retumbo77",
    "author_url": "https://www.reddit.com/user/Retumbo77",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794045932,
    "domain": "self.BayAreaRealEstate",
@@ -7352,6 +8194,7 @@
    "last_seen": "2026-11-17T13:30:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xq2xl1/has_anyone_successfully_sold_their_own_home_with/",
    "relevance": 20,
    "score": null,
@@ -7385,12 +8228,18 @@
     }
    },
    "title": "Has anyone successfully sold their own home with a low price flat-fee MLS listing?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xr1t3c": {
    "author": "Foodieatheart917",
    "author_url": "https://www.reddit.com/user/Foodieatheart917",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794153819,
    "domain": "self.BayAreaRealEstate",
@@ -7411,6 +8260,7 @@
    "last_seen": "2026-11-17T13:30:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xr1t3c/renting_to_buying/",
    "relevance": 24,
    "score": null,
@@ -7436,12 +8286,18 @@
     }
    },
    "title": "Renting to buying?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xr39jn": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794157446,
    "domain": "sfgate.com",
@@ -7461,6 +8317,7 @@
    "last_seen": "2026-11-11T21:59:10+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xr39jn/san_francisco_supervisor_wants_to_permanently/",
    "relevance": 13,
    "score": null,
@@ -7485,12 +8342,18 @@
     }
    },
    "title": "San Francisco supervisor wants to permanently close Castro gas station",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xrggfu": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794192626,
    "domain": "sfchronicle.com",
@@ -7510,6 +8373,7 @@
    "last_seen": "2026-11-12T11:13:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xrggfu/san_francisco_approves_controversial_marina/",
    "relevance": 13,
    "score": null,
@@ -7534,12 +8398,18 @@
     }
    },
    "title": "San Francisco approves controversial Marina Safeway project",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xrs8ey": {
    "author": "PacificaPal",
    "author_url": "https://www.reddit.com/user/PacificaPal",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794232461,
    "domain": "self.bayarea",
@@ -7561,6 +8431,7 @@
    "last_seen": "2026-11-10T23:26:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xrs8ey/on_the_eve_of_ai_ipo_san_francisco_real_estate/",
    "relevance": 16,
    "score": null,
@@ -7587,12 +8458,17 @@
     }
    },
    "title": "On the eve of AI IPO, San Francisco real estate people speculate on effect, from already factored in to spill over to surrounding areas",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xrzj48": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794248927,
    "domain": "sfchronicle.com",
@@ -7612,6 +8488,7 @@
    "last_seen": "2026-11-10T23:26:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xrzj48/san_francisco_approves_848_homes_at_marina/",
    "relevance": 13,
    "score": null,
@@ -7636,12 +8513,18 @@
     }
    },
    "title": "San Francisco approves 848 homes at Marina Safeway despite legal challenges",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xs2y46": {
    "author": "wentImmediate",
    "author_url": "https://www.reddit.com/user/wentImmediate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794256520,
    "domain": "self.sanfrancisco",
@@ -7661,6 +8544,7 @@
    "last_seen": "2026-11-12T18:57:41+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xs2y46/sf_rec_parks_has_a_year_to_decide_how_to_spend_a/",
    "relevance": 12,
    "score": null,
@@ -7685,12 +8569,17 @@
     }
    },
    "title": "SF Rec & Parks has a year to decide how to spend a $61 million donation - what are your ideas?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xsasu5": {
    "author": "marrorerra",
    "author_url": "https://www.reddit.com/user/marrorerra",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794276414,
    "domain": "self.bayarea",
@@ -7710,6 +8599,7 @@
    "last_seen": "2026-11-10T23:26:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xsasu5/im_looking_for_an_interior_designer_in_san/",
    "relevance": 11,
    "score": null,
@@ -7734,12 +8624,17 @@
     }
    },
    "title": "I’m looking for an interior designer in San Francisco for a luxury whole-home renovation. Who would you recommend?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xse6bo": {
    "author": "MadameDuChat",
    "author_url": "https://www.reddit.com/user/MadameDuChat",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1794286716,
    "domain": "self.BayAreaRealEstate",
@@ -7763,7 +8658,7 @@
     "san diego"
    ],
    "id": "t3_1xse6bo",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:30:16+00:00",
    "neighborhoods": [],
@@ -7772,6 +8667,7 @@
     "oakland",
     "san diego"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xse6bo/how_common_is_it_to_buy_in_sf_or_berkeley_without/",
    "relevance": 32,
    "score": null,
@@ -7826,12 +8722,18 @@
     }
    },
    "title": "How common is it to buy in SF or Berkeley without paying all cash?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xsqc6w": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794325772,
    "domain": "missionlocal.org",
@@ -7851,6 +8753,7 @@
    "last_seen": "2026-11-13T00:26:05+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xsqc6w/san_francisco_social_housing_measure_loses_after/",
    "relevance": 13,
    "score": null,
@@ -7875,12 +8778,18 @@
     }
    },
    "title": "San Francisco ‘social housing’ measure loses after heavy real-estate opposition",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xsrmwh": {
    "author": "A-du_homes",
    "author_url": "https://www.reddit.com/user/A-du_homes",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794328685,
    "domain": "a-du.homes",
@@ -7900,6 +8809,7 @@
    "last_seen": "2026-11-17T13:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xsrmwh/i_got_tired_of_digging_through_city_websites_for/",
    "relevance": 22,
    "score": null,
@@ -7924,12 +8834,19 @@
     }
    },
    "title": "I got tired of digging through city websites for pre-approved ADU plans to recommend clients, so I put every one I could find in one place",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xsscp1": {
    "author": "UberDrive",
    "author_url": "https://www.reddit.com/user/UberDrive",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794330276,
    "domain": "sfchronicle.com",
@@ -7949,6 +8866,7 @@
    "last_seen": "2026-11-13T00:26:05+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xsscp1/anthropic_commits_50_million_to_bay_area/",
    "relevance": 12,
    "score": null,
@@ -7973,12 +8891,18 @@
     }
    },
    "title": "Anthropic commits $50 million to Bay Area philanthropy as it seeks up to $1.4 trillion valuation",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xssd38": {
    "author": "UberDrive",
    "author_url": "https://www.reddit.com/user/UberDrive",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794330300,
    "domain": "sfchronicle.com",
@@ -7998,6 +8922,7 @@
    "last_seen": "2026-11-10T23:26:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xssd38/anthropic_commits_50_million_to_bay_area/",
    "relevance": 12,
    "score": null,
@@ -8022,12 +8947,19 @@
     }
    },
    "title": "Anthropic commits $50 million to Bay Area philanthropy as it seeks up to $1.4 trillion valuation",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xsumni": {
    "author": "Sweet_Ad7976",
    "author_url": "https://www.reddit.com/user/Sweet_Ad7976",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794335358,
    "domain": "self.BayAreaRealEstate",
@@ -8047,6 +8979,7 @@
    "last_seen": "2026-11-17T13:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xsumni/any_successful_fsbo_in_bayarea_for_2m_house/",
    "relevance": 19,
    "score": null,
@@ -8071,12 +9004,18 @@
     }
    },
    "title": "Any successful FSBO in bayarea for ~2M house",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xt0qcg": {
    "author": "DeadlyClowns",
    "author_url": "https://www.reddit.com/user/DeadlyClowns",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794349739,
    "domain": "self.BayAreaRealEstate",
@@ -8097,6 +9036,7 @@
    "last_seen": "2026-11-17T13:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xt0qcg/is_it_crazy_to_buy_an_700800k_townhouse_on_a_220k/",
    "relevance": 18,
    "score": null,
@@ -8129,12 +9069,18 @@
     }
    },
    "title": "Is it crazy to buy an $700-800k townhouse on a ~$220k income?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xt4yds": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794360945,
    "domain": "sfgate.com",
@@ -8157,6 +9103,7 @@
     "Sea Cliff"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xt4yds/guns_meth_and_7_dogs_found_in_raid_of_notorious/",
    "relevance": 13,
    "score": null,
@@ -8189,12 +9136,18 @@
     }
    },
    "title": "Guns, meth and 7 dogs found in raid of notorious $4.4M SF Sea Cliff mansion",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xt8r2e": {
    "author": "aosixers22",
    "author_url": "https://www.reddit.com/user/aosixers22",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1794372385,
    "domain": "self.BayAreaRealEstate",
@@ -8218,11 +9171,12 @@
     "000 square feet"
    ],
    "id": "t3_1xt8r2e",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xt8r2e/what_i_wish_id_known_before_buying_our_first_bay/",
    "relevance": 50,
    "score": null,
@@ -8277,12 +9231,17 @@
     }
    },
    "title": "What I wish I'd known before buying our first Bay Area home",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xtlteb": {
    "author": "Raid__Zero",
    "author_url": "https://www.reddit.com/user/Raid__Zero",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794413560,
    "domain": "self.SFBayHousing",
@@ -8305,6 +9264,7 @@
     "SoMa"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xtlteb/after_6_months_of_searching_i_got_a_lease_offer/",
    "relevance": 12,
    "score": null,
@@ -8337,12 +9297,18 @@
     }
    },
    "title": "After 6 months of searching I got a lease offer!",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xtm9in": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794414576,
    "domain": "sfgate.com",
@@ -8363,6 +9329,7 @@
    "last_seen": "2026-11-13T22:38:44+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xtm9in/marina_neighbors_federal_lawsuit_could_delay/",
    "relevance": 14,
    "score": null,
@@ -8388,12 +9355,18 @@
     }
    },
    "title": "Marina neighbors' federal lawsuit could delay city-approved 848-unit housing development at Safeway site",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xtpfdf": {
    "author": "humancrout0n",
    "author_url": "https://www.reddit.com/user/humancrout0n",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794421461,
    "domain": "self.AskSF",
@@ -8417,6 +9390,7 @@
     "Inner Richmond"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xtpfdf/rent_out_home/",
    "relevance": 18,
    "score": null,
@@ -8450,12 +9424,17 @@
     }
    },
    "title": "Rent out home",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xtqho2": {
    "author": "patchsour28",
    "author_url": "https://www.reddit.com/user/patchsour28",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794423852,
    "domain": "reddit.com",
@@ -8478,6 +9457,7 @@
     "Mission Bay"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xtqho2/looking_for_sf_housing/",
    "relevance": 15,
    "score": null,
@@ -8510,12 +9490,17 @@
     }
    },
    "title": "Looking for SF Housing",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xtql37": {
    "author": "ComprehensiveAd8804",
    "author_url": "https://www.reddit.com/user/ComprehensiveAd8804",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794424059,
    "domain": "self.BayAreaRealEstate",
@@ -8534,6 +9519,7 @@
    "last_seen": "2026-11-17T13:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xtql37/buying_a_house_in_peninsula_with_drywood_termites/",
    "relevance": 14,
    "score": null,
@@ -8550,12 +9536,18 @@
     }
    },
    "title": "Buying a house in peninsula with drywood termites, subterranean termites and dryrot/fungus is it worth the hassle ?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xtqow7": {
    "author": "ski802",
    "author_url": "https://www.reddit.com/user/ski802",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794424289,
    "domain": "self.SFBayHousing",
@@ -8575,6 +9567,7 @@
    "last_seen": "2026-11-11T22:00:25+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xtqow7/trade_sf_for_jackson_wy/",
    "relevance": 13,
    "score": null,
@@ -8599,12 +9592,17 @@
     }
    },
    "title": "Trade: SF For Jackson WY",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xttd3x": {
    "author": "Elegant_Fisherman484",
    "author_url": "https://www.reddit.com/user/Elegant_Fisherman484",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794430457,
    "domain": "self.BayAreaRealEstate",
@@ -8641,6 +9639,7 @@
     "orinda",
     "walnut creek"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xttd3x/buyrentlocation_questions_sf_eastbay/",
    "relevance": 17,
    "score": null,
@@ -8695,12 +9694,17 @@
     }
    },
    "title": "Buy/Rent/Location Questions SF & Eastbay",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xu0v2d": {
    "author": "Professional_Bug4351",
    "author_url": "https://www.reddit.com/user/Professional_Bug4351",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1794450149,
    "domain": "self.bayarea",
@@ -8721,11 +9725,12 @@
     "$320k"
    ],
    "id": "t3_1xu0v2d",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": true,
    "last_seen": "2026-11-13T08:02:05+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1xu0v2d/should_we_buy_a_house_any_time_soon/",
    "relevance": 40,
    "score": null,
@@ -8763,12 +9768,17 @@
     }
    },
    "title": "Should we buy a house any time soon?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xu2qlc": {
    "author": "berry106106",
    "author_url": "https://www.reddit.com/user/berry106106",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794455732,
    "domain": "self.BayAreaRealEstate",
@@ -8789,6 +9799,7 @@
    "last_seen": "2026-11-17T13:30:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xu2qlc/why_isnt_my_condo_in_california_selling_sb_326/",
    "relevance": 18,
    "score": null,
@@ -8821,12 +9832,18 @@
     }
    },
    "title": "Why isn’t my condo in California selling? SB 326?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xueoa9": {
    "author": "jeevithasellshome",
    "author_url": "https://www.reddit.com/user/jeevithasellshome",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794494903,
    "domain": "self.BayAreaRealEstate",
@@ -8845,6 +9862,7 @@
    "last_seen": "2026-11-17T13:30:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xueoa9/bay_area_buyers_would_you_rather_have_a_better/",
    "relevance": 14,
    "score": null,
@@ -8861,12 +9879,18 @@
     }
    },
    "title": "Bay Area buyers — would you rather have a better location or a better house?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xui1dz": {
    "author": "SimilarAd952",
    "author_url": "https://www.reddit.com/user/SimilarAd952",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794502585,
    "domain": "self.BayAreaRealEstate",
@@ -8888,6 +9912,7 @@
    "last_seen": "2026-11-17T13:30:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xui1dz/rant_about_buyers_market/",
    "relevance": 13,
    "score": null,
@@ -8928,12 +9953,18 @@
     }
    },
    "title": "Rant about Buyers Market",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xutla5": {
    "author": "BadBoyMikeBarnes",
    "author_url": "https://www.reddit.com/user/BadBoyMikeBarnes",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794529933,
    "domain": "sfexaminer.com",
@@ -8953,6 +9984,7 @@
    "last_seen": "2026-11-15T17:12:28+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xutla5/uc_law_sf_hastings_is_barreling_ahead_with_a_288/",
    "relevance": 13,
    "score": null,
@@ -8977,12 +10009,18 @@
     }
    },
    "title": "UC Law SF [Hastings] is barreling ahead with a $288 million redo of a historic tower [100 McAllister] - the transformation of the 28-story tower - once the West Coast’s tallest hotel skyscraper - into a modern hub of student housing, classrooms, athletics and more",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xvci8v": {
    "author": "Ok-Strategy-3259",
    "author_url": "https://www.reddit.com/user/Ok-Strategy-3259",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794587588,
    "domain": "sfchronicle.com",
@@ -9007,6 +10045,7 @@
     "Twin Peaks"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xvci8v/he_tried_and_failed_to_sell_this_twin_peaks_lot/",
    "relevance": 20,
    "score": null,
@@ -9048,12 +10087,18 @@
     }
    },
    "title": "He tried and failed to sell this Twin Peaks lot for $5.75 million. Now he’s giving it to S.F.",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xvckuc": {
    "author": "skippy2k",
    "author_url": "https://www.reddit.com/user/skippy2k",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794587749,
    "domain": "self.BayAreaRealEstate",
@@ -9077,6 +10122,7 @@
    "last_seen": "2026-11-17T13:30:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xvckuc/kitchen_remodel_costs_recently/",
    "relevance": 37,
    "score": null,
@@ -9119,12 +10165,18 @@
     }
    },
    "title": "Kitchen Remodel costs recently?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xvf5ns": {
    "author": "SFStandard",
    "author_url": "https://www.reddit.com/user/SFStandard",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794593421,
    "domain": "sfstandard.com",
@@ -9149,6 +10201,7 @@
    "out_of_area": [
     "new york city"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xvf5ns/bay_area_millionaire_renters_have_quadrupled/",
    "relevance": 14,
    "score": null,
@@ -9190,12 +10243,19 @@
     }
    },
    "title": "Bay Area millionaire renters have quadrupled since 2020",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xvgke9": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794596594,
    "domain": "self.BayAreaRealEstate",
@@ -9262,6 +10322,7 @@
     "san bruno",
     "san jose"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xvgke9/open_houses_nov_1415_san_francisco_noe_valley/",
    "relevance": 21,
    "score": null,
@@ -9320,12 +10381,18 @@
     }
    },
    "title": "Open Houses Nov 14-15: San Francisco: Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission, Bernal Heights",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xvjyum": {
    "author": "Total-Business7070",
    "author_url": "https://www.reddit.com/user/Total-Business7070",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794604499,
    "domain": "self.SFBayHousing",
@@ -9353,6 +10420,7 @@
     "Pacific Heights"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xvjyum/sf_apartments_tours_this_weekend_and_realtime/",
    "relevance": 17,
    "score": null,
@@ -9388,12 +10456,17 @@
     }
    },
    "title": "SF Apartments Tours This Weekend (and Realtime Alerts!)",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xw9z5i": {
    "author": "Honest-Antelope7143",
    "author_url": "https://www.reddit.com/user/Honest-Antelope7143",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794681950,
    "domain": "self.AskSF",
@@ -9413,6 +10486,7 @@
    "last_seen": "2026-11-17T13:28:33+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xw9z5i/facing_ellis_after_a_failed_buyout/",
    "relevance": 14,
    "score": null,
@@ -9437,12 +10511,17 @@
     }
    },
    "title": "Facing Ellis after a Failed Buyout",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xwis3u": {
    "author": "NewspaperBackground",
    "author_url": "https://www.reddit.com/user/NewspaperBackground",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1794705663,
    "domain": "self.AskSF",
@@ -9456,11 +10535,12 @@
     "planning to buy"
    ],
    "id": "t3_1xwis3u",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-11-17T13:28:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xwis3u/aventon_purchase_in_sf_what_shop/",
    "relevance": 14,
    "score": null,
@@ -9477,12 +10557,17 @@
     }
    },
    "title": "Aventon purchase in SF - what shop?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xwop4b": {
    "author": "roxymao",
    "author_url": "https://www.reddit.com/user/roxymao",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794725101,
    "domain": "self.BayAreaRealEstate",
@@ -9505,6 +10590,7 @@
     "Bernal Heights"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xwop4b/we_turned_a_sf_duplex_into_our_dream_home_now/",
    "relevance": 16,
    "score": null,
@@ -9537,12 +10623,17 @@
     }
    },
    "title": "We turned a SF duplex into our dream home. Now we’re selling it.",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xx7xju": {
    "author": "Minute-Instance-4547",
    "author_url": "https://www.reddit.com/user/Minute-Instance-4547",
+   "base_is_lead": false,
+   "base_verdict": "hot",
    "comments": null,
    "created_utc": 1794779734,
    "domain": "self.SFBayHousing",
@@ -9569,6 +10660,7 @@
     "Inner Mission"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xx7xju/3br1ba_victorian_flat_in_bernal_heights_6300/",
    "relevance": 25,
    "score": null,
@@ -9611,12 +10703,18 @@
     }
    },
    "title": "3BR/1BA Victorian flat in Bernal Heights, $6,300, available Dec 20",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1xxtkgn": {
    "author": "sfgate",
    "author_url": "https://www.reddit.com/user/sfgate",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794845939,
    "domain": "sfgate.com",
@@ -9639,6 +10737,7 @@
     "Noe Valley"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xxtkgn/san_francsico_couple_making_153k_trades_noe/",
    "relevance": 15,
    "score": null,
@@ -9671,12 +10770,18 @@
     }
    },
    "title": "San Francsico couple making $153K trades Noe Valley two-bedroom for 300-square-foot Tenderloin studio — but keeps $300 gym membership",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xxun8n": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794848346,
    "domain": "sfchronicle.com",
@@ -9696,6 +10801,7 @@
    "last_seen": "2026-11-17T13:30:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xxun8n/home_values_in_these_bay_area_cities_are_the/",
    "relevance": 13,
    "score": null,
@@ -9720,12 +10826,19 @@
     }
    },
    "title": "Home values in these Bay Area cities are the lowest they’ve been in a decade",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xxxigt": {
    "author": "mfollow30",
    "author_url": "https://www.reddit.com/user/mfollow30",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794854708,
    "domain": "self.BayAreaRealEstate",
@@ -9746,6 +10859,7 @@
    "last_seen": "2026-11-17T13:30:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xxxigt/selling_our_sfh_in_95118_exploring_an_offmarket/",
    "relevance": 22,
    "score": null,
@@ -9771,12 +10885,18 @@
     }
    },
    "title": "Selling Our SFH in 95118 – Exploring an Off-Market Sale, No Listing Agents",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1xy0oed": {
    "author": "NoAcanthaceae3152",
    "author_url": "https://www.reddit.com/user/NoAcanthaceae3152",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794861830,
    "domain": "self.AskSF",
@@ -9802,6 +10922,7 @@
     "Alamo Square"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xy0oed/need_help_choosing_an_apartmentneighborhood_by/",
    "relevance": 22,
    "score": null,
@@ -9843,12 +10964,17 @@
     }
    },
    "title": "Need help choosing an apartment/neighborhood by tomorrow: Alamo Square vs. Lower Nob Hill",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xy1p8f": {
    "author": "lillystevensxoxo",
    "author_url": "https://www.reddit.com/user/lillystevensxoxo",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794864170,
    "domain": "self.AskSF",
@@ -9870,6 +10996,7 @@
     "Outer Richmond"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1xy1p8f/outer_richmond_1br/",
    "relevance": 11,
    "score": null,
@@ -9894,12 +11021,17 @@
     }
    },
    "title": "Outer Richmond 1BR",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xy5whv": {
    "author": "BadBoyMikeBarnes",
    "author_url": "https://www.reddit.com/user/BadBoyMikeBarnes",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794874664,
    "domain": "sfchronicle.com",
@@ -9920,6 +11052,7 @@
    "last_seen": "2026-11-17T13:28:23+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xy5whv/herb_caens_longtime_san_francisco_home_at_2401/",
    "relevance": 20,
    "score": null,
@@ -9952,12 +11085,18 @@
     }
    },
    "title": "Herb Caen’s longtime San Francisco home at 2401 Broadway hits the market for $6.5M",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xy8gfm": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794881873,
    "domain": "missionlocal.org",
@@ -9978,6 +11117,7 @@
    "last_seen": "2026-11-17T13:28:23+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xy8gfm/sf_historic_preservation_proposal_sunk_after/",
    "relevance": 14,
    "score": null,
@@ -10003,12 +11143,18 @@
     }
    },
    "title": "S.F. historic preservation proposal sunk after YIMBY pushback",
+   "triage": [
+    "Older than 5 days",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1xydkt7": {
    "author": "Severe-Week2069",
    "author_url": "https://www.reddit.com/user/Severe-Week2069",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": null,
    "created_utc": 1794898183,
    "domain": "self.SFBayHousing",
@@ -10028,6 +11174,7 @@
    "last_seen": "2026-11-17T13:29:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xydkt7/sf_studio1_br_recommendations/",
    "relevance": 14,
    "score": null,
@@ -10052,12 +11199,17 @@
     }
    },
    "title": "SF Studio/1 BR Recommendations",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y3zgq2": {
    "author": "jeevithasellshome",
    "author_url": "https://www.reddit.com/user/jeevithasellshome",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 47,
    "created_utc": 1795481304,
    "domain": "self.BayAreaRealEstate",
@@ -10073,10 +11225,11 @@
    ],
    "id": "t3_1y3zgq2",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:45+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y3zgq2/bay_area_buyers_whats_stopping_you_from_making_an/",
    "relevance": 21,
    "score": 0,
@@ -10101,12 +11254,18 @@
     }
    },
    "title": "Bay Area buyers — what’s stopping you from making an offer on a house you actually like?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1y47726": {
    "author": "pinkblueberr",
    "author_url": "https://www.reddit.com/user/pinkblueberr",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 106,
    "created_utc": 1795505781,
    "domain": "self.BayAreaRealEstate",
@@ -10121,10 +11280,11 @@
    ],
    "id": "t3_1y47726",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y47726/is_anyone_house_poor_and_happy_here/",
    "relevance": 14,
    "score": 83,
@@ -10141,12 +11301,19 @@
     }
    },
    "title": "Is anyone house poor AND happy here?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "50+ comments already"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1y53n1j": {
    "author": "Remy_Buddha",
    "author_url": "https://www.reddit.com/user/Remy_Buddha",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 13,
    "created_utc": 1795600881,
    "domain": "self.BayAreaRealEstate",
@@ -10163,10 +11330,11 @@
    ],
    "id": "t3_1y53n1j",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y53n1j/was_your_offer_not_accepted/",
    "relevance": 27,
    "score": 16,
@@ -10199,12 +11367,18 @@
     }
    },
    "title": "Was your offer not accepted?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1y59710": {
    "author": "goodinvestmentio",
    "author_url": "https://www.reddit.com/user/goodinvestmentio",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 11,
    "created_utc": 1795618165,
    "domain": "reddit.com",
@@ -10222,13 +11396,14 @@
    ],
    "id": "t3_1y59710",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [
     "Inner Mission",
     "Mission Bay"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y59710/oc_from_2019_to_2025_the_monthly_mortgage_payment/",
    "relevance": 18,
    "score": 12,
@@ -10262,12 +11437,18 @@
     }
    },
    "title": "[OC] From 2019 to 2025, the monthly mortgage payment on the median San Francisco home rose over $1,900 to a total monthly mortgage payment of over $7,000",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y5ge9y": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 1,
    "created_utc": 1795634936,
    "domain": "self.BayAreaRealEstate",
@@ -10285,10 +11466,11 @@
    ],
    "id": "t3_1y5ge9y",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5ge9y/sf_flood_real_estate_how_to_check_if_a_specific/",
    "relevance": 14,
    "score": 4,
@@ -10315,12 +11497,17 @@
     }
    },
    "title": "SF Flood & Real Estate: How to check if a specific SF address floods: 4 flood maps, and they don't agree",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y5r8z8": {
    "author": "Willing_Fall22",
    "author_url": "https://www.reddit.com/user/Willing_Fall22",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 14,
    "created_utc": 1795665229,
    "domain": "self.BayAreaRealEstate",
@@ -10338,12 +11525,13 @@
    ],
    "id": "t3_1y5r8z8",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [
     "Sunnyside"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5r8z8/is_sf_sfh_growth_softening/",
    "relevance": 21,
    "score": 5,
@@ -10384,12 +11572,17 @@
     }
    },
    "title": "Is SF SFH growth softening?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y5t3lp": {
    "author": "Accomplished-Hen",
    "author_url": "https://www.reddit.com/user/Accomplished-Hen",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 178,
    "created_utc": 1795671251,
    "domain": "self.BayAreaRealEstate",
@@ -10409,10 +11602,11 @@
    ],
    "id": "t3_1y5t3lp",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5t3lp/are_people_really_buying_in_the_bay_with_a_20/",
    "relevance": 35,
    "score": 106,
@@ -10455,12 +11649,19 @@
     }
    },
    "title": "Are people really buying in the Bay with a 20% down payment?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days",
+    "50+ comments already"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1y5tli8": {
    "author": "GarmeerGirl",
    "author_url": "https://www.reddit.com/user/GarmeerGirl",
+   "base_is_lead": false,
+   "base_verdict": "hot",
    "comments": 45,
    "created_utc": 1795672926,
    "domain": "self.RealEstate",
@@ -10481,10 +11682,11 @@
    ],
    "id": "t3_1y5tli8",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:46+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:10+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/RealEstate/comments/1y5tli8/which_of_these_is_the_better_property_to_buy/",
    "relevance": 24,
    "score": 0,
@@ -10521,12 +11723,17 @@
     }
    },
    "title": "Which of these is the better property to buy? Guess which one I signed tonight. I’m not sure if I chose the right one.",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1y6fssr": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 4,
    "created_utc": 1795739222,
    "domain": "self.BayAreaRealEstate",
@@ -10550,8 +11757,8 @@
    ],
    "id": "t3_1y6fssr",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -10565,6 +11772,7 @@
     "St. Francis Wood"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y6fssr/open_houses_nov_2829_san_francisco_lower_pacific/",
    "relevance": 21,
    "score": 0,
@@ -10606,12 +11814,18 @@
     }
    },
    "title": "Open Houses Nov 28-29: San Francisco: Lower Pacific Heights, Cow Hollow, Russian Hill, Noe Valley, Potrero Hill",
+   "triage": [
+    "Older than 5 days",
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y72iqy": {
    "author": "ScaryAd2405",
    "author_url": "https://www.reddit.com/user/ScaryAd2405",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 1,
    "created_utc": 1795809550,
    "domain": "self.SFBayHousing",
@@ -10628,12 +11842,13 @@
    ],
    "id": "t3_1y72iqy",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:43+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:05+00:00",
    "neighborhoods": [
     "SoMa"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1y72iqy/1b1b_lease_in_soma_square_apts/",
    "relevance": 12,
    "score": 8,
@@ -10666,12 +11881,18 @@
     }
    },
    "title": "1b/1b lease in soma square apts",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y8nhwo": {
    "author": "Stunning_Peace_3159",
    "author_url": "https://www.reddit.com/user/Stunning_Peace_3159",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 34,
    "created_utc": 1795981342,
    "domain": "self.SFBayHousing",
@@ -10693,8 +11914,8 @@
    ],
    "id": "t3_1y8nhwo",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:43+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:05+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -10708,6 +11929,7 @@
     "Cole Valley"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1y8nhwo/looking_for_a_1br_or_large_studio_in_sf_3000/",
    "relevance": 14,
    "score": 0,
@@ -10740,12 +11962,18 @@
     }
    },
    "title": "Looking for a 1BR or large studio in SF – $3,000 budget",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1y8wiyc": {
    "author": "NayNayTuTu",
    "author_url": "https://www.reddit.com/user/NayNayTuTu",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 31,
    "created_utc": 1796005891,
    "domain": "self.BayAreaRealEstate",
@@ -10760,10 +11988,11 @@
    ],
    "id": "t3_1y8wiyc",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y8wiyc/finding_the_right_agent/",
    "relevance": 14,
    "score": 8,
@@ -10780,12 +12009,18 @@
     }
    },
    "title": "Finding the right agent?",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1y9hvgg": {
    "author": "tinaturner9999",
    "author_url": "https://www.reddit.com/user/tinaturner9999",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 0,
    "created_utc": 1796068200,
    "domain": "self.BayAreaRealEstate",
@@ -10804,10 +12039,11 @@
    ],
    "id": "t3_1y9hvgg",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y9hvgg/thinking_of_buying_or_renting_at_bayside_commons/",
    "relevance": 30,
    "score": 14,
@@ -10842,12 +12078,18 @@
     }
    },
    "title": "Thinking of buying or renting at Bayside Commons in Albany? Watch out for Airbnbs, constant short-term guests, zero parking, and neglected maintenance.",
+   "triage": [
+    "Not clearly San Francisco",
+    "Older than 5 days"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1ya5ejb": {
    "author": "FinTecGeek",
    "author_url": "https://www.reddit.com/user/FinTecGeek",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 28,
    "created_utc": 1796137003,
    "domain": "self.RealEstate",
@@ -10864,10 +12106,11 @@
    ],
    "id": "t3_1ya5ejb",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:46+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/RealEstate/comments/1ya5ejb/what_is_negative_leverage_and_what_does_it_have/",
    "relevance": 14,
    "score": 5,
@@ -10893,12 +12136,17 @@
     }
    },
    "title": "What is negative leverage, and what does it have to do with Blackstone pulling their properties back off the market?",
+   "triage": [
+    "Older than 5 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1ya87wp": {
    "author": "Zestyclose-Plantain8",
    "author_url": "https://www.reddit.com/user/Zestyclose-Plantain8",
+   "base_is_lead": false,
+   "base_verdict": "hot",
    "comments": 6,
    "created_utc": 1796143485,
    "domain": "self.SFBayHousing",
@@ -10919,8 +12167,8 @@
    ],
    "id": "t3_1ya87wp",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:42+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:05+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -10928,6 +12176,7 @@
     "SoMa"
    ],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1ya87wp/3095_500ft2_1br1ba_apartment_in_xx_elgin_park_san/",
    "relevance": 24,
    "score": 6,
@@ -10971,12 +12220,18 @@
     }
    },
    "title": "$3,095 / 500ft2 -1BR1BA apartment in xx Elgin Park San Francisco, CA 94103",
+   "triage": [
+    "Older than 5 days",
+    "Renter looking for a place"
+   ],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1ycun12": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 0,
    "created_utc": 1796406779,
    "domain": "self.BayAreaRealEstate",
@@ -11001,8 +12256,8 @@
    ],
    "id": "t3_1ycun12",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:06+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11018,6 +12273,7 @@
    "out_of_area": [
     "nevada"
    ],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ycun12/open_houses_dec_56_san_francisco_noe_valley/",
    "relevance": 19,
    "score": 4,
@@ -11074,12 +12330,17 @@
     }
    },
    "title": "Open Houses Dec 5-6: San Francisco: Noe Valley, Haight-Ashbury, Bernal Heights, Outer Parkside, Visitacion Valley",
+   "triage": [
+    "Roundup or data post"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1yd70bd": {
    "author": "skippy2k",
    "author_url": "https://www.reddit.com/user/skippy2k",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 48,
    "created_utc": 1796439665,
    "domain": "self.BayAreaRealEstate",
@@ -11095,10 +12356,11 @@
    ],
    "id": "t3_1yd70bd",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:43+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yd70bd/absurd_contractor_quotes_for_a_kitchen_renovation/",
    "relevance": 11,
    "score": 18,
@@ -11123,12 +12385,17 @@
     }
    },
    "title": "Absurd contractor quotes for a kitchen renovation? Or normal?",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1ydujix": {
    "author": "mossterz",
    "author_url": "https://www.reddit.com/user/mossterz",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 20,
    "created_utc": 1796511248,
    "domain": "zillow.com",
@@ -11144,10 +12411,11 @@
    ],
    "id": "t3_1ydujix",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:43+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ydujix/389k_price_dropped_on_this_one_why/",
    "relevance": 12,
    "score": 18,
@@ -11172,12 +12440,17 @@
     }
    },
    "title": "$389k price dropped on this one. Why?",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1yeqw7x": {
    "author": "ShanetheMortgageMan",
    "author_url": "https://www.reddit.com/user/ShanetheMortgageMan",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 4,
    "created_utc": 1796608306,
    "domain": "kqed.org",
@@ -11193,10 +12466,11 @@
    ],
    "id": "t3_1yeqw7x",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:43+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yeqw7x/tensions_build_as_proposal_to_cut_san_francisco/",
    "relevance": 14,
    "score": 23,
@@ -11221,12 +12495,17 @@
     }
    },
    "title": "Tensions Build as Proposal to Cut San Francisco Real Estate Transfer Tax Moves Forward",
+   "triage": [
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1yf6i7e": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 193,
    "created_utc": 1796658510,
    "domain": "sfchronicle.com",
@@ -11242,10 +12521,11 @@
    ],
    "id": "t3_1yf6i7e",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:39+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:01+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yf6i7e/this_years_a_disaster_why_sf_is_on_track_to_build/",
    "relevance": 13,
    "score": 200,
@@ -11270,12 +12550,18 @@
     }
    },
    "title": "‘This year’s a disaster’: Why S.F. is on track to build the fewest homes in decades",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
   "t3_1yf961b": {
    "author": "realbobenray",
    "author_url": "https://www.reddit.com/user/realbobenray",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 179,
    "created_utc": 1796664694,
    "domain": "sfgate.com",
@@ -11291,10 +12577,11 @@
    ],
    "id": "t3_1yf961b",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:41+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:04+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yf961b/raising_kids_in_calif_is_expensive_these_parents/",
    "relevance": 13,
    "score": 181,
@@ -11319,12 +12606,19 @@
     }
    },
    "title": "Raising kids in Calif. is expensive. These parents say it's worth it. (SFGate)",
+   "triage": [
+    "Not clearly San Francisco",
+    "50+ comments already",
+    "News or article link"
+   ],
    "unplaced": true,
    "verdict": "watch"
   },
   "t3_1yg10fx": {
    "author": "LosIsosceles",
    "author_url": "https://www.reddit.com/user/LosIsosceles",
+   "base_is_lead": false,
+   "base_verdict": "watch",
    "comments": 0,
    "created_utc": 1796746149,
    "domain": "sfchronicle.com",
@@ -11340,10 +12634,11 @@
    ],
    "id": "t3_1yg10fx",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-08T16:22:39+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-08T16:35:01+00:00",
    "neighborhoods": [],
    "out_of_area": [],
+   "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yg10fx/san_francisco_is_sabotaging_its_own_comeback_the/",
    "relevance": 13,
    "score": 0,
@@ -11368,73 +12663,14 @@
     }
    },
    "title": "San Francisco is sabotaging its own comeback. The BUILD Act will help fix that",
+   "triage": [
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 464.3,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-22T21:53:40+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 3,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "sweeps_this_run": [
-    "mortgage",
-    "open house",
-    "housing market",
-    "property tax"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -13861,9 +15097,59 @@
     "rss": 0,
     "safari": 705
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 594,
+   "duration_seconds": 10.9,
+   "fetch_log": [],
+   "fetched": 705,
+   "finished_at": "2026-12-08T16:35:12+00:00",
+   "healthy": true,
+   "hot": 0,
+   "kept": 22,
+   "last_successful_crawl": "2026-12-08T16:35:12+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [],
+   "subreddits_ok": 12,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "escrow",
+    "down payment",
+    "realtor",
+    "real estate agent"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 705
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 15,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 2,
  "version": 1
 }

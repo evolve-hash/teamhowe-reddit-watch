@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 
 from . import transports
 from .scoring import Scorer, classify
+from .triage import triage
 
 
 def run(config, keywords, store, verbose=True, neighborhoods=None):
@@ -194,15 +195,27 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
 
             record = _record(post, result, verdict, name)
             record["unplaced"] = unplaced
+            # The keyword verdict is the base; triage below decides what is
+            # really worth a reply. Clear stale copies so the new base sticks.
+            record["base_verdict"] = verdict
+            record["base_is_lead"] = bool(result["is_lead"])
+            triage(record, config)
             saved = store.upsert(record)
             stats["kept"] += 1
             if saved.get("is_new"):
                 stats["new"] += 1
                 new_records.append(saved)
-            if verdict == "hot":
-                stats["hot"] += 1
-            if result["is_lead"]:
-                stats["leads"] += 1
+
+    # Re-run triage over everything stored: a thread that was worth a reply
+    # yesterday can be too old or too crowded today.
+    for stored in store.posts():
+        triage(stored, config)
+    fresh_ids = {r["id"] for r in new_records}
+    new_records = [r for r in new_records if r.get("verdict") == "hot" or r.get("is_lead")]
+    stats["hot"] = sum(1 for r in store.posts() if r.get("verdict") == "hot")
+    stats["leads"] = sum(1 for r in store.posts() if r.get("is_lead"))
+    stats["new_worth_reply"] = len([i for i in fresh_ids
+                                    if (store.get(i) or {}).get("verdict") == "hot"])
 
     removed = store.prune(config.get("dashboard", {}).get("history_days", 60))
     stats["pruned"] = removed
