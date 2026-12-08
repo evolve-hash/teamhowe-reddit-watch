@@ -53,8 +53,8 @@ STAMP="$(date -u '+%Y-%m-%dT%H:%M:%SZ')"
 
   # Publish, but only if this really is the git repo and something changed.
   if [ -d .git ] && [ "$RC" -eq 0 ]; then
-    if [ -n "$(git status --porcelain data docs 2>/dev/null)" ]; then
-      git add data docs
+    if [ -n "$(git status --porcelain data docs watcher local config.json 2>/dev/null)" ]; then
+      git add data docs watcher local config.json
       git commit -q -m "Reddit watch (local): $(date -u '+%Y-%m-%d %H:%M UTC')" || true
       # A GitHub Actions run may have pushed since we last pulled.
       for attempt in 1 2 3; do

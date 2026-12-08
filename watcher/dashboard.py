@@ -982,8 +982,10 @@ def build(config, store, out_path):
         "__COPYRIGHT__": brand.copyright_line(now.year),
         "__LEGAL__": brand.LEGAL,
         "__BAR__": brand.BEIGE,
-        "__REFRESH_BTN__": _refresh_button(site.get("repo_url", ""),
-                                          site.get("refresh_endpoint", "")),
+        "__REFRESH_BTN__": (_auto_label(site.get("auto_refresh_label"))
+                            if site.get("auto_refresh_label") else
+                            _refresh_button(site.get("repo_url", ""),
+                                            site.get("refresh_endpoint", ""))),
         "__STALE_BANNER__": _stale_banner(store, now),
         "__KPI_HOT__": str(len(hot)),
         "__KPI_WEEK__": str(len(this_week)),
@@ -1018,7 +1020,7 @@ def build(config, store, out_path):
     }
 
 
-STALE_AFTER_HOURS = 6
+STALE_AFTER_HOURS = 12  # the Mac schedule pauses overnight (22:00-7:00)
 
 
 def _stale_banner(store, now):
@@ -1096,6 +1098,17 @@ def _stale_banner(store, now):
 def _escape(text):
     return (str(text).replace("&", "&amp;").replace("<", "&lt;")
             .replace(">", "&gt;").replace('"', "&quot;"))
+
+
+def _auto_label(text):
+    """
+    Shown instead of the Refresh button once the crawl runs from the Mac. The
+    button only starts a GitHub run, and GitHub can no longer reach reddit, so
+    pressing it would just mark the page stale. No id, so no click handler.
+    """
+    return ('<span class="refreshbtn" style="cursor:default" '
+            'title="New threads are added automatically every hour">{}</span>'
+            ).format(_escape(text))
 
 
 def _refresh_button(repo_url, endpoint=""):

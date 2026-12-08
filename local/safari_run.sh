@@ -66,4 +66,11 @@ else:
 EOF
 rm -rf "$TMP"
 
+# Tell whoever is at this Mac when Safari could not read reddit (signed out,
+# a check page, or JavaScript from Apple Events turned off).
+if ! grep -q '"reached": \["' local/safari_posts.json 2>/dev/null || \
+   [ "$(( $(date +%s) - $(stat -f %m local/safari_posts.json 2>/dev/null || echo 0) ))" -gt 900 ]; then
+  osascript -e 'display notification "Safari could not read Reddit. Check you are signed in to Reddit in Safari." with title "Reddit Watch" sound name "Basso"' >/dev/null 2>&1 || true
+fi
+
 exec /bin/bash local/run_local.sh
