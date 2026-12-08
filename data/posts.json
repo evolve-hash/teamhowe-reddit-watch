@@ -1,150 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-11-17T13:31:19+00:00",
+ "last_successful_crawl": "2026-12-08T16:22:48+00:00",
  "posts": {
-  "t3_1x1o5wl": {
-   "author": "drkrueger",
-   "author_url": "https://www.reddit.com/user/drkrueger",
-   "comments": null,
-   "created_utc": 1791559266,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/bayarea/article/housing-building-rule-san-francisco-22468821.php",
-   "first_seen": "2026-10-09T16:14:04+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1x1o5wl",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-12T07:22:32+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x1o5wl/exclusive_this_change_to_obscure_sf_building/",
-   "relevance": 13,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Exclusive: This change to obscure S.F. building rules could unlock ‘missing middle’ housing",
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x1o99r": {
-   "author": "simdee",
-   "author_url": "https://www.reddit.com/user/simdee",
-   "comments": null,
-   "created_utc": 1791559488,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Closed on selling our house. Rob and his team were amazing throughout the process. We had to cough up buyers agent fee (1st time home seller). Didn't know this was a thing. Absolutely keep changing the game rob. If you're burned out from middle men taking a cut. Use shopprop.",
-   "external_url": "",
-   "first_seen": "2026-10-09T16:15:52+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buyers agent"
-   ],
-   "id": "t3_1x1o99r",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-10T00:54:37+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x1o99r/shout_out_shopprop/",
-   "relevance": 14,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buyers agent"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    }
-   },
-   "title": "Shout out ShopProp",
-   "unplaced": true,
-   "verdict": "watch"
-  },
-  "t3_1x1pefc": {
-   "author": "Remarkable_Host6827",
-   "author_url": "https://www.reddit.com/user/Remarkable_Host6827",
-   "comments": null,
-   "created_utc": 1791562115,
-   "domain": "sfyimby.com",
-   "excerpt": "",
-   "external_url": "https://sfyimby.com/2026/10/plans-revealed-for-228-collins-street-in-inner-richmond-san-francisco.html",
-   "first_seen": "2026-10-09T16:14:04+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "sfyimby.com",
-    "Inner Richmond",
-    "Lone Mountain"
-   ],
-   "id": "t3_1x1pefc",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-12T07:22:32+00:00",
-   "neighborhoods": [
-    "Inner Richmond",
-    "Lone Mountain"
-   ],
-   "out_of_area": [],
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x1pefc/plans_revealed_for_228_collins_street_inner/",
-   "relevance": 11,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfyimby.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "neighborhoods": {
-     "count": 2,
-     "hits": [
-      "Inner Richmond",
-      "Lone Mountain"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.8
-    }
-   },
-   "title": "Plans Revealed For 228 Collins Street (Inner Richmond/Lone Mountain)",
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x1u813": {
    "author": "DrRealBug",
    "author_url": "https://www.reddit.com/user/DrRealBug",
@@ -10197,71 +10054,1325 @@
    "title": "SF Studio/1 BR Recommendations",
    "unplaced": false,
    "verdict": "watch"
+  },
+  "t3_1y3zgq2": {
+   "author": "jeevithasellshome",
+   "author_url": "https://www.reddit.com/user/jeevithasellshome",
+   "comments": 47,
+   "created_utc": 1795481304,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "I’ve seen buyers walk away from homes because they assumed the seller wouldn’t negotiate, only to see those same homes sell for less later. I’m curious about those actively house hunting right now. Is it the asking price, inspection reports, uncertainty about what the house is actually worth, or fear of overpaying? How people who are...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:45+00:00",
+   "flair": "Buying",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "making an offer",
+    "asking price"
+   ],
+   "id": "t3_1y3zgq2",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:45+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y3zgq2/bay_area_buyers_whats_stopping_you_from_making_an/",
+   "relevance": 21,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "making an offer"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "asking price"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Bay Area buyers — what’s stopping you from making an offer on a house you actually like?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1y47726": {
+   "author": "pinkblueberr",
+   "author_url": "https://www.reddit.com/user/pinkblueberr",
+   "comments": 106,
+   "created_utc": 1795505781,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Just curious… we all know how it is to buy a home here in the Bay Area. Is anyone house poor here and actually happy without buyers remorse? Would love to hear your experience!",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "Misc",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "buy a home"
+   ],
+   "id": "t3_1y47726",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y47726/is_anyone_house_poor_and_happy_here/",
+   "relevance": 14,
+   "score": 83,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "buy a home"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    }
+   },
+   "title": "Is anyone house poor AND happy here?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1y53n1j": {
+   "author": "Remy_Buddha",
+   "author_url": "https://www.reddit.com/user/Remy_Buddha",
+   "comments": 13,
+   "created_utc": 1795600881,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Folks, We are experimenting with a new flair to try something new. Have you put in an offer on a property but the offer was not accepted by the Sellers? Would you like more transparency in the offer process and to get some feedback on how your offer was positioned in relation to the accepted offer and the competition? Did your Realtor's...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "My Offer",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "put in an offer",
+    "contingencies",
+    "realtor"
+   ],
+   "id": "t3_1y53n1j",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y53n1j/was_your_offer_not_accepted/",
+   "relevance": 27,
+   "score": 16,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "put in an offer"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "realtor"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "contingencies"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Was your offer not accepted?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1y59710": {
+   "author": "goodinvestmentio",
+   "author_url": "https://www.reddit.com/user/goodinvestmentio",
+   "comments": 11,
+   "created_utc": 1795618165,
+   "domain": "reddit.com",
+   "excerpt": "The one that surprised us was Mission Bay: the median sale there is down 25% since 2019, and the monthly payment on it still went up $32, because rates went from 3.94% to 6.60%. Citywide the median price is up 2.8% and the payment is up $1,984 a month. All 31 neighborhoods are here if you want to look yours up:...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "San Francisco",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "median price",
+    "san francisco home",
+    "Inner Mission",
+    "Mission Bay"
+   ],
+   "id": "t3_1y59710",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [
+    "Inner Mission",
+    "Mission Bay"
+   ],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y59710/oc_from_2019_to_2025_the_monthly_mortgage_payment/",
+   "relevance": 18,
+   "score": 12,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "median price"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 2,
+     "hits": [
+      "Inner Mission",
+      "Mission Bay"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 3.8
+    },
+    "sf_specific": {
+     "count": 1,
+     "hits": [
+      "san francisco home"
+     ],
+     "label": "SF-specific real estate signals",
+     "points": 8.0
+    }
+   },
+   "title": "[OC] From 2019 to 2025, the monthly mortgage payment on the median San Francisco home rose over $1,900 to a total monthly mortgage payment of over $7,000",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1y5ge9y": {
+   "author": "DrRealBug",
+   "author_url": "https://www.reddit.com/user/DrRealBug",
+   "comments": 1,
+   "created_utc": 1795634936,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "After last week's record rain and this week's king tides, I went through the flood maps the Chronicle recommends. Each one shows a different kind of flood, so one map is not enough. SFPUC 100-Year Storm Flood Risk Map, the city's map. Search by address. It shows rain and sewer flooding only and ignores flooding from the Bay. If a...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "San Francisco",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "real estate",
+    "landlord",
+    "$250k",
+    "$2.39m"
+   ],
+   "id": "t3_1y5ge9y",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5ge9y/sf_flood_real_estate_how_to_check_if_a_specific/",
+   "relevance": 14,
+   "score": 4,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 2,
+     "hits": [
+      "real estate",
+      "landlord"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "$250k",
+      "$2.39m"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    }
+   },
+   "title": "SF Flood & Real Estate: How to check if a specific SF address floods: 4 flood maps, and they don't agree",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1y5r8z8": {
+   "author": "Willing_Fall22",
+   "author_url": "https://www.reddit.com/user/Willing_Fall22",
+   "comments": 14,
+   "created_utc": 1795665229,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Saw 559 Mangels in Sunnyside sold for $1.61M and 750 Joost go for $1.6M recently which feels low for 3/2s in this market. Did anyone see their disclosures or have any insight? https://www.zillow.com/homedetails/559-Mangels-Ave-San-Francisco-CA-94127/15138450_zpid/?utm_campaign=iosappmessage&utm_medium=referral&utm_source=txtshare...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "San Francisco",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "sfh",
+    "zillow.com",
+    "$1.61m",
+    "Sunnyside"
+   ],
+   "id": "t3_1y5r8z8",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [
+    "Sunnyside"
+   ],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5r8z8/is_sf_sfh_growth_softening/",
+   "relevance": 21,
+   "score": 5,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "zillow.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "sfh"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 1,
+     "hits": [
+      "Sunnyside"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 3.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$1.61m"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Is SF SFH growth softening?",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1y5t3lp": {
+   "author": "Accomplished-Hen",
+   "author_url": "https://www.reddit.com/user/Accomplished-Hen",
+   "comments": 178,
+   "created_utc": 1795671251,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Ok, so conventional house-buying wisdom says you need 20% for a down payment. My spouse and I just went through the home-buying process- we had a pretty big down payment saved up (after cashing some stock) but realized if we bought a place and only paid 20% up front, the monthly mortgage and interest would be pretty untenable for us,...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "Loans/Mortgage/Interest Rate",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "buying in the bay",
+    "down payment",
+    "hoa",
+    "hoa fees",
+    "sfh",
+    "1500 sqft"
+   ],
+   "id": "t3_1y5t3lp",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5t3lp/are_people_really_buying_in_the_bay_with_a_20/",
+   "relevance": 35,
+   "score": 106,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "buying in the bay"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "market": {
+     "count": 3,
+     "hits": [
+      "hoa",
+      "hoa fees",
+      "sfh"
+     ],
+     "label": "Market talk",
+     "points": 9.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "1500 sqft"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "down payment"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Are people really buying in the Bay with a 20% down payment?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1y5tli8": {
+   "author": "GarmeerGirl",
+   "author_url": "https://www.reddit.com/user/GarmeerGirl",
+   "comments": 45,
+   "created_utc": 1795672926,
+   "domain": "self.RealEstate",
+   "excerpt": "First, I negotiated both prices to the same exact dollar amount. Listing agents for each said the seller would agree to the verbal price I offered but I proceeded with one of the following and am wondering if I should switch to the other. This is for an investment property but I’m open to using it as a second home at some point....",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:46+00:00",
+   "flair": "Homebuyer",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "escrow",
+    "hoa",
+    "hoa dues",
+    "investment property",
+    "renovation",
+    "2 bed/2 bath",
+    "hoa $267"
+   ],
+   "id": "t3_1y5tli8",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:46+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/RealEstate/comments/1y5tli8/which_of_these_is_the_better_property_to_buy/",
+   "relevance": 24,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "RealEstate",
+   "tiers": {
+    "market": {
+     "count": 4,
+     "hits": [
+      "hoa",
+      "hoa dues",
+      "investment property",
+      "renovation"
+     ],
+     "label": "Market talk",
+     "points": 10.5
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "2 bed/2 bath",
+      "hoa $267"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "escrow"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Which of these is the better property to buy? Guess which one I signed tonight. I’m not sure if I chose the right one.",
+   "unplaced": false,
+   "verdict": "hot"
+  },
+  "t3_1y6fssr": {
+   "author": "DrRealBug",
+   "author_url": "https://www.reddit.com/user/DrRealBug",
+   "comments": 4,
+   "created_utc": 1795739222,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "The cheapest door open in San Francisco this weekend asks $1.23M. The most expensive asks $7.00M. Both are on the same list below, with 11 others in between. We pull every open house in San Francisco out of the MLS each week and post it here so nobody has to click through forty listing pages to plan a Saturday. Open houses are the best...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "Area/City Specific",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "open house",
+    "mls",
+    "$1.23m",
+    "200 square feet",
+    "Bernal Heights",
+    "Noe Valley",
+    "Lower Pacific Heights",
+    "Glen Park",
+    "Russian Hill",
+    "Potrero Hill"
+   ],
+   "id": "t3_1y6fssr",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [
+    "Bernal Heights",
+    "Noe Valley",
+    "Lower Pacific Heights",
+    "Glen Park",
+    "Russian Hill",
+    "Potrero Hill",
+    "Pacific Heights",
+    "Cow Hollow",
+    "Haight Ashbury",
+    "St. Francis Wood"
+   ],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y6fssr/open_houses_nov_2829_san_francisco_lower_pacific/",
+   "relevance": 21,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "neighborhoods": {
+     "count": 10,
+     "hits": [
+      "Bernal Heights",
+      "Noe Valley",
+      "Lower Pacific Heights",
+      "Glen Park",
+      "Russian Hill",
+      "Potrero Hill",
+      "Pacific Heights",
+      "Cow Hollow"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "$1.23m",
+      "200 square feet"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    },
+    "transaction": {
+     "count": 2,
+     "hits": [
+      "open house",
+      "mls"
+     ],
+     "label": "Transaction mechanics",
+     "points": 8.8
+    }
+   },
+   "title": "Open Houses Nov 28-29: San Francisco: Lower Pacific Heights, Cow Hollow, Russian Hill, Noe Valley, Potrero Hill",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1y72iqy": {
+   "author": "ScaryAd2405",
+   "author_url": "https://www.reddit.com/user/ScaryAd2405",
+   "comments": 1,
+   "created_utc": 1795809550,
+   "domain": "self.SFBayHousing",
+   "excerpt": "1 bed/ 1 bath lease take over at SoMa Square Apartments. Location: 1 Saint Francis Place, San Francisco Unit: 1 bed / 1 bath Rent: $3,700/month Lease term: Available Now through March 27, 2027 • In-unit washer/dryer Building amenities: • Gym • Parking garage The building is in SoMa and is walking distance to the Financial District, Union...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:43+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "apartments",
+    "1 bed/ 1 bath",
+    "SoMa"
+   ],
+   "id": "t3_1y72iqy",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:43+00:00",
+   "neighborhoods": [
+    "SoMa"
+   ],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1y72iqy/1b1b_lease_in_soma_square_apts/",
+   "relevance": 12,
+   "score": 8,
+   "sources": "safari",
+   "subreddit": "SFBayHousing",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "apartments"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 1,
+     "hits": [
+      "SoMa"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 1.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "1 bed/ 1 bath"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "1b/1b lease in soma square apts",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1y8nhwo": {
+   "author": "Stunning_Peace_3159",
+   "author_url": "https://www.reddit.com/user/Stunning_Peace_3159",
+   "comments": 34,
+   "created_utc": 1795981342,
+   "domain": "self.SFBayHousing",
+   "excerpt": "Hi everyone! I'm an Aussie female who relocated to SF for work looking for a 1 bedroom/large studio to move into (currently living with family). I've been searching the usual rental platforms (so dire) but thought I'd reach out here in case anyone knows of an upcoming vacancy, private landlord or hidden gem! I'm going to take my time to...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:43+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "apartments",
+    "landlord",
+    "Bernal Heights",
+    "Noe Valley",
+    "Inner Sunset",
+    "Glen Park",
+    "Inner Richmond",
+    "Duboce Triangle"
+   ],
+   "id": "t3_1y8nhwo",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:43+00:00",
+   "neighborhoods": [
+    "Bernal Heights",
+    "Noe Valley",
+    "Inner Sunset",
+    "Glen Park",
+    "Inner Richmond",
+    "Duboce Triangle",
+    "NoPa",
+    "Potrero Hill",
+    "Central Waterfront / Dogpatch",
+    "Cole Valley"
+   ],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1y8nhwo/looking_for_a_1br_or_large_studio_in_sf_3000/",
+   "relevance": 14,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "SFBayHousing",
+   "tiers": {
+    "market": {
+     "count": 2,
+     "hits": [
+      "apartments",
+      "landlord"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "neighborhoods": {
+     "count": 10,
+     "hits": [
+      "Bernal Heights",
+      "Noe Valley",
+      "Inner Sunset",
+      "Glen Park",
+      "Inner Richmond",
+      "Duboce Triangle",
+      "NoPa",
+      "Potrero Hill"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    }
+   },
+   "title": "Looking for a 1BR or large studio in SF – $3,000 budget",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1y8wiyc": {
+   "author": "NayNayTuTu",
+   "author_url": "https://www.reddit.com/user/NayNayTuTu",
+   "comments": 31,
+   "created_utc": 1796005891,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Been looking at homes for a while now and considering getting serious, but wondering about how to find a good buyers agent. How does one go about finding the “Right one”? We will be going through an employer-assisted loan/mortgage program which adds a small layer of complexity. Do we pick the agent with the most experience in the...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "Buying",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "buyers agent"
+   ],
+   "id": "t3_1y8wiyc",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y8wiyc/finding_the_right_agent/",
+   "relevance": 14,
+   "score": 8,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "buyers agent"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    }
+   },
+   "title": "Finding the right agent?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1y9hvgg": {
+   "author": "tinaturner9999",
+   "author_url": "https://www.reddit.com/user/tinaturner9999",
+   "comments": 0,
+   "created_utc": 1796068200,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Bayside Commons, 535 Pierce St, Albany, CA, 94706, 2 Bed 2 Bath, Owner, Renter Board Actions and Corporate Rentals at Bayside Commons The governing board is responsible for the commercial operations in this building. Board members are leasing units from owners and turning them over to various corporate housing networks. They...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "Condos/Townhomes/HOAs",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "thinking of buying",
+    "buy a condo",
+    "property values",
+    "housing",
+    "2 bed 2 bath"
+   ],
+   "id": "t3_1y9hvgg",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y9hvgg/thinking_of_buying_or_renting_at_bayside_commons/",
+   "relevance": 30,
+   "score": 14,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 2,
+     "hits": [
+      "thinking of buying",
+      "buy a condo"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 17.5
+    },
+    "market": {
+     "count": 2,
+     "hits": [
+      "property values",
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "2 bed 2 bath"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Thinking of buying or renting at Bayside Commons in Albany? Watch out for Airbnbs, constant short-term guests, zero parking, and neglected maintenance.",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ya5ejb": {
+   "author": "FinTecGeek",
+   "author_url": "https://www.reddit.com/user/FinTecGeek",
+   "comments": 28,
+   "created_utc": 1796137003,
+   "domain": "self.RealEstate",
+   "excerpt": "Well, as with all of the best laid plans, Blackstone had a far rosier picture in mind for... all of this. They had in mind a few set of core facts which they believed they could not be wrong about. Those facts were: Real estate values will only go up Borrowing rates will stay very low We can always package these properties up and sell...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:46+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "refinance",
+    "real estate",
+    "property values"
+   ],
+   "id": "t3_1ya5ejb",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:46+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/RealEstate/comments/1ya5ejb/what_is_negative_leverage_and_what_does_it_have/",
+   "relevance": 14,
+   "score": 5,
+   "sources": "safari",
+   "subreddit": "RealEstate",
+   "tiers": {
+    "market": {
+     "count": 2,
+     "hits": [
+      "real estate",
+      "property values"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "refinance"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "What is negative leverage, and what does it have to do with Blackstone pulling their properties back off the market?",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1ya87wp": {
+   "author": "Zestyclose-Plantain8",
+   "author_url": "https://www.reddit.com/user/Zestyclose-Plantain8",
+   "comments": 6,
+   "created_utc": 1796143485,
+   "domain": "self.SFBayHousing",
+   "excerpt": "available mar 6, 2027 Hi! This is an early post for a rent controlled apartment building. Please text me for pictures or more details if interested. To avoid spam and scam messages, include your name and small bio of yourself. Then a video call will be scheduled to answer any more questions and review if it'll be a good fit -$3095 flat...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:42+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "apartment building",
+    "rent controlled",
+    "500 sqft",
+    "Hayes Valley",
+    "Duboce Triangle",
+    "South Beach",
+    "SoMa"
+   ],
+   "id": "t3_1ya87wp",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:42+00:00",
+   "neighborhoods": [
+    "Hayes Valley",
+    "Duboce Triangle",
+    "South Beach",
+    "SoMa"
+   ],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1ya87wp/3095_500ft2_1br1ba_apartment_in_xx_elgin_park_san/",
+   "relevance": 24,
+   "score": 6,
+   "sources": "safari",
+   "subreddit": "SFBayHousing",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "apartment building"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 4,
+     "hits": [
+      "Hayes Valley",
+      "Duboce Triangle",
+      "South Beach",
+      "SoMa"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 5.2
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "500 sqft"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    },
+    "sf_specific": {
+     "count": 1,
+     "hits": [
+      "rent controlled"
+     ],
+     "label": "SF-specific real estate signals",
+     "points": 8.0
+    }
+   },
+   "title": "$3,095 / 500ft2 -1BR1BA apartment in xx Elgin Park San Francisco, CA 94103",
+   "unplaced": false,
+   "verdict": "hot"
+  },
+  "t3_1ycun12": {
+   "author": "DrRealBug",
+   "author_url": "https://www.reddit.com/user/DrRealBug",
+   "comments": 0,
+   "created_utc": 1796406779,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "9 of this weekend's 42 open houses in San Francisco hit the market in the last day or two. 6 have been waiting sixty days or more for someone to say yes. The list covers 27 San Francisco neighborhoods: 42 open houses in all. The floor is $0.90M in Visitacion Valley, the ceiling $8.50M in Presidio Heights, and the homes run from roughly...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:44+00:00",
+   "flair": "Area/City Specific",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "open house",
+    "price per square foot",
+    "$0.90m",
+    "001 square feet",
+    "nevada",
+    "Bernal Heights",
+    "Noe Valley",
+    "Parkside",
+    "Lower Pacific Heights",
+    "Lake Street",
+    "Outer Richmond"
+   ],
+   "id": "t3_1ycun12",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:44+00:00",
+   "neighborhoods": [
+    "Bernal Heights",
+    "Noe Valley",
+    "Parkside",
+    "Lower Pacific Heights",
+    "Lake Street",
+    "Outer Richmond",
+    "Outer Parkside",
+    "Pacific Heights",
+    "Haight Ashbury",
+    "Western Addition"
+   ],
+   "out_of_area": [
+    "nevada"
+   ],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ycun12/open_houses_dec_56_san_francisco_noe_valley/",
+   "relevance": 19,
+   "score": 4,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "price per square foot"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 10,
+     "hits": [
+      "Bernal Heights",
+      "Noe Valley",
+      "Parkside",
+      "Lower Pacific Heights",
+      "Lake Street",
+      "Outer Richmond",
+      "Outer Parkside",
+      "Pacific Heights"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    },
+    "out_of_area": {
+     "count": 1,
+     "hits": [
+      "nevada"
+     ],
+     "label": "Outside Team Howe's area",
+     "points": 0.0
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "$0.90m",
+      "001 square feet"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "open house"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Open Houses Dec 5-6: San Francisco: Noe Valley, Haight-Ashbury, Bernal Heights, Outer Parkside, Visitacion Valley",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yd70bd": {
+   "author": "skippy2k",
+   "author_url": "https://www.reddit.com/user/skippy2k",
+   "comments": 48,
+   "created_utc": 1796439665,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Is this actual labor costs for general contractors? Or are the first few I’ve reached out ripping me off for a “smaller” project. Smaller galley kitchen 10x10 ish, moving stove and fridge to different walls, cabinets/countertops to be bought by me. Also want to tear down 4.5ft length of a wall. And also 5ft of another wall. Removal of a...",
+   "external_url": "",
+   "first_seen": "2026-12-08T16:22:43+00:00",
+   "flair": "Home Improvement/General Contractor",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "renovation",
+    "1500sq ft"
+   ],
+   "id": "t3_1yd70bd",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:43+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yd70bd/absurd_contractor_quotes_for_a_kitchen_renovation/",
+   "relevance": 11,
+   "score": 18,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "renovation"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "1500sq ft"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Absurd contractor quotes for a kitchen renovation? Or normal?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ydujix": {
+   "author": "mossterz",
+   "author_url": "https://www.reddit.com/user/mossterz",
+   "comments": 20,
+   "created_utc": 1796511248,
+   "domain": "zillow.com",
+   "excerpt": "",
+   "external_url": "https://www.zillow.com/homedetails/2831-Monroe-St-Santa-Clara-CA-95051/19552643_zpid/?utm_campaign=iosappmessage&utm_medium=referral&utm_source=txtshare",
+   "first_seen": "2026-12-08T16:22:43+00:00",
+   "flair": "Why is this property not worth the price?",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "zillow.com",
+    "$389k"
+   ],
+   "id": "t3_1ydujix",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:43+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ydujix/389k_price_dropped_on_this_one_why/",
+   "relevance": 12,
+   "score": 18,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "zillow.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$389k"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "$389k price dropped on this one. Why?",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yeqw7x": {
+   "author": "ShanetheMortgageMan",
+   "author_url": "https://www.reddit.com/user/ShanetheMortgageMan",
+   "comments": 4,
+   "created_utc": 1796608306,
+   "domain": "kqed.org",
+   "excerpt": "",
+   "external_url": "https://www.kqed.org/news/12112362/tensions-build-as-proposal-to-cut-san-francisco-real-estate-transfer-tax-moves-forward",
+   "first_seen": "2026-12-08T16:22:43+00:00",
+   "flair": "San Francisco",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "real estate",
+    "transfer tax"
+   ],
+   "id": "t3_1yeqw7x",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:43+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yeqw7x/tensions_build_as_proposal_to_cut_san_francisco/",
+   "relevance": 14,
+   "score": 23,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "real estate"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "sf_specific": {
+     "count": 1,
+     "hits": [
+      "transfer tax"
+     ],
+     "label": "SF-specific real estate signals",
+     "points": 8.0
+    }
+   },
+   "title": "Tensions Build as Proposal to Cut San Francisco Real Estate Transfer Tax Moves Forward",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yf6i7e": {
+   "author": "AcademicSand1034",
+   "author_url": "https://www.reddit.com/user/AcademicSand1034",
+   "comments": 193,
+   "created_utc": 1796658510,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/sf/article/housing-build-san-francisco-22559440.php?utm_content=hed&sid=630f83c1ebb896623d0c6542&ss=A&st_rid=9b94397b-8613-4b79-b54f-61776d055201&utm_source=newsletter&utm_medium=email&utm_term=headlines&utm_campaign=sfc_morningfix",
+   "first_seen": "2026-12-08T16:22:39+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yf6i7e",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:39+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yf6i7e/this_years_a_disaster_why_sf_is_on_track_to_build/",
+   "relevance": 13,
+   "score": 200,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "‘This year’s a disaster’: Why S.F. is on track to build the fewest homes in decades",
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yf961b": {
+   "author": "realbobenray",
+   "author_url": "https://www.reddit.com/user/realbobenray",
+   "comments": 179,
+   "created_utc": 1796664694,
+   "domain": "sfgate.com",
+   "excerpt": "",
+   "external_url": "https://www.sfgate.com/california/article/costs-raising-kids-california-22558954.php",
+   "first_seen": "2026-12-08T16:22:41+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfgate.com"
+   ],
+   "id": "t3_1yf961b",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:41+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yf961b/raising_kids_in_calif_is_expensive_these_parents/",
+   "relevance": 13,
+   "score": 181,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfgate.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "Raising kids in Calif. is expensive. These parents say it's worth it. (SFGate)",
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yg10fx": {
+   "author": "LosIsosceles",
+   "author_url": "https://www.reddit.com/user/LosIsosceles",
+   "comments": 0,
+   "created_utc": 1796746149,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/opinion/editorials/article/san-francisco-housing-build-act-transfer-tax-22569469.php",
+   "first_seen": "2026-12-08T16:22:39+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yg10fx",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-08T16:22:39+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yg10fx/san_francisco_is_sabotaging_its_own_comeback_the/",
+   "relevance": 13,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "San Francisco is sabotaging its own comeback. The BUILD Act will help fix that",
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 368.3,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-22T15:24:19+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "home prices",
-    "first time home buyer",
-    "condo",
-    "tenants in common"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -12701,9 +13812,58 @@
     "pullpush": 0,
     "rss": 0
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 594,
+   "duration_seconds": 9.6,
+   "fetch_log": [],
+   "fetched": 705,
+   "finished_at": "2026-12-08T16:22:48+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 22,
+   "last_successful_crawl": "2026-12-08T16:22:48+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 22,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 3,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [],
+   "subreddits_ok": 12,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "property tax",
+    "hoa",
+    "should i buy",
+    "rent vs buy"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 705
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 11,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 15,
  "version": 1
 }
