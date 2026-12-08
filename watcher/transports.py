@@ -486,6 +486,7 @@ def parse_safari(snapshot, subreddit):
                                              else "self.{}".format(subreddit)),
             "flair": item.get("flair") or "",
             "nsfw": bool(item.get("nsfw")),
+            "found_via": item.get("found_via"),
             "source": "safari",
         })
     return posts

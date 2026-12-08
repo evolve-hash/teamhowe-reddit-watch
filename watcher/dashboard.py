@@ -340,52 +340,220 @@ footer .legal .cr{color:#d0cdca;display:block;margin-bottom:8px}
 @media (max-width:400px){.stale p{font-size:13.5px}}
 
 @media print{.controls,.themebtn,.actions{display:none}body{background:#fff}}
+
+/* ===================================================================
+   Liquid Glass layer (Team Howe design system, Dec 2026).
+   Montserrat, black and white, Team Howe photography; glass only where
+   there is a photo or a soft gradient behind it. Overrides the base above.
+   =================================================================== */
+:root{
+  --ink:#211f1f; --ink-soft:rgba(33,31,31,.86); --muted:rgba(33,31,31,.80); --muted-2:rgba(33,31,31,.62);
+  --surface:#fff; --surface-2:#f6f6f4; --surface-3:#f6f6f4; --border:#e2e2e0; --border-2:#d6d6d3;
+  --beige:#211f1f; --beige-deep:#211f1f; --bar:#211f1f;
+  --hot:#000; --hot-wash:#111; --hot-line:#111; --lead:#211f1f; --lead-wash:#fff; --lead-line:#211f1f;
+  --r:26px; --ease:cubic-bezier(.2,.7,.2,1);
+  --glass-hi:inset 0 1px 0 rgba(255,255,255,.55), inset 0 0 0 1px rgba(255,255,255,.16);
+}
+html[data-theme="dark"]{
+  --ink:#f4f4f2; --ink-soft:rgba(255,255,255,.88); --muted:rgba(255,255,255,.86); --muted-2:rgba(255,255,255,.7);
+  --surface:#121212; --surface-2:#1c1c1c; --surface-3:#1c1c1c; --border:rgba(255,255,255,.14); --border-2:rgba(255,255,255,.22);
+  --beige:#fff; --beige-deep:#fff; --bar:#f4f4f2; --hot:#fff; --lead:#fff; --lead-wash:transparent; --lead-line:#fff;
+}
+html{scroll-behavior:smooth}
+body{background:#f5f5f3}
+.wrap{max-width:1280px}
+h1,h2,h3{letter-spacing:-.005em}
+
+/* hero */
+.hero{position:relative;color:#fff;display:flex;flex-direction:column;min-height:min(760px,92vh);
+  background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.36) 36%,rgba(0,0,0,.48) 68%,rgba(0,0,0,.86) 100%),
+  url("https://cdn.openhomesphotography.com/uploads/39-hartford-street.1f0b2ca7-9ba9-6fd0-881d-02ffd8b76bfd/manualBatchUploads/p2k.1f0b2ca7-9bec-64de-abaf-02ffd8b76bfd/pictures/web/39-hartford-street.85896.p2k.013.a.web.jpg") center/cover no-repeat #1a1a1a}
+.topbar{display:flex;align-items:center;gap:20px;width:min(1280px,calc(100% - 40px));margin:20px auto 0;padding:12px 14px 12px 22px;
+  border-radius:999px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));
+  -webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);
+  border:1px solid rgba(255,255,255,.3);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),var(--glass-hi)}
+.topbar .brand img{height:28px;width:auto;display:block}
+.topbar .tag{font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.9);
+  padding-left:20px;border-left:1px solid rgba(255,255,255,.3)}
+.topbar .right{margin-left:auto;display:flex;align-items:center;gap:12px}
+.topbar .stamp{font-size:12px;color:rgba(255,255,255,.86)}
+.themebtn,.refreshbtn{border-radius:999px;padding:10px 16px;font-size:10.5px;letter-spacing:.14em;color:#fff;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.38);box-shadow:var(--glass-hi);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);transition:background .25s var(--ease)}
+.themebtn:hover,.refreshbtn:hover{background:rgba(255,255,255,.26);color:#fff;border-color:rgba(255,255,255,.6)}
+.refreshbtn{background:rgba(255,255,255,.92);color:#211f1f;border-color:#fff}
+span.refreshbtn:hover{background:rgba(255,255,255,.92);color:#211f1f}
+.hero-in{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  width:min(1000px,calc(100% - 40px));margin:0 auto;padding:90px 0 50px}
+.hero .eyebrow{color:rgba(255,255,255,.9);letter-spacing:.3em;font-size:12px;margin-bottom:24px}
+.hero h1{font-weight:300;font-size:clamp(38px,5.2vw,70px);line-height:1.07;text-shadow:0 2px 24px rgba(0,0,0,.28);max-width:960px}
+.hero .sub{font-size:clamp(17px,1.45vw,19px);line-height:1.7;color:#fff;max-width:680px;margin:22px auto 0;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.hero .cta{display:inline-flex;align-items:center;min-height:50px;margin-top:34px;padding:16px 30px;border-radius:999px;
+  background:rgba(255,255,255,.92);color:#211f1f;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;box-shadow:0 10px 30px -12px rgba(0,0,0,.5),var(--glass-hi);transition:transform .3s var(--ease)}
+.hero .cta:hover{transform:translateY(-2px)}
+.hero .kpis{width:min(1280px,calc(100% - 40px));margin:0 auto 34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  padding:0 24px;border-radius:30px;background:linear-gradient(135deg,rgba(255,255,255,.18),rgba(255,255,255,.06));
+  -webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%);
+  border:1px solid rgba(255,255,255,.3);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),var(--glass-hi)}
+.hero .kpi{padding:26px 16px 28px;text-align:center;border-left:1px solid rgba(255,255,255,.16)}
+.hero .kpi:first-child{border-left:0;padding-left:16px}
+.hero .kpi .k-value{font-size:clamp(30px,2.8vw,42px);font-weight:300;color:#fff;line-height:1.1}
+.hero .kpi.is-hot .k-value{color:#fff;font-weight:500}
+.hero .kpi .k-label{color:rgba(255,255,255,.9);font-size:11px;letter-spacing:.14em;margin:10px 0 0;min-height:0}
+.hero .kpi .k-delta{color:rgba(255,255,255,.72);font-size:12px;margin-top:4px;padding:0}
+
+/* soft background so frosted panels have something to refract */
+.softbg{background:radial-gradient(900px 520px at 12% 0%,#e9e9e6 0%,transparent 70%),radial-gradient(800px 600px at 100% 30%,#ecebe7 0%,transparent 70%),#f5f5f3;padding-top:40px}
+html[data-theme="dark"] body,html[data-theme="dark"] .softbg{background:radial-gradient(900px 520px at 12% 0%,#232323 0%,transparent 70%),#121212}
+
+/* chart panel */
+.chartcard{border:0;padding:0;margin:0 auto 26px}
+.chartcard>.wrap{border-radius:var(--r);padding:30px 34px 26px;background:rgba(255,255,255,.66);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 30px 70px -40px rgba(0,0,0,.35);width:min(1280px,calc(100% - 40px));padding-left:34px;padding-right:34px}
+.chart-head h3{font-weight:300;font-size:24px}
+#chart .bar{fill:#211f1f} #chart .bar.dim{fill:#d6d6d3}
+html[data-theme="dark"] #chart .bar{fill:#f4f4f2}
+.tt{border-radius:14px;background:rgba(16,16,16,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.tt b{color:#fff}
+
+/* sticky glass controls */
+.controls{background:transparent;border:0;padding:10px 0;top:10px}
+.controls>.wrap{width:min(1280px,calc(100% - 40px));padding:12px 14px;border-radius:999px;background:rgba(255,255,255,.72);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid rgba(255,255,255,.95);box-shadow:0 20px 50px -30px rgba(0,0,0,.4)}
+.controls input[type=search],.controls select{border-radius:999px;padding:11px 16px;background:rgba(255,255,255,.85);border:1px solid #e2e2e0;min-height:44px}
+.seg{border:0;border-radius:999px;background:rgba(0,0,0,.06);padding:4px;gap:2px}
+.seg button{border:0!important;border-radius:999px;padding:10px 16px;color:var(--ink)}
+.seg button[aria-pressed=true]{background:#211f1f;color:#fff}
+.count{padding-right:8px}
+
+/* thread cards: frosted white on the soft gradient */
+.results{padding:18px 0 90px}
+.results>.wrap{width:min(1280px,calc(100% - 40px));padding:0;display:grid;gap:18px}
+.card{border:0;border-radius:var(--r);padding:26px 28px;background:rgba(255,255,255,.66);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 30px 70px -44px rgba(0,0,0,.35);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 34px 70px -34px rgba(0,0,0,.42)}
+.card.hot{background:rgba(255,255,255,.9);border:1px solid #211f1f;box-shadow:0 30px 70px -34px rgba(0,0,0,.45)}
+.score .n{font-weight:300;font-size:32px}
+.card.hot .score .n{color:#000;font-weight:500}
+.card h3{font-size:clamp(19px,1.6vw,23px);font-weight:400;line-height:1.3}
+.card h3 a{background-image:linear-gradient(#211f1f,#211f1f)}
+.badge{border-radius:999px;padding:6px 12px;font-size:10px;letter-spacing:.12em;background:rgba(0,0,0,.05);color:var(--ink);border:1px solid rgba(0,0,0,.08)}
+.badge.hot{background:#211f1f;color:#fff;border-color:#211f1f}
+.badge.lead{background:#fff;color:#211f1f;border:1px solid #211f1f}
+.badge.new{background:rgba(0,0,0,.05);color:var(--ink);border-color:rgba(0,0,0,.1)}
+.badge.quiet{background:#fff;color:#211f1f;border:1px dashed #211f1f}
+.badge.reason{background:transparent;color:var(--muted);border:1px solid #d6d6d3;opacity:1}
+.chip{border-radius:999px;padding:5px 11px;background:rgba(255,255,255,.7);border:1px solid #e2e2e0}
+.excerpt{font-weight:400;color:var(--ink-soft);font-size:15px}
+.btn{border-radius:999px;padding:12px 20px;min-height:44px;display:inline-flex;align-items:center;transition:all .25s var(--ease)}
+.btn.primary{background:#211f1f;border-color:#211f1f;color:#fff}
+.btn.primary:hover{background:#000;border-color:#000;transform:translateY(-1px)}
+.btn.dismiss:hover{background:#211f1f;border-color:#211f1f}
+.dismissbar{border:0}
+.learn{border-radius:22px;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.95);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.learn code{border-radius:14px}
+.empty{border-radius:var(--r);background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.9);padding:70px 30px;box-shadow:0 30px 70px -44px rgba(0,0,0,.35)}
+.empty strong{font-weight:300;font-size:clamp(24px,2.4vw,32px)}
+.empty{color:var(--muted);line-height:1.7}
+.linkbtn{color:var(--ink)}
+.stale{background:#211f1f;border:0}.stale .tagword{color:#fff}.stale p{color:rgba(255,255,255,.9)}.stale .why{color:rgba(255,255,255,.75)}
+
+/* dark theme panels */
+html[data-theme="dark"] .card,html[data-theme="dark"] .chartcard>.wrap,html[data-theme="dark"] .empty,html[data-theme="dark"] .learn{
+  background:rgba(30,30,30,.62);border-color:rgba(255,255,255,.12)}
+html[data-theme="dark"] .card.hot{background:rgba(36,36,36,.85);border-color:#fff}
+html[data-theme="dark"] .controls>.wrap{background:rgba(24,24,24,.72);border-color:rgba(255,255,255,.12)}
+html[data-theme="dark"] .controls input[type=search],html[data-theme="dark"] .controls select{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#fff}
+html[data-theme="dark"] .seg{background:rgba(255,255,255,.08)}
+html[data-theme="dark"] .seg button[aria-pressed=true],html[data-theme="dark"] .badge.hot,html[data-theme="dark"] .btn.primary{background:#fff;color:#121212;border-color:#fff}
+html[data-theme="dark"] .badge,html[data-theme="dark"] .chip{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16)}
+html[data-theme="dark"] .badge.lead,html[data-theme="dark"] .badge.quiet{background:transparent;color:#fff;border-color:#fff}
+html[data-theme="dark"] .card.hot .score .n{color:#fff}
+
+footer{background:#121212}
+footer .tagline{color:rgba(255,255,255,.86)}
+
+@media (prefers-reduced-motion:no-preference){
+  @keyframes lg-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .hero-in>*{animation:lg-in .9s var(--ease) both}
+  .hero-in>:nth-child(2){animation-delay:.08s}.hero-in>:nth-child(3){animation-delay:.16s}.hero-in>:nth-child(4){animation-delay:.24s}
+  .hero .kpis{animation:lg-in 1s .4s var(--ease) both}
+}
+@media (prefers-reduced-motion:reduce){.card,.card:hover,.btn,.hero .cta{transition:none;transform:none}}
+
+@media (max-width:900px){
+  .topbar{border-radius:26px;flex-wrap:wrap;gap:10px;padding:12px 14px}
+  .topbar .tag{display:none}
+  .topbar .right{flex:0 0 100%;flex-wrap:wrap;justify-content:space-between}
+  .topbar .stamp{flex:0 0 100%;font-size:11.5px}
+  .hero{min-height:0}
+  .hero-in{padding:60px 0 36px}
+  .hero .kpis{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 10px;margin-bottom:20px}
+  .hero .kpi{padding:20px 8px 22px}
+  .hero .kpi:nth-child(3){border-left:0}
+  .hero .kpi:nth-child(n+3){border-top:1px solid rgba(255,255,255,.16)}
+  .controls>.wrap{border-radius:26px}
+  .chartcard>.wrap{padding:24px 20px}
+  .card{padding:22px 20px}
+  .card{grid-template-columns:1fr}
+}
+@media (max-width:400px){
+  .hero .kpi .k-delta{display:none}
+  .btn{padding:11px 14px}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .topbar,.hero .kpis{background:rgba(16,16,16,.82)}
+  .card,.chartcard>.wrap,.controls>.wrap,.empty,.learn{background:rgba(255,255,255,.94)}
+}
 </style>
 </head>
 <body data-palette="__BAR__">
 
-<header class="masthead">
-  <div class="wrap">
+<header class="hero">
+  <nav class="topbar">
     <a class="brand" href="__WEBSITE__"><img src="__LOGO_LIGHT__" alt="Team Howe | Compass"></a>
-    <div class="rule"></div>
-    <div class="tag">__TITLE__</div>
+    <span class="tag">__TITLE__</span>
     <div class="right">
-      <div class="stamp">Updated <span class="when">__UPDATED__</span></div>
+      <span class="stamp">Updated <span class="when">__UPDATED__</span></span>
       __REFRESH_BTN__
       <button class="themebtn" id="themebtn" type="button">Dark</button>
+    </div>
+  </nav>
+  <div class="hero-in">
+    <p class="eyebrow">Reddit Watch &nbsp;&middot;&nbsp; San Francisco</p>
+    <h1>__HEADLINE__</h1>
+    <p class="sub">__SUBTITLE__</p>
+    <a class="cta" href="#list">See what is worth a reply</a>
+  </div>
+  <div class="kpis">
+    <div class="kpi is-hot">
+      <div class="k-value">__KPI_HOT__</div>
+      <p class="k-label">Worth a reply now</p>
+    </div>
+    <div class="kpi">
+      <div class="k-value">__KPI_WEEK__</div>
+      <p class="k-label">New in the last 7 days</p>
+      <div class="k-delta">__KPI_WEEK_DELTA__</div>
+    </div>
+    <div class="kpi">
+      <div class="k-value">__KPI_TOTAL__</div>
+      <p class="k-label">Threads tracked</p>
+      <div class="k-delta">Rolling __HISTORY_DAYS__-day window</div>
+    </div>
+    <div class="kpi">
+      <div class="k-value">__KPI_SUBS__</div>
+      <p class="k-label">Communities watched</p>
+      <div class="k-delta">__KPI_SUBS_DELTA__</div>
     </div>
   </div>
 </header>
 __STALE_BANNER__
-<section class="lede"><div class="wrap">
-  <p class="eyebrow">Lead intelligence</p>
-  <h1>__HEADLINE__</h1>
-  <p class="sub">__SUBTITLE__</p>
-</div></section>
-
-<section class="kpiband"><div class="wrap"><div class="kpis">
-  <div class="kpi is-hot">
-    <p class="k-label">Worth a reply now</p>
-    <div class="k-value">__KPI_HOT__</div>
-    <div class="k-delta">Open threads flagged hot or as a lead</div>
-  </div>
-  <div class="kpi">
-    <p class="k-label">New in last 7 days</p>
-    <div class="k-value">__KPI_WEEK__</div>
-    <div class="k-delta">__KPI_WEEK_DELTA__</div>
-  </div>
-  <div class="kpi">
-    <p class="k-label">Threads tracked</p>
-    <div class="k-value">__KPI_TOTAL__</div>
-    <div class="k-delta">Rolling __HISTORY_DAYS__-day window</div>
-  </div>
-  <div class="kpi">
-    <p class="k-label">Subreddits watched</p>
-    <div class="k-value">__KPI_SUBS__</div>
-    <div class="k-delta">__KPI_SUBS_DELTA__</div>
-  </div>
-</div></div></section>
-
+<div class="softbg">
 <section class="chartcard"><div class="wrap">
   <div class="chart-head">
     <h3>Matching threads per day</h3>
@@ -436,6 +604,7 @@ __STALE_BANNER__
 </div></div></section>
 
 <main class="results"><div class="wrap" id="list"></div></main>
+</div>
 
 <footer><div class="wrap">
   <div class="top">
@@ -650,9 +819,12 @@ __STALE_BANNER__
     if (p.is_lead) badges.push('<span class="badge lead">&#9679; Possible client</span>');
     if (p.owner_leasing) badges.push('<span class="badge lead">Owner thinking of renting out</span>');
     (p.triage || []).forEach(function(reason){
-      badges.push('<span class="badge" style="opacity:.7">' + esc(reason) + '</span>');
+      badges.push('<span class="badge reason">' + esc(reason) + '</span>');
     });
     if (p.fresh) badges.push('<span class="badge new">New</span>');
+    var ageH = p.created_utc ? (Date.now()/1000 - p.created_utc)/3600 : 999;
+    if (p.verdict === "hot" && (p.comments||0) < 10 && ageH < 72)
+      badges.push('<span class="badge quiet">Few replies yet</span>');
     (p.places || []).slice(0,3).forEach(function(place){
       badges.push('<span class="badge new">' + esc(place) + '</span>');
     });
@@ -672,8 +844,7 @@ __STALE_BANNER__
 
     var chips = (p.hits||[]).slice(0,7).map(function(h){ return '<span class="chip">' + esc(h) + "</span>"; }).join("");
 
-    var actions = '<a class="btn primary" href="' + esc(p.permalink) + '" target="_blank" rel="noopener">Open thread</a>';
-    actions += '<a class="btn" href="' + esc(p.permalink) + '" target="_blank" rel="noopener">Reply on Reddit</a>';
+    var actions = '<a class="btn primary" href="' + esc(p.permalink) + '" target="_blank" rel="noopener">Open and reply on Reddit</a>';
     if (p.author && p.author !== "unknown")
       actions += '<a class="btn" href="https://www.reddit.com/user/' + esc(p.author) + '" target="_blank" rel="noopener">See u/' + esc(p.author) + '</a>';
     actions += state.review
@@ -980,7 +1151,7 @@ def build(config, store, out_path):
     html = TEMPLATE
     replacements = {
         "__TITLE__": site.get("title", "Reddit Watch"),
-        "__HEADLINE__": "Who is talking about San Francisco real estate right now",
+        "__HEADLINE__": "San Francisco real estate conversations worth your time",
         "__SUBTITLE__": site.get("subtitle", ""),
         "__UPDATED__": _stamp(now, site.get("timezone", "America/Los_Angeles")),
         "__FONT__": brand.FONT,

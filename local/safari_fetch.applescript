@@ -18,6 +18,11 @@ on run argv
 
 	set extractJS to "(function(){var out=[];document.querySelectorAll('shreddit-post').forEach(function(p){function g(a){return p.getAttribute(a);}if(p.hasAttribute('promoted')||g('is-promoted')==='true'||g('post-type')==='ad')return;var b=p.querySelector('[slot=\"text-body\"]');var f=p.querySelector('shreddit-post-flair');out.push({id:g('id')||g('thingid'),title:g('post-title'),author:g('author'),permalink:g('permalink'),created:g('created-timestamp'),score:g('score'),comments:g('comment-count'),subreddit:g('subreddit-prefixed-name'),url:g('content-href'),domain:g('domain'),nsfw:p.hasAttribute('nsfw'),flair:f?f.innerText.trim():'',body:b?b.innerText.trim().slice(0,3000):''});});return JSON.stringify({title:document.title,url:location.href,feed:!!document.querySelector('shreddit-feed,shreddit-post'),posts:out});})()"
 
+	-- Reddit search results ("q:<sub>:<term>" arguments). No shreddit-post here:
+	-- each result is a search-post-unit whose tracking JSON holds id, title,
+	-- author and subreddit; the time and the vote/comment counts sit beside it.
+	set searchJS to "(function(){var out=[];document.querySelectorAll('[data-testid=\"search-post-unit\"]').forEach(function(u){var a=u.querySelector('a[data-testid=\"post-title\"]');var t=u.querySelector('search-telemetry-tracker');var ctx={};try{ctx=JSON.parse(t.getAttribute('data-faceplate-tracking-context'))}catch(e){}var p=ctx.post||{};var nums=[].map.call(u.querySelectorAll('faceplate-number'),function(n){return n.getAttribute('number')});var ts=u.querySelector('faceplate-timeago');if(!p.id||!a)return;out.push({id:p.id,title:p.title||a.getAttribute('aria-label'),author:(ctx.profile||{}).name||'',permalink:a.getAttribute('href'),created:ts?ts.getAttribute('ts'):'',score:nums[0]||null,comments:nums[1]||null,subreddit:'r/'+((ctx.subreddit||{}).name||''),nsfw:!!p.nsfw,body:''});});return JSON.stringify({title:document.title,url:location.href,feed:!!document.querySelector('[data-testid=\"search-post-unit\"],search-results-page-tabs'),posts:out});})()"
+
 	tell application "Safari"
 		make new document with properties {URL:"about:blank"}
 		delay 1
@@ -27,16 +32,36 @@ on run argv
 
 	repeat with sub in subs
 		set subName to sub as text
-		set pageURL to "https://www.reddit.com/r/" & subName & "/new/"
+		set isSearch to (subName starts with "q:")
+		if isSearch then
+			set AppleScript's text item delimiters to ":"
+			set parts to text items of subName
+			set AppleScript's text item delimiters to ""
+			set searchSub to item 2 of parts
+			set searchTerm to item 3 of parts
+			set pageURL to "https://www.reddit.com/r/" & searchSub & "/search/?q=" & my urlEncode(searchTerm) & "&type=posts&sort=new"
+			set subName to searchSub & "__search__" & my slug(searchTerm)
+		else
+			set pageURL to "https://www.reddit.com/r/" & subName & "/new/"
+		end if
 		tell application "Safari" to set URL of current tab of window id winId to pageURL
 		my waitForLoad(winId)
 		delay (5 + (random number from 0 to 5))
 		-- Scroll twice so the feed loads more than its first 25 posts.
-		repeat 2 times
+		if isSearch then
+			set scrolls to 0
+		else
+			set scrolls to 2
+		end if
+		repeat scrolls times
 			tell application "Safari" to do JavaScript "window.scrollTo(0, document.body.scrollHeight);" in current tab of window id winId
 			delay (3 + (random number from 0 to 3))
 		end repeat
-		tell application "Safari" to set result_json to do JavaScript extractJS in current tab of window id winId
+		if isSearch then
+			tell application "Safari" to set result_json to do JavaScript searchJS in current tab of window id winId
+		else
+			tell application "Safari" to set result_json to do JavaScript extractJS in current tab of window id winId
+		end if
 		my writeText(outDir & "/" & subName & ".json", result_json)
 		-- Pause between subreddits so the visits are spread out.
 		delay (8 + (random number from 0 to 12))
@@ -67,3 +92,11 @@ on writeText(posixPath, txt)
 	end try
 	close access f
 end writeText
+
+on urlEncode(txt)
+	return do shell script "python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1].replace(chr(95),chr(32))))' " & quoted form of txt
+end urlEncode
+
+on slug(txt)
+	return do shell script "python3 -c 'import sys,re;print(re.sub(r\"[^a-z0-9]+\",\"-\",sys.argv[1].replace(chr(95),chr(32)).lower()).strip(\"-\"))' " & quoted form of txt
+end slug

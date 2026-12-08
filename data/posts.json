@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-08T16:35:12+00:00",
+ "last_successful_crawl": "2026-12-08T16:45:20+00:00",
  "posts": {
   "t3_1x1u813": {
    "author": "DrRealBug",
@@ -130,7 +130,7 @@
    },
    "title": "Open Houses Oct 10-11: San Francisco: Cow Hollow, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Potrero Hill",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -186,7 +186,7 @@
    },
    "title": "Another Am I Crazy? post",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -242,7 +242,7 @@
    "title": "I read 22 Bay Area inspection reports front to back. Turns out ~32 \"problems\" is just normal in",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -300,7 +300,7 @@
    "title": "House Disclosures",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -359,7 +359,7 @@
    },
    "title": "A public bank could be key to fixing San Francisco’s affordable housing crisis",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -415,7 +415,7 @@
    },
    "title": "Oof not sure on this renovation",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -493,7 +493,7 @@
    },
    "title": "This realtor/Flipper is delulu",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -548,7 +548,7 @@
    },
    "title": "After 6 years and $37 million, historic Mission Branch Library to reopen",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -606,7 +606,7 @@
    },
    "title": "The dream house at the right price… with one catch: an in-ground pool. Would you buy it?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -672,7 +672,7 @@
    },
    "title": "Property Tax Decline in Value",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -755,7 +755,7 @@
    },
    "title": "What (if any) obligation does a Realtor have when listing a property w/illegal work?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -801,7 +801,7 @@
    },
    "title": "how to order driverless taxis in SF as an European ?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -856,7 +856,7 @@
    },
    "title": "What can SF learn from NYC on housing?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -922,7 +922,7 @@
    },
    "title": "Jack Dorsey's 14-year renovation is far from the only construction project in SF's ultrawealthy Sea Cliff. At least 24 homes on one street have filed permits since 2025.",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -978,7 +978,7 @@
    },
    "title": "SF housing simulator",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1055,7 +1055,7 @@
    },
    "title": "San Francisco - Does anyone actually question the CMA their agent gives them?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1155,7 +1155,7 @@
    },
    "title": "5 days in the Bay Area. I’m considering it as a place to live",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1212,7 +1212,7 @@
    },
    "title": "Mayor Daniel Lurie touted a key housing reform. Critics say it changes almost nothing (pseudo single stair reform)",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -1260,7 +1260,7 @@
    "title": "Home insurance recommendations?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -1326,7 +1326,7 @@
    },
    "title": "SFUSD votes to overhaul current lottery system starting in 2028",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1373,7 +1373,7 @@
    "title": "Home insurance recommendations in BayArea?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -1433,7 +1433,7 @@
    "title": "Jumbo Loan (832K+) Rate Survey – 10/14/2026 | 7/6 ARM",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -1509,7 +1509,7 @@
    "title": "New SF housing project [321 Florida] to transform Mission-district parking lot",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -1570,7 +1570,7 @@
    "title": "$200k Attic conversion worth it?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -1664,7 +1664,7 @@
    },
    "title": "Should I buy a house?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1741,7 +1741,7 @@
    },
    "title": "36-Story Tower Proposed For 1301 Van Ness Avenue, San Francisco - San Francisco YIMBY",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -1823,7 +1823,7 @@
    },
    "title": "Nearly 92% of San Francisco homes sold above asking last month",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1914,7 +1914,7 @@
    "title": "CMV: Housing prices gains in the most popular metros will outpace price gains over all other metros over the long-term.",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -1982,7 +1982,7 @@
    },
    "title": "SF Prop Tax Dropped 40% from last year",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -2037,7 +2037,7 @@
    },
    "title": "SF Gentrification fueling new office leases",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -2095,7 +2095,7 @@
    },
    "title": "Manny Yekutiel’s campaign hasn’t repaid $255k in public financing yet, city says - Manny Yekutiel says suspended, not ended — a distinction that could determine whether he must return $255,000 in taxpayer funds.",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -2151,7 +2151,7 @@
    },
    "title": "AI group pours millions into race for Pelosi’s seat. Its pick: Scott Wiener",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -2239,7 +2239,7 @@
    "title": "SF housing market: a strange bubble",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -2375,7 +2375,7 @@
    },
    "title": "Open Houses Oct 17-18: San Francisco: Cow Hollow, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -2431,7 +2431,7 @@
    },
    "title": "Louis Vuitton parent company just bought a [$48M] building in S.F. Is a flagship store coming?",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -2487,7 +2487,7 @@
    },
    "title": "SF retiree loses $500,000 in pig butcher scam, then falls for the same scam again",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -2545,7 +2545,7 @@
    },
    "title": "What were they filming in Noe Valley?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -2602,7 +2602,7 @@
    },
    "title": "How do you start working with a realtor to buy a home in SF?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -2670,7 +2670,7 @@
    },
    "title": "[Offer] 1BR/1BA Cole Valley / Mt. Sutro, San Francisco — $3,795/mo + $1,500 move-in bonus",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -2727,7 +2727,7 @@
    "title": "Reasonable timeline for reno?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -2805,7 +2805,7 @@
    "title": "Is this weird or am I overthinking things?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -2852,7 +2852,7 @@
    "title": "If a house has knob and tube, does that have impact on offer pricing?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -2908,7 +2908,7 @@
    "title": "Rental Home",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -2992,7 +2992,7 @@
    },
    "title": "Selling SF home and buying a condo instead. Thoughts?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -3049,7 +3049,7 @@
    },
    "title": "NIMBYs lost the big arguments. Now they’re fighting over fine print",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3105,7 +3105,7 @@
    },
    "title": "‘Doxxed but not deterred’: The 72-year-old embroiled in SF’s pettiest real estate drama",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3152,7 +3152,7 @@
    },
    "title": "Halloween night out — should we buy tickets or can we bar hop?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -3230,7 +3230,7 @@
    },
    "title": "1 Bed 1 Ba renovated unit available in San Francsico Cow Hollow/Marina (avail Nov 12th)",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -3297,7 +3297,7 @@
    },
    "title": "Difficulty remaining in San Francisco",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -3352,7 +3352,7 @@
    },
    "title": "Home values soar in San Francisco, continue rising all across 9 Bay Area counties",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3408,7 +3408,7 @@
    },
    "title": "Instacart to pay $5M to settle allegations it favored foreign visa workers over US applicants",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3467,7 +3467,7 @@
    "title": "Am I crazy to buy million dollar house on a single $205,000 salary?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -3513,7 +3513,7 @@
    },
    "title": "Preemptive offers in SF",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -3571,7 +3571,7 @@
    "title": "Multifamily reno project manager making 130 K, how do I make 200 K?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -3626,7 +3626,7 @@
    },
    "title": "In San Francisco, a Family Earning $325,000 Qualifies for Government Aid (Gift Article)",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3701,7 +3701,7 @@
    },
    "title": "SF Apartments Listed This Week (Updated Daily!)",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -3766,7 +3766,7 @@
    },
    "title": "Considering a move from Dallas to SF — looking for honest advice",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -3822,7 +3822,7 @@
    },
    "title": "This $25M San Francisco mansion has been an opium den, a brothel, an officers’ club and a Netflix filming location",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3882,7 +3882,7 @@
    },
    "title": "Do Chan and Wiener 'NIMBY' or ‘YIMBY’ records? Here’s the data",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -3943,7 +3943,7 @@
    },
    "title": "Is the Inner Sunset the new North Beach?",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -4010,7 +4010,7 @@
    },
    "title": "[Offer] Neighbor’s furnished 1BR by Dolores Park | Nov 1-Jan 31 | $4,500 full-time / $3,450 part-time",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -4079,7 +4079,7 @@
    },
    "title": "What is a house or land feature that wasn't put in the listing, but if it was, it could have increased the asking price or triggered a bidding war?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4145,7 +4145,7 @@
    },
    "title": "“Secret” mansion streets of San Francisco",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4200,7 +4200,7 @@
    },
    "title": "Unpermitted roof replacement questions",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4266,7 +4266,7 @@
    },
    "title": "Why is this house in SF near West Portal not selling?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4345,7 +4345,7 @@
    },
    "title": "Last house in new subdivision, unsold for over a year. Do we have any leverage?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4401,7 +4401,7 @@
    "title": "Plans to turn Tanforan mall from 'death spiral' into housing moves forward",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -4458,7 +4458,7 @@
    "title": "Would you buy a house on a semi-busy road?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -4524,7 +4524,7 @@
    },
    "title": "Housing Market Interventions and Residential Mobility in the San Francisco Bay Area - San Francisco Fed",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -4581,7 +4581,7 @@
    "title": "California court opens door to lawsuits over delayed ADU permits",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -4638,7 +4638,7 @@
    "title": "California court opens door to lawsuits over delayed ADU permits",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -4694,7 +4694,7 @@
    },
    "title": "Looking for flatmates and housing!",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4750,7 +4750,7 @@
    "title": "Would you give up a big home and low interest rate for a condo?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -4806,7 +4806,7 @@
    "title": "The scammer posed as the landlord to her — and as her to the landlord",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -4862,7 +4862,7 @@
    },
    "title": "Pending home sales hit the lowest level Redfin has on record",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -4928,7 +4928,7 @@
    },
    "title": "Pretty good deal for this area",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5003,7 +5003,7 @@
    },
    "title": "Planning a move to SF from LA",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5070,7 +5070,7 @@
    "title": "My experience selling my home with a flat-fee service",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -5124,7 +5124,7 @@
    },
    "title": "What is “affordable housing”",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5182,7 +5182,7 @@
    "title": "Seller keeps delaying inspection reports, and we keep extending our contingency. Should we be concerned?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -5237,7 +5237,7 @@
    },
    "title": "Moving to SF from NJ. Is it as hard as people say to get an apartment quickly?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5293,7 +5293,7 @@
    "title": "Cambrian vs Berryessa",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -5359,7 +5359,7 @@
    },
    "title": "Moving to SF from Canada. How quickly can I find my first rental?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5416,7 +5416,7 @@
    },
    "title": "Condo Inspector Recommendation",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5471,7 +5471,7 @@
    },
    "title": "Real-estate money floods fight against San Francisco ‘social housing’ measure",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -5540,7 +5540,7 @@
    },
    "title": "3.5% for realtor ??",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5595,7 +5595,7 @@
    },
    "title": "I did it! San Francisco, CA - 2.4m @ 6.25%",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5654,7 +5654,7 @@
    },
    "title": "Why prop I is NIMBY policy masquerading as pro housing policy",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5709,7 +5709,7 @@
    },
    "title": "Real-estate money floods fight against San Francisco ‘social housing’ measure",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -5787,7 +5787,7 @@
    },
    "title": "SF Apartments Listed This Week (Updated Daily!)",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -5919,7 +5919,7 @@
    },
    "title": "Open Houses Oct 31-Nov 1: San Francisco: Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission, Bernal Heights",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -5975,7 +5975,7 @@
    },
    "title": "Chinatown's historic Red's Place bar to close due to $500K upgrade cost",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6032,7 +6032,7 @@
    "title": "Anyone nervous about how the Anthropic IPO is going to make everything more expensive?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -6089,7 +6089,7 @@
    },
    "title": "I studied L.A.’s ‘mansion tax’ for affordable housing. Here’s what it can teach S.F. voters about Prop I",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6145,7 +6145,7 @@
    },
    "title": "The real reason nothing gets built in San Francisco",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6201,7 +6201,7 @@
    },
    "title": "The real reason nothing gets built in San Francisco",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6257,7 +6257,7 @@
    },
    "title": "San Franciscans are voting on 5 housing measures this election. Will it make a difference?",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6324,7 +6324,7 @@
    },
    "title": "Rent is so expensive is it better to just buy a condo",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -6390,7 +6390,7 @@
    },
    "title": "Rent is so expensive is it better to just buy a condo",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -6445,7 +6445,7 @@
    },
    "title": "Marina Safeway lawsuit hinges on this Klan-era law",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6521,7 +6521,7 @@
    },
    "title": "Even if you know nothing about their positions, Chan's donors vs. Weiner's should tell you a lot.",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -6576,7 +6576,7 @@
    },
    "title": "How/Where to Find Housing",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -6632,7 +6632,7 @@
    "title": "Anthropic",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -6689,7 +6689,7 @@
    },
    "title": "Housing affordability: Here are San Francisco officials' plans",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6747,7 +6747,7 @@
    },
    "title": "We asked every S.F. politician and major candidate: How would you fix housing affordability?",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -6803,7 +6803,7 @@
    },
    "title": "City says lower duplex unit, currently used by family as a residence, is an abandoned storefront",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -6858,7 +6858,7 @@
    },
    "title": "Advice: application sent and showing for an apartment unit (1bd1br) and they already bumped the rent 30%",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -6914,7 +6914,7 @@
    "title": "Advice: Application sent and showing for an apartment done. Waiting for landlord approval but now the rent price went up 30%",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -6971,7 +6971,7 @@
    },
    "title": "How to Learn about SF Real Estate",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -7018,7 +7018,7 @@
    "title": "Getting to 40% down...",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -7065,7 +7065,7 @@
    "title": "Looking for suggestions on buying a house in the East Richmond Heights area?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -7122,7 +7122,7 @@
    },
    "title": "San Francisco just voted to increase its affordable housing fund to $125 million annually.",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -7196,7 +7196,7 @@
    "title": "Sell condo in SJ or keep",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -7252,7 +7252,7 @@
    "title": "Why this house not selling?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -7307,7 +7307,7 @@
    },
    "title": "S.F. voters boost affordable-housing funding, but plan to tap property-sale taxes undecided",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -7379,7 +7379,7 @@
    },
    "title": "most underrated, up and coming neighborhoods?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -7434,7 +7434,7 @@
    },
    "title": "One of Market Street's most iconic buildings faces an uncertain future",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -7491,7 +7491,7 @@
    "title": "Renovation / Update Process? Things I should know?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -7574,7 +7574,7 @@
    },
    "title": "You can still buy in the East Bay for under $1M",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -7630,7 +7630,7 @@
    },
    "title": "Someone should post this on the San Francisco sub",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -7728,7 +7728,7 @@
    "title": "Selling a house in San Mateo County? A lot of cities make you test or fix your sewer line first. Here’s the city by city list.",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -7872,7 +7872,7 @@
    },
    "title": "Open Houses Nov 7-8: San Francisco: Pacific Heights, Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -7951,7 +7951,7 @@
    "title": "Prop 37 Passed with a 61% majority. Will it provide a viable alternative to conventional financing?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -8006,7 +8006,7 @@
    },
    "title": "S.F. to get $9.25 million gift to tackle conditions at Mission BART plazas",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -8098,7 +8098,7 @@
    },
    "title": "SF Apartments Tours This Weekend (Updated Continuously!)",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -8163,7 +8163,7 @@
    "title": "Why is this house not selling? $300k price drop over a year in a great zip code with nothing obviously wrong",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -8230,7 +8230,7 @@
    "title": "Has anyone successfully sold their own home with a low price flat-fee MLS listing?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -8288,7 +8288,7 @@
    "title": "Renting to buying?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -8343,7 +8343,7 @@
    },
    "title": "San Francisco supervisor wants to permanently close Castro gas station",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -8399,7 +8399,7 @@
    },
    "title": "San Francisco approves controversial Marina Safeway project",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -8459,7 +8459,7 @@
    },
    "title": "On the eve of AI IPO, San Francisco real estate people speculate on effect, from already factored in to spill over to surrounding areas",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -8514,7 +8514,7 @@
    },
    "title": "San Francisco approves 848 homes at Marina Safeway despite legal challenges",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -8570,7 +8570,7 @@
    },
    "title": "SF Rec & Parks has a year to decide how to spend a $61 million donation - what are your ideas?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -8625,7 +8625,7 @@
    },
    "title": "I’m looking for an interior designer in San Francisco for a luxury whole-home renovation. Who would you recommend?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -8724,7 +8724,7 @@
    "title": "How common is it to buy in SF or Berkeley without paying all cash?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -8779,7 +8779,7 @@
    },
    "title": "San Francisco ‘social housing’ measure loses after heavy real-estate opposition",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -8836,7 +8836,7 @@
    "title": "I got tired of digging through city websites for pre-approved ADU plans to recommend clients, so I put every one I could find in one place",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -8892,7 +8892,7 @@
    },
    "title": "Anthropic commits $50 million to Bay Area philanthropy as it seeks up to $1.4 trillion valuation",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -8949,7 +8949,7 @@
    "title": "Anthropic commits $50 million to Bay Area philanthropy as it seeks up to $1.4 trillion valuation",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -9006,7 +9006,7 @@
    "title": "Any successful FSBO in bayarea for ~2M house",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -9071,7 +9071,7 @@
    "title": "Is it crazy to buy an $700-800k townhouse on a ~$220k income?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -9137,7 +9137,7 @@
    },
    "title": "Guns, meth and 7 dogs found in raid of notorious $4.4M SF Sea Cliff mansion",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -9232,7 +9232,7 @@
    },
    "title": "What I wish I'd known before buying our first Bay Area home",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9298,7 +9298,7 @@
    },
    "title": "After 6 months of searching I got a lease offer!",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -9356,7 +9356,7 @@
    },
    "title": "Marina neighbors' federal lawsuit could delay city-approved 848-unit housing development at Safeway site",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -9425,7 +9425,7 @@
    },
    "title": "Rent out home",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9491,7 +9491,7 @@
    },
    "title": "Looking for SF Housing",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9538,7 +9538,7 @@
    "title": "Buying a house in peninsula with drywood termites, subterranean termites and dryrot/fungus is it worth the hassle ?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -9593,7 +9593,7 @@
    },
    "title": "Trade: SF For Jackson WY",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9695,7 +9695,7 @@
    },
    "title": "Buy/Rent/Location Questions SF & Eastbay",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9769,7 +9769,7 @@
    },
    "title": "Should we buy a house any time soon?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9834,7 +9834,7 @@
    "title": "Why isn’t my condo in California selling? SB 326?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -9881,7 +9881,7 @@
    "title": "Bay Area buyers — would you rather have a better location or a better house?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -9955,7 +9955,7 @@
    "title": "Rant about Buyers Market",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -10010,7 +10010,7 @@
    },
    "title": "UC Law SF [Hastings] is barreling ahead with a $288 million redo of a historic tower [100 McAllister] - the transformation of the 28-story tower - once the West Coast’s tallest hotel skyscraper - into a modern hub of student housing, classrooms, athletics and more",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10088,7 +10088,7 @@
    },
    "title": "He tried and failed to sell this Twin Peaks lot for $5.75 million. Now he’s giving it to S.F.",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10167,7 +10167,7 @@
    "title": "Kitchen Remodel costs recently?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -10245,7 +10245,7 @@
    "title": "Bay Area millionaire renters have quadrupled since 2020",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10382,7 +10382,7 @@
    },
    "title": "Open Houses Nov 14-15: San Francisco: Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission, Bernal Heights",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -10457,7 +10457,7 @@
    },
    "title": "SF Apartments Tours This Weekend (and Realtime Alerts!)",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -10512,7 +10512,7 @@
    },
    "title": "Facing Ellis after a Failed Buyout",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -10558,7 +10558,7 @@
    },
    "title": "Aventon purchase in SF - what shop?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -10624,7 +10624,7 @@
    },
    "title": "We turned a SF duplex into our dream home. Now we’re selling it.",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -10704,7 +10704,7 @@
    },
    "title": "3BR/1BA Victorian flat in Bernal Heights, $6,300, available Dec 20",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -10771,7 +10771,7 @@
    },
    "title": "San Francsico couple making $153K trades Noe Valley two-bedroom for 300-square-foot Tenderloin studio — but keeps $300 gym membership",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10828,7 +10828,7 @@
    "title": "Home values in these Bay Area cities are the lowest they’ve been in a decade",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -10887,7 +10887,7 @@
    "title": "Selling Our SFH in 95118 – Exploring an Off-Market Sale, No Listing Agents",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -10965,7 +10965,7 @@
    },
    "title": "Need help choosing an apartment/neighborhood by tomorrow: Alamo Square vs. Lower Nob Hill",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -11022,7 +11022,7 @@
    },
    "title": "Outer Richmond 1BR",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -11086,7 +11086,7 @@
    },
    "title": "Herb Caen’s longtime San Francisco home at 2401 Broadway hits the market for $6.5M",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -11144,7 +11144,7 @@
    },
    "title": "S.F. historic preservation proposal sunk after YIMBY pushback",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -11200,7 +11200,7 @@
    },
    "title": "SF Studio/1 BR Recommendations",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -11226,7 +11226,7 @@
    "id": "t3_1y3zgq2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11256,7 +11256,7 @@
    "title": "Bay Area buyers — what’s stopping you from making an offer on a house you actually like?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -11281,7 +11281,7 @@
    "id": "t3_1y47726",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11303,7 +11303,7 @@
    "title": "Is anyone house poor AND happy here?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": true,
@@ -11331,7 +11331,7 @@
    "id": "t3_1y53n1j",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11369,7 +11369,7 @@
    "title": "Was your offer not accepted?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -11397,7 +11397,7 @@
    "id": "t3_1y59710",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [
     "Inner Mission",
     "Mission Bay"
@@ -11438,7 +11438,7 @@
    },
    "title": "[OC] From 2019 to 2025, the monthly mortgage payment on the median San Francisco home rose over $1,900 to a total monthly mortgage payment of over $7,000",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -11467,7 +11467,7 @@
    "id": "t3_1y5ge9y",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11498,7 +11498,7 @@
    },
    "title": "SF Flood & Real Estate: How to check if a specific SF address floods: 4 flood maps, and they don't agree",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -11526,7 +11526,7 @@
    "id": "t3_1y5r8z8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [
     "Sunnyside"
    ],
@@ -11573,7 +11573,7 @@
    },
    "title": "Is SF SFH growth softening?",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -11603,7 +11603,7 @@
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11651,7 +11651,7 @@
    "title": "Are people really buying in the Bay with a 20% down payment?",
    "triage": [
     "Not clearly San Francisco",
-    "Older than 5 days",
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": true,
@@ -11683,7 +11683,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:10+00:00",
+   "last_seen": "2026-12-08T16:45:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11724,7 +11724,7 @@
    },
    "title": "Which of these is the better property to buy? Guess which one I signed tonight. I’m not sure if I chose the right one.",
    "triage": [
-    "Older than 5 days"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -11758,7 +11758,7 @@
    "id": "t3_1y6fssr",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11815,7 +11815,7 @@
    },
    "title": "Open Houses Nov 28-29: San Francisco: Lower Pacific Heights, Cow Hollow, Russian Hill, Noe Valley, Potrero Hill",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -11843,7 +11843,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:05+00:00",
+   "last_seen": "2026-12-08T16:45:13+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -11882,7 +11882,7 @@
    },
    "title": "1b/1b lease in soma square apts",
    "triage": [
-    "Older than 5 days",
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -11915,7 +11915,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:05+00:00",
+   "last_seen": "2026-12-08T16:45:13+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11963,7 +11963,6 @@
    },
    "title": "Looking for a 1BR or large studio in SF – $3,000 budget",
    "triage": [
-    "Older than 5 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -11989,7 +11988,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12010,8 +12009,7 @@
    },
    "title": "Finding the right agent?",
    "triage": [
-    "Not clearly San Francisco",
-    "Older than 5 days"
+    "Not clearly San Francisco"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -12040,7 +12038,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:07+00:00",
+   "last_seen": "2026-12-08T16:45:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12079,8 +12077,7 @@
    },
    "title": "Thinking of buying or renting at Bayside Commons in Albany? Watch out for Airbnbs, constant short-term guests, zero parking, and neglected maintenance.",
    "triage": [
-    "Not clearly San Francisco",
-    "Older than 5 days"
+    "Not clearly San Francisco"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -12107,7 +12104,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:09+00:00",
+   "last_seen": "2026-12-08T16:45:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12136,9 +12133,7 @@
     }
    },
    "title": "What is negative leverage, and what does it have to do with Blackstone pulling their properties back off the market?",
-   "triage": [
-    "Older than 5 days"
-   ],
+   "triage": [],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -12168,7 +12163,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:05+00:00",
+   "last_seen": "2026-12-08T16:45:13+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -12221,7 +12216,6 @@
    },
    "title": "$3,095 / 500ft2 -1BR1BA apartment in xx Elgin Park San Francisco, CA 94103",
    "triage": [
-    "Older than 5 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -12257,7 +12251,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:06+00:00",
+   "last_seen": "2026-12-08T16:45:14+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12357,7 +12351,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:06+00:00",
+   "last_seen": "2026-12-08T16:45:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12412,7 +12406,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:06+00:00",
+   "last_seen": "2026-12-08T16:45:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12467,7 +12461,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:06+00:00",
+   "last_seen": "2026-12-08T16:45:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12522,7 +12516,7 @@
    "id": "t3_1yf6i7e",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:01+00:00",
+   "last_seen": "2026-12-08T16:45:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12578,7 +12572,7 @@
    "id": "t3_1yf961b",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:04+00:00",
+   "last_seen": "2026-12-08T16:45:12+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12635,7 +12629,7 @@
    "id": "t3_1yg10fx",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T16:35:01+00:00",
+   "last_seen": "2026-12-08T16:45:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12671,68 +12665,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 332.7,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FOaklandCA%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/OaklandCA/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-23T02:51:03+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "SFHousing",
-    "OaklandCA"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "SFHousing",
-    "OaklandCA"
-   ],
-   "sweeps_this_run": [
-    "hoa",
-    "should i buy",
-    "rent vs buy",
-    "escrow"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15147,9 +15079,59 @@
     "rss": 0,
     "safari": 705
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 594,
+   "duration_seconds": 11.2,
+   "fetch_log": [],
+   "fetched": 705,
+   "finished_at": "2026-12-08T16:45:20+00:00",
+   "healthy": true,
+   "hot": 0,
+   "kept": 22,
+   "last_successful_crawl": "2026-12-08T16:45:20+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [],
+   "subreddits_ok": 12,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "buying a house",
+    "selling my house",
+    "home prices",
+    "first time home buyer"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 705
+   }
   }
  ],
- "subreddit_cursor": 2,
- "sweep_cursor": 2,
+ "subreddit_cursor": 4,
+ "sweep_cursor": 6,
  "version": 1
 }

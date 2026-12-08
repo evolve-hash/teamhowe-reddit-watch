@@ -17,7 +17,7 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 NOW_FLAG="${1:-}"
 HOUR=$((10#$(date +%H)))
-if [ "$NOW_FLAG" != "--now" ]; then
+if [ "$NOW_FLAG" != "--now" ] && [ "$NOW_FLAG" != "--search" ]; then
   if [ "$HOUR" -lt 7 ] || [ "$HOUR" -ge 22 ]; then
     echo "$(date '+%F %T') outside 7:00-22:00, skipping"
     exit 0
@@ -32,11 +32,22 @@ PY="$(command -v python3 || true)"
 SUBS="$("$PY" -c 'import json;c=json.load(open("config.json"));print(" ".join((e["name"] if isinstance(e,dict) else e) for e in c["subreddits"]))')"
 TMP="$(mktemp -d /tmp/redditwatch.XXXXXX)"
 
+# Once a day, also search the San Francisco subreddits for buy/sell/lease
+# questions that already scrolled off /new. Terms and subreddits: config.json
+# "safari_search". Kept to once a day to keep the number of visits low.
+TODAY="$(date +%F)"
+if [ "$(cat local/.last_search 2>/dev/null)" != "$TODAY" ] || [ "${NOW_FLAG}" = "--search" ]; then
+  SEARCHES="$("$PY" -c 'import json;c=json.load(open("config.json")).get("safari_search",{});print(" ".join("q:%s:%s"%(s,t.replace(" ","_")) for s in c.get("subreddits",[]) for t in c.get("terms",[])))')"
+  [ -n "$SEARCHES" ] && echo "$TODAY" > local/.last_search
+else
+  SEARCHES=""
+fi
+
 mkdir -p logs
 echo "$(date '+%F %T') reading in Safari: $SUBS" | tee -a logs/watch.log
 
 # shellcheck disable=SC2086
-if ! osascript local/safari_fetch.applescript "$TMP" $SUBS >>logs/watch.log 2>&1; then
+if ! osascript local/safari_fetch.applescript "$TMP" $SUBS $SEARCHES >>logs/watch.log 2>&1; then
   echo "Safari step failed - see logs/watch.log. Is Develop > 'Allow JavaScript from Apple Events' on?" | tee -a logs/watch.log >&2
 fi
 
@@ -46,17 +57,32 @@ tmp = sys.argv[1]
 snapshot = {"fetched_at": int(time.time()), "subreddits": {}, "reached": [], "problems": {}}
 for path in sorted(glob.glob(os.path.join(tmp, "*.json"))):
     name = os.path.basename(path)[:-5]
+    found_via = None
+    if "__search__" in name:
+        name, found_via = name.split("__search__", 1)
+        found_via = found_via.replace("-", " ")
     try:
         page = json.load(open(path, encoding="utf-8"))
     except Exception as exc:
         snapshot["problems"][name] = "unreadable: %s" % exc
         continue
     posts = page.get("posts") or []
+    for post in posts:
+        if found_via:
+            post["found_via"] = found_via
+    if found_via:
+        snapshot["subreddits"].setdefault(name, [])
+        known = {p.get("id") for p in snapshot["subreddits"][name]}
+        snapshot["subreddits"][name].extend(p for p in posts if p.get("id") not in known)
+        print("  r/%-22s %3d found searching '%s'" % (name, len(posts), found_via))
+        continue
     if page.get("feed") or posts:
         snapshot["reached"].append(name)
     else:
         snapshot["problems"][name] = "no feed on page (title: %s)" % page.get("title")
-    snapshot["subreddits"][name] = posts
+    snapshot["subreddits"].setdefault(name, [])
+    known = {p.get("id") for p in snapshot["subreddits"][name]}
+    snapshot["subreddits"][name] = posts + [p for p in snapshot["subreddits"][name] if p.get("id") not in {q.get("id") for q in posts}]
     print("  r/%-22s %3d posts%s" % (name, len(posts), "" if posts or page.get("feed") else "   NO FEED"))
 if snapshot["reached"]:
     json.dump(snapshot, open("local/safari_posts.json", "w", encoding="utf-8"))
