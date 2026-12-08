@@ -5,6 +5,7 @@ transport, merge, score, filter, and write the result into the store.
 
 from __future__ import print_function
 
+import os
 import time
 from datetime import datetime, timezone
 
@@ -41,6 +42,21 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
     # the long tail comes round every hour or so, and no run gets throttled.
     subreddit_plan = _plan_subreddits(config, store, crawler)
 
+    # Safari mode. Since reddit switched off RSS (17 Nov 2026) the crawl reads a
+    # snapshot a signed-in Safari on the Mac just took (local/safari_run.sh).
+    # When a fresh snapshot is there it is the only source used, for every
+    # configured subreddit, and nothing is requested from reddit by Python.
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    safari_path = (os.environ.get("REDDIT_WATCH_SAFARI_FILE")
+                   or crawler.get("safari_file") or "local/safari_posts.json")
+    if not os.path.isabs(safari_path):
+        safari_path = os.path.join(here, safari_path)
+    snapshot = transports.load_safari_snapshot(
+        safari_path, int(crawler.get("safari_max_age_seconds", 3 * 3600)))
+    if snapshot is not None:
+        subreddit_plan = [dict(e) if isinstance(e, dict) else {"name": str(e), "scope": "all"}
+                          for e in config.get("subreddits", []) if e]
+
     all_sweeps = config.get("search_sweeps", [])
     per_run = int(crawler.get("search_sweeps_per_run", 4) or 0)
     if all_sweeps and 0 < per_run < len(all_sweeps):
@@ -62,7 +78,8 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
         "hot": 0,
         "leads": 0,
         "transport_counts": {"rss": 0, "old_html": 0, "old_search": 0,
-                             "pullpush": 0},
+                             "pullpush": 0, "safari": 0},
+        "mode": "safari" if snapshot is not None else "network",
         "sweeps_this_run": list(sweep_terms),
         "subreddits_this_run": [e.get("name") for e in subreddit_plan],
         "subreddits_configured": len(config.get("subreddits", [])),
@@ -82,7 +99,17 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
         groups = []
         ok = False
 
-        if crawler.get("use_listing_rss", True):
+        if snapshot is not None:
+            parsed = transports.parse_safari(snapshot, name)
+            # A subreddit Safari reached but that had nothing new still counts
+            # as reached: the script records every page it loaded.
+            reached = [s.lower() for s in snapshot.get("reached") or []]
+            if parsed or name.lower() in reached:
+                ok = True
+            stats["transport_counts"]["safari"] += len(parsed)
+            groups.append(parsed)
+
+        if snapshot is None and crawler.get("use_listing_rss", True):
             xml = fetcher.get(transports.listing_rss_url(name))
             parsed = transports.parse_listing_rss(xml, name) if xml else []
             if parsed:
@@ -93,7 +120,7 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
         # pullpush is keyless and returns body, score and comment count in one
         # request, so it is worth asking before the HTML scrapers. It is a free
         # community service though, so a failure is logged and shrugged off.
-        if crawler.get("use_pullpush", True):
+        if snapshot is None and crawler.get("use_pullpush", True):
             payload = fetcher.get(transports.pullpush_listing_url(
                 name, since_days=max_age))
             parsed = transports.parse_pullpush(payload, name) if payload else []
@@ -103,7 +130,8 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
             groups.append(parsed)
 
         old_listing = transports.old_listing_url(name)
-        if crawler.get("use_old_reddit_html", True) and not fetcher.blocked(old_listing):
+        if (snapshot is None and crawler.get("use_old_reddit_html", True)
+                and not fetcher.blocked(old_listing)):
             html = fetcher.get(old_listing)
             parsed = transports.parse_old_listing(html, name) if html else []
             if parsed:
@@ -111,7 +139,8 @@ def run(config, keywords, store, verbose=True, neighborhoods=None):
                 stats["transport_counts"]["old_html"] += len(parsed)
             groups.append(parsed)
 
-        if (crawler.get("use_search_sweeps", True) and scope in ("all", "bay")
+        if (snapshot is None and crawler.get("use_search_sweeps", True)
+                and scope in ("all", "bay")
                 and not fetcher.blocked(transports.old_search_url(name, "x"))):
             for term in sweep_terms:
                 html = fetcher.get(transports.old_search_url(name, term))

@@ -248,6 +248,10 @@ def strip_html(fragment):
 def _iso_to_epoch(value):
     try:
         cleaned = value.strip().replace("Z", "+00:00")
+        # reddit.com writes "+0000" and 3-digit fractions; the Python 3.9 that
+        # ships with macOS only reads "+00:00" and 6-digit fractions.
+        cleaned = re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", cleaned)
+        cleaned = re.sub(r"\.(\d+)", lambda m: "." + (m.group(1) + "000000")[:6], cleaned)
         return int(datetime.fromisoformat(cleaned).timestamp())
     except Exception:
         return None
@@ -419,6 +423,70 @@ def parse_pullpush(payload, subreddit=None):
             "flair": item.get("link_flair_text") or "",
             "nsfw": bool(item.get("over_18")),
             "source": "pullpush",
+        })
+    return posts
+
+
+# ------------------------------------------------------------ transport 5 ----
+def load_safari_snapshot(path, max_age_seconds=3 * 3600):
+    """
+    Read the JSON file local/safari_fetch.applescript writes.
+
+    Reddit switched off its RSS feeds on 17 Nov 2026 and old.reddit now answers
+    with a sign-in wall, so the only source left is the normal reddit.com page as
+    a signed-in Safari sees it. The AppleScript reads each /new page in Safari and
+    saves what it saw; this function hands that to the crawl. Returns None when
+    the file is missing, unreadable or older than max_age_seconds, so a stale
+    snapshot is never re-published as if it were fresh.
+    """
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except Exception:
+        return None
+    fetched = _int(data.get("fetched_at"))
+    if not fetched or now_utc() - fetched > max_age_seconds:
+        return None
+    return data
+
+
+def parse_safari(snapshot, subreddit):
+    """Safari snapshot -> list of partial post dicts for one subreddit."""
+    posts = []
+    groups = (snapshot or {}).get("subreddits") or {}
+    items = None
+    for key, value in groups.items():
+        if key.lower() == str(subreddit).lower():
+            items = value
+            break
+    for item in items or []:
+        raw_id = str(item.get("id") or "")
+        if not raw_id:
+            continue
+        post_id = raw_id if raw_id.startswith("t3_") else "t3_" + raw_id
+        permalink = item.get("permalink") or ""
+        if permalink and not permalink.startswith("http"):
+            permalink = "https://www.reddit.com" + permalink
+        external = item.get("url") or ""
+        if external and ("reddit.com/" in external or external.startswith("/")):
+            external = ""
+        posts.append({
+            "id": post_id,
+            "subreddit": (item.get("subreddit") or subreddit).replace("r/", "", 1),
+            "title": html_mod.unescape(item.get("title") or ""),
+            "author": item.get("author") or "",
+            "permalink": permalink or
+                         "https://www.reddit.com/comments/{}".format(post_id[3:]),
+            "created_utc": _iso_to_epoch(item.get("created") or ""),
+            "score": _int(item.get("score")),
+            "comments": _int(item.get("comments")),
+            "body": (item.get("body") or "").strip(),
+            "external_url": external,
+            "domain": item.get("domain") or (_domain_of(external) if external
+                                             else "self.{}".format(subreddit)),
+            "flair": item.get("flair") or "",
+            "nsfw": bool(item.get("nsfw")),
+            "source": "safari",
         })
     return posts
 

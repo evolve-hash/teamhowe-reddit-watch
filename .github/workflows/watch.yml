@@ -11,9 +11,10 @@ name: Watch Reddit
 # minutes are the most congested of all. Hourly at an odd minute is honoured far
 # more reliably, and losing nothing matters here - posts sit on reddit's /new for
 # hours, and the dashboard's Refresh button covers "I want it now".
+# Dec 2026: the hourly schedule is OFF. Reddit switched off RSS on 17 Nov 2026
+# and old.reddit shows a sign-in wall, so a GitHub runner can no longer reach
+# anything. The crawl now runs from the Mac through Safari (local/safari_run.sh).
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       skip_email:
