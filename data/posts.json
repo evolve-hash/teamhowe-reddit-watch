@@ -1,122 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-08T21:21:48+00:00",
+ "last_successful_crawl": "2026-12-08T22:30:35+00:00",
  "posts": {
-  "t3_1x1xo6o": {
-   "author": "lakemischief",
-   "author_url": "https://www.reddit.com/user/lakemischief",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791581630,
-   "domain": "self.FirstTimeHomeBuyer",
-   "excerpt": "I know. Cost of living is insane. But here is my scenario. I mostly have it figured after a week of obsessive expected anxiety. I wanted to check with others to see. I am a week to closing on a $300k home. I toured about eighty homes this summer and in my area the market is very high demand. This search produced the fact that $250 which...",
-   "external_url": "",
-   "first_seen": "2026-10-10T07:11:58+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "real estate",
-    "$300k"
-   ],
-   "id": "t3_1x1xo6o",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-13T07:46:06+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/FirstTimeHomeBuyer/comments/1x1xo6o/another_am_i_crazy_post/",
-   "relevance": 11,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "FirstTimeHomeBuyer",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "real estate"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$300k"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "Another Am I Crazy? post",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x1ypjr": {
-   "author": "DeckSniper",
-   "author_url": "https://www.reddit.com/user/DeckSniper",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791584330,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "When we were house hunting, every inspection report I opened made the place sound like it was about to fall down. So I got curious and pulled 22 Bay Area inspection reports from disclosure packages that were posted publicly with listings, and actually read all of them. (I also ran them through a little tool I've been building to tally...",
-   "external_url": "",
-   "first_seen": "2026-10-10T00:54:36+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "inspection report",
-    "$2m"
-   ],
-   "id": "t3_1x1ypjr",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-26T13:16:22+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x1ypjr/i_read_22_bay_area_inspection_reports_front_to/",
-   "relevance": 12,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$2m"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "inspection report"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "I read 22 Bay Area inspection reports front to back. Turns out ~32 \"problems\" is just normal in",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
   "t3_1x20hgc": {
    "author": "FootballGloomy3635",
    "author_url": "https://www.reddit.com/user/FootballGloomy3635",
@@ -11435,7 +11320,7 @@
    "id": "t3_1y3zgq2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:34+00:00",
+   "last_seen": "2026-12-08T22:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11492,7 +11377,7 @@
    "id": "t3_1y47726",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:34+00:00",
+   "last_seen": "2026-12-08T22:30:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11544,7 +11429,7 @@
    "id": "t3_1y53n1j",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:33+00:00",
+   "last_seen": "2026-12-08T22:30:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11612,7 +11497,7 @@
    "id": "t3_1y59710",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:33+00:00",
+   "last_seen": "2026-12-08T22:30:18+00:00",
    "neighborhoods": [
     "Inner Mission",
     "Mission Bay"
@@ -11684,7 +11569,7 @@
    "id": "t3_1y5ge9y",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:33+00:00",
+   "last_seen": "2026-12-08T22:30:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11745,7 +11630,7 @@
    "id": "t3_1y5r8z8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:33+00:00",
+   "last_seen": "2026-12-08T22:30:18+00:00",
    "neighborhoods": [
     "Sunnyside"
    ],
@@ -11824,7 +11709,7 @@
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:33+00:00",
+   "last_seen": "2026-12-08T22:30:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11906,7 +11791,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:41+00:00",
+   "last_seen": "2026-12-08T22:30:27+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11983,7 +11868,7 @@
    "id": "t3_1y6fssr",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:33+00:00",
+   "last_seen": "2026-12-08T22:30:17+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12070,7 +11955,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:27+00:00",
+   "last_seen": "2026-12-08T22:30:10+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -12144,7 +12029,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:27+00:00",
+   "last_seen": "2026-12-08T22:30:10+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12223,7 +12108,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:32+00:00",
+   "last_seen": "2026-12-08T22:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12277,7 +12162,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:32+00:00",
+   "last_seen": "2026-12-08T22:30:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12349,7 +12234,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:40+00:00",
+   "last_seen": "2026-12-08T22:30:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12414,7 +12299,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:26+00:00",
+   "last_seen": "2026-12-08T22:30:10+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -12508,7 +12393,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:31+00:00",
+   "last_seen": "2026-12-08T22:30:15+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12614,7 +12499,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:30+00:00",
+   "last_seen": "2026-12-08T22:30:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12675,7 +12560,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:30+00:00",
+   "last_seen": "2026-12-08T22:30:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12736,7 +12621,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:29+00:00",
+   "last_seen": "2026-12-08T22:30:13+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12781,7 +12666,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 202,
+   "comments": 203,
    "created_utc": 1796658510,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12797,7 +12682,7 @@
    "id": "t3_1yf6i7e",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:13+00:00",
+   "last_seen": "2026-12-08T22:29:55+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12808,7 +12693,7 @@
     "why": "Housing policy article with nearly 200 comments. Too crowded and not a client question.",
     "worth_reply": false
    },
-   "score": 205,
+   "score": 208,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12843,7 +12728,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 195,
+   "comments": 198,
    "created_utc": 1796664694,
    "domain": "sfgate.com",
    "excerpt": "",
@@ -12859,7 +12744,7 @@
    "id": "t3_1yf961b",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:23+00:00",
+   "last_seen": "2026-12-08T22:30:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12870,7 +12755,7 @@
     "why": "Statewide cost-of-living article, not San Francisco specific, already crowded.",
     "worth_reply": false
    },
-   "score": 201,
+   "score": 207,
    "sources": "safari",
    "subreddit": "bayarea",
    "tiers": {
@@ -12968,7 +12853,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 26,
+   "comments": 38,
    "created_utc": 1796754736,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "The Bay Area is quite a unique real estate market, with its own culture, strategies, and processes. Those countless pages of disclosure packages can be overwhelming sometimes, right? But beyond the paperwork, what's something about buying a home here that you wish you had known beforehand? Maybe pricing, insurance, the actual costs of...",
@@ -12988,14 +12873,14 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:29+00:00",
+   "last_seen": "2026-12-08T22:30:13+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yg4mjm/what_do_you_wish_you_had_known_before_buying_your/",
    "relevance": 28,
    "review": null,
-   "score": 6,
+   "score": 7,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -13029,70 +12914,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 307.7,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-26T19:05:55+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 85.0,
-   "rate_limited": 3,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "sweeps_this_run": [
-    "rent vs buy",
-    "escrow",
-    "down payment",
-    "realtor"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15399,9 +15220,59 @@
     "rss": 0,
     "safari": 704
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 567,
+   "duration_seconds": 41.5,
+   "fetch_log": [],
+   "fetched": 677,
+   "finished_at": "2026-12-08T22:30:35+00:00",
+   "healthy": true,
+   "hot": 1,
+   "kept": 22,
+   "last_successful_crawl": "2026-12-08T22:30:35+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 2,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [],
+   "subreddits_ok": 12,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "home prices",
+    "first time home buyer",
+    "condo",
+    "tenants in common"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 677
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 4,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 8,
  "version": 1
 }
