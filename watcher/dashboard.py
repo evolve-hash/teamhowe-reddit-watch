@@ -888,7 +888,7 @@ __STALE_BANNER__
            : "Nothing matches those filters.") + "</strong>" +
         (state.review ? "Use \u201cNot relevant\u201d on a thread and it will stop appearing here."
          : (state.view === "hot" && !state.q && !state.sub)
-           ? "Reddit is checked every hour. Only recent San Francisco threads where someone is deciding to buy, sell or rent out a home show up here. Everything else is under Everything."
+           ? "Reddit is checked every morning. Only recent San Francisco threads where someone is deciding to buy, sell or rent out a home show up here. Everything else is under Everything."
            : "Try widening the time range, or switch to Everything.") + "</div>";
     } else {
       list.innerHTML = rows.map(card).join("");
@@ -1214,7 +1214,7 @@ def build(config, store, out_path):
     }
 
 
-STALE_AFTER_HOURS = 12  # the Mac schedule pauses overnight (22:00-7:00)
+STALE_AFTER_HOURS = 30  # Reddit is read once a day, at 6:30 Managua
 
 
 def _stale_banner(store, now):
@@ -1301,7 +1301,7 @@ def _auto_label(text):
     pressing it would just mark the page stale. No id, so no click handler.
     """
     return ('<span class="refreshbtn" style="cursor:default" '
-            'title="New threads are added automatically every hour">{}</span>'
+            'title="New threads are added automatically every morning">{}</span>'
             ).format(_escape(text))
 
 

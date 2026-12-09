@@ -2,12 +2,12 @@
  "_comment": "Team Howe Reddit Watch - main settings. Everything here is safe to edit by hand.",
  "site": {
   "title": "Reddit Watch",
-  "subtitle": "Every hour, Reddit Watch reads twelve San Francisco and Bay Area communities and keeps the threads where someone is deciding to buy, sell or rent out a home.",
+  "subtitle": "Every morning, Reddit Watch reads twelve San Francisco and Bay Area communities and keeps the threads where someone is deciding to buy, sell or rent out a home.",
   "public_url": "https://evolve-hash.github.io/teamhowe-reddit-watch",
   "repo_url": "https://github.com/evolve-hash/teamhowe-reddit-watch",
   "timezone": "America/Los_Angeles",
   "refresh_endpoint": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-  "auto_refresh_label": "Updates every hour"
+  "auto_refresh_label": "Updates every morning"
  },
  "subreddits": [
   {
@@ -156,7 +156,8 @@
   "search_sweeps_per_run": 4,
   "mirrors": [],
   "proxy_first": true,
-  "use_pullpush": false
+  "use_pullpush": false,
+  "safari_max_age_seconds": 108000
  },
  "_mirrors_note": "Optional Redlib/Libreddit mirror hosts (e.g. \"redlib.example.org\") used only if old.reddit.com refuses the request from the runner's IP. Leave empty unless you need them.",
  "_geo_terms_note": "San Francisco only. 'bay area' used to be in here, which is why Oakland and Peninsula threads kept getting through. Neighbourhood names from neighborhoods.json also count as proof of San Francisco, so they do not need repeating here.",

@@ -25,9 +25,12 @@ on run argv
 
 	tell application "Safari"
 		make new document with properties {URL:"about:blank"}
-		delay 1
 		-- Keep the window by its id: its name changes as soon as a page loads.
 		set winId to id of front window
+		-- Hidden: Safari keeps loading and running the page, but nothing pops
+		-- up on screen and the app you are using stays in front.
+		set visible of window id winId to false
+		delay 1
 	end tell
 
 	repeat with sub in subs

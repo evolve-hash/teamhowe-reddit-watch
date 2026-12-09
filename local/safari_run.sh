@@ -6,10 +6,12 @@
 # reads the same /new pages in a signed-in Safari on this Mac instead, then
 # hands the result to the normal pipeline (local/run_local.sh).
 #
-#   ./local/safari_run.sh            normal run (only between 7:00 and 22:00)
-#   ./local/safari_run.sh --now      run now, no waiting, any hour
+#   ./local/safari_run.sh --daily    the scheduled morning read (6:30)
+#   ./local/safari_run.sh --now      read now, no waiting
+#   ./local/safari_run.sh --publish  no Safari: republish with Claude's reviews (8:20)
 #
-# Scheduled by local/safari_install.sh (once an hour, with a random delay).
+# Scheduled by local/safari_install.sh: one read a day, one publish after
+# Claude's 7:53 review. The Safari window is hidden.
 
 set -uo pipefail
 cd "$(dirname "$0")/.."
@@ -17,13 +19,14 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 NOW_FLAG="${1:-}"
 HOUR=$((10#$(date +%H)))
-if [ "$NOW_FLAG" != "--now" ] && [ "$NOW_FLAG" != "--search" ]; then
-  if [ "$HOUR" -lt 7 ] || [ "$HOUR" -ge 22 ]; then
-    echo "$(date '+%F %T') outside 7:00-22:00, skipping"
-    exit 0
-  fi
-  # Random start within ten minutes, so the visits never land on the same minute.
-  sleep $((RANDOM % 600))
+# --publish: no Safari at all. Rebuilds the page from this morning's snapshot so
+# Claude's reviews (data/ai_reviews.json) go live, then commits and pushes.
+if [ "$NOW_FLAG" = "--publish" ]; then
+  exec /bin/bash local/run_local.sh
+fi
+# --daily (the scheduled morning run): small random delay, then a full read.
+if [ "$NOW_FLAG" = "--daily" ]; then
+  sleep $((RANDOM % 300))
 fi
 
 PY="$(command -v python3 || true)"
