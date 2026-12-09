@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-08T17:19:38+00:00",
+ "updated_at": "2026-12-08T22:53:53Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -73,6 +73,12 @@
    "kind": "news",
    "why": "Opinion piece on San Francisco housing policy. Not a client question.",
    "reviewed_at": "2026-12-08T17:19:38+00:00"
+  },
+  "t3_1yg4mjm": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "General Bay Area discussion asking what homeowners wish they had known, with no buy or sell decision and already 38 comments.",
+   "reviewed_at": "2026-12-08T22:53:53Z"
   }
  }
 }

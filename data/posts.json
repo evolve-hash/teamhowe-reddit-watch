@@ -1,324 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-08T22:30:35+00:00",
+ "last_successful_crawl": "2026-12-09T15:53:51+00:00",
  "posts": {
-  "t3_1x20hgc": {
-   "author": "FootballGloomy3635",
-   "author_url": "https://www.reddit.com/user/FootballGloomy3635",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791589239,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "We put in an offer a house for 1.8M and it was accepted with 20k credits, escrow has been paid, appraisal, all done. I am thoroughly reading the disclosures shared and it highlights these issues: Roof & gutters need to be replaced asap drainage termites, full tenting some electrical connections aren't connected to the panel panel...",
-   "external_url": "",
-   "first_seen": "2026-10-10T00:54:36+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "put in an offer",
-    "escrow",
-    "appraisal"
-   ],
-   "id": "t3_1x20hgc",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-26T19:23:22+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x20hgc/house_disclosures/",
-   "relevance": 23,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "put in an offer"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "transaction": {
-     "count": 2,
-     "hits": [
-      "escrow",
-      "appraisal"
-     ],
-     "label": "Transaction mechanics",
-     "points": 8.8
-    }
-   },
-   "title": "House Disclosures",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
-  "t3_1x21f5i": {
-   "author": "coolguymcbignuts",
-   "author_url": "https://www.reddit.com/user/coolguymcbignuts",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791591895,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/opinion/openforum/article/public-bank-prop-b-san-francisco-22456327.php",
-   "first_seen": "2026-10-10T00:52:47+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "affordable housing",
-    "housing crisis",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1x21f5i",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-13T00:41:48+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x21f5i/a_public_bank_could_be_key_to_fixing_san/",
-   "relevance": 16,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 3,
-     "hits": [
-      "housing",
-      "affordable housing",
-      "housing crisis"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    }
-   },
-   "title": "A public bank could be key to fixing San Francisco’s affordable housing crisis",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x2361s": {
-   "author": "SF_Surf",
-   "author_url": "https://www.reddit.com/user/SF_Surf",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791597185,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Thoughts? https://www.zillow.com/homedetails/312-Connecticut-St-San-Francisco-CA-94107/2114280702\\_zpid/ ?",
-   "external_url": "",
-   "first_seen": "2026-10-10T07:11:33+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "renovation",
-    "zillow.com"
-   ],
-   "id": "t3_1x2361s",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-26T19:23:22+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x2361s/oof_not_sure_on_this_renovation/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "zillow.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "renovation"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Oof not sure on this renovation",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x265tq": {
-   "author": "Latter-Foot-8790",
-   "author_url": "https://www.reddit.com/user/Latter-Foot-8790",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791606934,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "https://www.redfin.com/CA/San-Francisco/1240-15th-Ave-94122/home/2018676 Central Sunset, not even Inner Sunset. LAMINATE floors and 1 car garage = $6M luXuRY sunset house. What kind of person has $6M to buy in the Sunset but only has 1 car? Will the spouses have to share one car? There is 0 street parking there. The cheap furnishings on...",
-   "external_url": "",
-   "first_seen": "2026-10-10T07:11:33+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "realtor",
-    "redfin.com",
-    "$6m",
-    "Inner Sunset",
-    "Central Sunset"
-   ],
-   "id": "t3_1x265tq",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-10T13:45:50+00:00",
-   "neighborhoods": [
-    "Inner Sunset",
-    "Central Sunset"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x265tq/this_realtorflipper_is_delulu/",
-   "relevance": 22,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "redfin.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "realtor"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "neighborhoods": {
-     "count": 2,
-     "hits": [
-      "Inner Sunset",
-      "Central Sunset"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.8
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$6m"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "This realtor/Flipper is delulu",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x26m0t": {
-   "author": "1234aviiva4321",
-   "author_url": "https://www.reddit.com/user/1234aviiva4321",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791608466,
-   "domain": "missionlocal.org",
-   "excerpt": "",
-   "external_url": "https://missionlocal.org/2026/10/after-6-years-and-37-million-mission-branch-library-to-reopen/",
-   "first_seen": "2026-10-10T07:09:45+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "missionlocal.org",
-    "$37 million"
-   ],
-   "id": "t3_1x26m0t",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-13T16:00:22+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x26m0t/after_6_years_and_37_million_historic_mission/",
-   "relevance": 12,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "missionlocal.org"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$37 million"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "After 6 years and $37 million, historic Mission Branch Library to reopen",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x2thkk": {
    "author": "SitaBird",
    "author_url": "https://www.reddit.com/user/SitaBird",
@@ -11429,7 +11112,7 @@
    "id": "t3_1y53n1j",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:18+00:00",
+   "last_seen": "2026-12-09T15:53:36+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11497,7 +11180,7 @@
    "id": "t3_1y59710",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:18+00:00",
+   "last_seen": "2026-12-09T15:53:36+00:00",
    "neighborhoods": [
     "Inner Mission",
     "Mission Bay"
@@ -11569,7 +11252,7 @@
    "id": "t3_1y5ge9y",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:18+00:00",
+   "last_seen": "2026-12-09T15:53:36+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11630,7 +11313,7 @@
    "id": "t3_1y5r8z8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:18+00:00",
+   "last_seen": "2026-12-09T15:53:35+00:00",
    "neighborhoods": [
     "Sunnyside"
    ],
@@ -11709,7 +11392,7 @@
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:18+00:00",
+   "last_seen": "2026-12-09T15:53:35+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11791,7 +11474,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:27+00:00",
+   "last_seen": "2026-12-09T15:53:44+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11868,7 +11551,7 @@
    "id": "t3_1y6fssr",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:17+00:00",
+   "last_seen": "2026-12-09T15:53:35+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11955,7 +11638,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:10+00:00",
+   "last_seen": "2026-12-09T15:53:29+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -12029,7 +11712,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:10+00:00",
+   "last_seen": "2026-12-09T15:53:29+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12108,7 +11791,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:16+00:00",
+   "last_seen": "2026-12-09T15:53:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12119,7 +11802,7 @@
     "why": "Ready to buy and asking how to choose a buyer's agent, with an employer-assisted loan. City not stated; a short, useful answer on how to interview agents fits Sherri well.",
     "worth_reply": true
    },
-   "score": 8,
+   "score": 9,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -12162,7 +11845,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:16+00:00",
+   "last_seen": "2026-12-09T15:53:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12234,7 +11917,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:26+00:00",
+   "last_seen": "2026-12-09T15:53:43+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12299,7 +11982,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:10+00:00",
+   "last_seen": "2026-12-09T15:53:28+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -12393,7 +12076,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:15+00:00",
+   "last_seen": "2026-12-09T15:53:33+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12483,7 +12166,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 48,
+   "comments": 49,
    "created_utc": 1796439665,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Is this actual labor costs for general contractors? Or are the first few I’ve reached out ripping me off for a “smaller” project. Smaller galley kitchen 10x10 ish, moving stove and fridge to different walls, cabinets/countertops to be bought by me. Also want to tear down 4.5ft length of a wall. And also 5ft of another wall. Removal of a...",
@@ -12499,7 +12182,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:14+00:00",
+   "last_seen": "2026-12-09T15:53:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12510,7 +12193,7 @@
     "why": "Kitchen renovation quotes, no city and no buying or selling decision.",
     "worth_reply": false
    },
-   "score": 18,
+   "score": 19,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -12560,7 +12243,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:14+00:00",
+   "last_seen": "2026-12-09T15:53:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12571,7 +12254,7 @@
     "why": "Price drop on an unnamed listing outside San Francisco by the look of it; curiosity, not a decision.",
     "worth_reply": false
    },
-   "score": 18,
+   "score": 19,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -12605,7 +12288,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 4,
+   "comments": 6,
    "created_utc": 1796608306,
    "domain": "kqed.org",
    "excerpt": "",
@@ -12621,7 +12304,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:13+00:00",
+   "last_seen": "2026-12-09T15:53:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12666,7 +12349,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 203,
+   "comments": 219,
    "created_utc": 1796658510,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12682,7 +12365,7 @@
    "id": "t3_1yf6i7e",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:29:55+00:00",
+   "last_seen": "2026-12-09T15:53:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12693,7 +12376,7 @@
     "why": "Housing policy article with nearly 200 comments. Too crowded and not a client question.",
     "worth_reply": false
    },
-   "score": 208,
+   "score": 217,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12791,7 +12474,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 76,
+   "comments": 81,
    "created_utc": 1796746149,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12807,7 +12490,7 @@
    "id": "t3_1yg10fx",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T21:21:12+00:00",
+   "last_seen": "2026-12-09T15:53:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12818,7 +12501,7 @@
     "why": "Opinion piece on San Francisco housing policy. Not a client question.",
     "worth_reply": false
    },
-   "score": 28,
+   "score": 40,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12853,7 +12536,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 38,
+   "comments": 82,
    "created_utc": 1796754736,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "The Bay Area is quite a unique real estate market, with its own culture, strategies, and processes. Those countless pages of disclosure packages can be overwhelming sometimes, right? But beyond the paperwork, what's something about buying a home here that you wish you had known beforehand? Maybe pricing, insurance, the actual costs of...",
@@ -12873,14 +12556,18 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-08T22:30:13+00:00",
+   "last_seen": "2026-12-09T15:53:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yg4mjm/what_do_you_wish_you_had_known_before_buying_your/",
    "relevance": 28,
-   "review": null,
-   "score": 7,
+   "review": {
+    "kind": "other",
+    "why": "General Bay Area discussion asking what homeowners wish they had known, with no buy or sell decision and already 38 comments.",
+    "worth_reply": false
+   },
+   "score": 27,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -12907,77 +12594,82 @@
    },
    "title": "What do you wish you had known before buying your home in the Bay Area?",
    "triage": [
-    "Not clearly San Francisco"
+    "Not clearly San Francisco",
+    "50+ comments already"
    ],
    "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yghc3t": {
+   "author": "Mission-Abalone-4523",
+   "author_url": "https://www.reddit.com/user/Mission-Abalone-4523",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 9,
+   "created_utc": 1796790404,
+   "domain": "self.AskSF",
+   "excerpt": "Hey everyone! My friend and I are planning to move to San Francisco around December 31 or January 1. I'm graduating with my master's in CS this December, and we'll be looking for tech jobs, attending hackathons, and networking. Our combined budget is $1,500/month max. We're looking for a private bedroom that we can both share, a small...",
+   "external_url": "",
+   "first_seen": "2026-12-09T15:53:19+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "move to san francisco",
+    "housing",
+    "Downtown SF"
+   ],
+   "id": "t3_1yghc3t",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-09T15:53:19+00:00",
+   "neighborhoods": [
+    "Downtown SF"
+   ],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yghc3t/is_1500month_realistic_for_two_friends_sharing_a/",
+   "relevance": 15,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 1,
+     "hits": [
+      "Downtown SF"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 1.0
+    },
+    "relocation": {
+     "count": 1,
+     "hits": [
+      "move to san francisco"
+     ],
+     "label": "Moving to the area",
+     "points": 8.0
+    }
+   },
+   "title": "Is $1,500/month realistic for two friends sharing a room in San Francisco?",
+   "triage": [
+    "Renter looking for a place"
+   ],
+   "unplaced": false,
    "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 349.6,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-27T02:16:33+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 85.0,
-   "rate_limited": 4,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "real estate agent",
-    "buying a house",
-    "selling my house",
-    "home prices"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15270,9 +14962,59 @@
     "rss": 0,
     "safari": 677
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 602,
+   "duration_seconds": 37.6,
+   "fetch_log": [],
+   "fetched": 756,
+   "finished_at": "2026-12-09T15:53:51+00:00",
+   "healthy": true,
+   "hot": 1,
+   "kept": 21,
+   "last_successful_crawl": "2026-12-09T15:53:51+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 1,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 5,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [],
+   "subreddits_ok": 12,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "mortgage",
+    "open house",
+    "housing market",
+    "property tax"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 756
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 8,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 12,
  "version": 1
 }
