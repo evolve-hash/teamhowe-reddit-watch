@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-09T15:53:51+00:00",
+ "generated_at": "2026-12-09T17:09:07+00:00",
  "last_run": {
   "subreddits_ok": 12,
   "subreddits_failed": [],
-  "fetched": 756,
-  "considered": 602,
-  "kept": 21,
+  "fetched": 706,
+  "considered": 590,
+  "kept": 22,
   "new": 1,
   "hot": 1,
   "leads": 1,
@@ -14,14 +14,14 @@
    "old_html": 0,
    "old_search": 0,
    "pullpush": 0,
-   "safari": 756
+   "safari": 706
   },
   "mode": "safari",
   "sweeps_this_run": [
-   "mortgage",
-   "open house",
-   "housing market",
-   "property tax"
+   "hoa",
+   "should i buy",
+   "rent vs buy",
+   "escrow"
   ],
   "subreddits_this_run": [
    "sanfrancisco",
@@ -39,15 +39,15 @@
   ],
   "subreddits_configured": 12,
   "new_worth_reply": 0,
-  "pruned": 5,
-  "duration_seconds": 37.6,
-  "finished_at": "2026-12-09T15:53:51+00:00",
+  "pruned": 0,
+  "duration_seconds": 38.1,
+  "finished_at": "2026-12-09T17:09:07+00:00",
   "blocked_hosts": {},
   "rate_limited": 0,
   "rate_limit_wait_seconds": 0.0,
   "fetch_log": [],
   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
   "healthy": true,
-  "last_successful_crawl": "2026-12-09T15:53:51+00:00"
+  "last_successful_crawl": "2026-12-09T17:09:07+00:00"
  }
 }
