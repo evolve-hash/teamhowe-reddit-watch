@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-11T14:21:35+00:00",
+ "last_successful_crawl": "2026-12-11T15:00:47+00:00",
  "posts": {
   "t3_1x4fvuv": {
    "author": "larryinthesky",
@@ -11115,29 +11115,25 @@
    "comments": 178,
    "created_utc": 1795671251,
    "domain": "self.BayAreaRealEstate",
-   "excerpt": "Ok, so conventional house-buying wisdom says you need 20% for a down payment. My spouse and I just went through the home-buying process- we had a pretty big down payment saved up (after cashing some stock) but realized if we bought a place and only paid 20% up front, the monthly mortgage and interest would be pretty untenable for us,...",
+   "excerpt": "",
    "external_url": "",
    "first_seen": "2026-12-08T16:22:44+00:00",
-   "flair": "Loans/Mortgage/Interest Rate",
-   "found_via": null,
-   "has_body": true,
+   "flair": "",
+   "found_via": "selling",
+   "has_body": false,
    "hits": [
     "buying in the bay",
-    "down payment",
-    "hoa",
-    "hoa fees",
-    "sfh",
-    "1500 sqft"
+    "down payment"
    ],
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:18+00:00",
+   "last_seen": "2026-12-11T15:00:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y5t3lp/are_people_really_buying_in_the_bay_with_a_20/",
-   "relevance": 35,
+   "relevance": 21,
    "review": null,
    "score": 106,
    "sources": "safari",
@@ -11150,24 +11146,6 @@
      ],
      "label": "Buyer / seller intent",
      "points": 14.0
-    },
-    "market": {
-     "count": 3,
-     "hits": [
-      "hoa",
-      "hoa fees",
-      "sfh"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "1500 sqft"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
     },
     "transaction": {
      "count": 1,
@@ -11214,7 +11192,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:27+00:00",
+   "last_seen": "2026-12-11T15:00:43+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11452,7 +11430,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:36:50+00:00",
+   "last_seen": "2026-12-11T15:00:29+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11588,7 +11566,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:16+00:00",
+   "last_seen": "2026-12-11T15:00:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11661,7 +11639,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:26+00:00",
+   "last_seen": "2026-12-11T15:00:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11695,7 +11673,9 @@
     }
    },
    "title": "What is negative leverage, and what does it have to do with Blackstone pulling their properties back off the market?",
-   "triage": [],
+   "triage": [
+    "Older than 10 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -11726,7 +11706,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:36:49+00:00",
+   "last_seen": "2026-12-11T15:00:29+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -11820,7 +11800,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:15+00:00",
+   "last_seen": "2026-12-11T15:00:32+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11844,7 +11824,7 @@
     "why": "Another agent's weekly open house roundup. Competitor content, no question to answer.",
     "worth_reply": false
    },
-   "score": 4,
+   "score": 5,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11910,7 +11890,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 51,
+   "comments": 54,
    "created_utc": 1796439665,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Is this actual labor costs for general contractors? Or are the first few I’ve reached out ripping me off for a “smaller” project. Smaller galley kitchen 10x10 ish, moving stove and fridge to different walls, cabinets/countertops to be bought by me. Also want to tear down 4.5ft length of a wall. And also 5ft of another wall. Removal of a...",
@@ -11926,7 +11906,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:14+00:00",
+   "last_seen": "2026-12-11T15:00:32+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11937,7 +11917,7 @@
     "why": "Kitchen renovation quotes, no city and no buying or selling decision.",
     "worth_reply": false
    },
-   "score": 19,
+   "score": 21,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11988,7 +11968,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:14+00:00",
+   "last_seen": "2026-12-11T15:00:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12049,7 +12029,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:13+00:00",
+   "last_seen": "2026-12-11T15:00:30+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12060,7 +12040,7 @@
     "why": "News on cutting the San Francisco transfer tax. Not a client, but a good topic for an expert comment from Sherri.",
     "worth_reply": false
    },
-   "score": 26,
+   "score": 28,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -12301,7 +12281,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:13+00:00",
+   "last_seen": "2026-12-11T15:00:30+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12312,7 +12292,7 @@
     "why": "General Bay Area discussion asking what homeowners wish they had known, with no buy or sell decision and already 38 comments.",
     "worth_reply": false
    },
-   "score": 35,
+   "score": 37,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -12484,7 +12464,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 92,
+   "comments": 110,
    "created_utc": 1796849345,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12500,7 +12480,7 @@
    "id": "t3_1yh0jjw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-11T14:21:06+00:00",
+   "last_seen": "2026-12-11T15:00:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12511,7 +12491,7 @@
     "why": "News article about deaths in housing for formerly homeless residents, with 92 comments. Not a real estate decision Team Howe can help with.",
     "worth_reply": false
    },
-   "score": 192,
+   "score": 242,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12539,71 +12519,354 @@
    ],
    "unplaced": false,
    "verdict": "watch"
+  },
+  "t3_1yhmsiz": {
+   "author": "parttimelarry",
+   "author_url": "https://www.reddit.com/user/parttimelarry",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 197,
+   "created_utc": 1796919926,
+   "domain": "sfstandard.com",
+   "excerpt": "",
+   "external_url": "https://sfstandard.com/2026/12/10/anthropic-openai-san-francisco-housing-fund/",
+   "first_seen": "2026-12-11T15:00:14+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfstandard.com"
+   ],
+   "id": "t3_1yhmsiz",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-11T15:00:14+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yhmsiz/anthropic_and_openai_headline_240m_pledge_to/",
+   "relevance": 13,
+   "review": null,
+   "score": 308,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfstandard.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "Anthropic and OpenAI headline $240M pledge to build housing in SF",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yhmtsq": {
+   "author": "SinbadTheScalar",
+   "author_url": "https://www.reddit.com/user/SinbadTheScalar",
+   "base_is_lead": true,
+   "base_verdict": "hot",
+   "city_unknown": false,
+   "comments": 58,
+   "created_utc": 1796920017,
+   "domain": "self.AskSF",
+   "excerpt": "Begging forgiveness if this is the wrong place to post this. I just got out of a relationship with the woman I wanted to marry and I need a change of environment. I was born, and have lived, in LA my entire life (currently 30 yo). I’m selling my condo with escrow set to close in the next month and am interviewing with a startup (remote)...",
+   "external_url": "",
+   "first_seen": "2026-12-11T15:00:18+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "selling my condo",
+    "escrow"
+   ],
+   "id": "t3_1yhmtsq",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-11T15:00:18+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yhmtsq/moving_from_la_to_sf/",
+   "relevance": 21,
+   "review": null,
+   "score": 11,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "selling my condo"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "escrow"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Moving from LA to SF",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yhoglb": {
+   "author": "Apprehensive_Rub3897",
+   "author_url": "https://www.reddit.com/user/Apprehensive_Rub3897",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 80,
+   "created_utc": 1796923979,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/realestate/article/openai-anthropic-sf-housing-fund-22573318.php",
+   "first_seen": "2026-12-11T15:00:23+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yhoglb",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-11T15:00:23+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yhoglb/openai_anthropic_back_housing_fund_aiming_to/",
+   "relevance": 13,
+   "review": null,
+   "score": 45,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "OpenAI, Anthropic back housing fund aiming to unlock 2,500 S.F. homes in three years",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yhu4ff": {
+   "author": "Remarkable_Host6827",
+   "author_url": "https://www.reddit.com/user/Remarkable_Host6827",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 82,
+   "created_utc": 1796938147,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/sf/article/sf-transfer-tax-cut-housing-starts-build-act-22573598.php",
+   "first_seen": "2026-12-11T15:00:14+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yhu4ff",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-11T15:00:14+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yhu4ff/sf_developers_say_theyre_close_to_building/",
+   "relevance": 13,
+   "review": null,
+   "score": 88,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "S.F. developers say they’re close to building thousands of homes, if this tax cut passes",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yhw9bz": {
+   "author": "farmersdaughterSF",
+   "author_url": "https://www.reddit.com/user/farmersdaughterSF",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 54,
+   "created_utc": 1796944023,
+   "domain": "self.AskSF",
+   "excerpt": "A female friend age 83 and her husband age 93 (disabled) live in a rent-controlled apartment in SF. They’ve been in this apartment for 30 years. The building is being sold and they expect an Ellis Act notice from the new owner. As a former SF landlord, I know what they are in for, and want them to have the BEST tenant lawyer in SF....",
+   "external_url": "",
+   "first_seen": "2026-12-11T15:00:18+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "landlord",
+    "ellis act"
+   ],
+   "id": "t3_1yhw9bz",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-11T15:00:18+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yhw9bz/best_tenant_rights_lawyer_in_sf/",
+   "relevance": 14,
+   "review": null,
+   "score": 46,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "landlord"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "sf_specific": {
+     "count": 1,
+     "hits": [
+      "ellis act"
+     ],
+     "label": "SF-specific real estate signals",
+     "points": 8.0
+    }
+   },
+   "title": "Best tenant rights lawyer in SF",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yhz0wv": {
+   "author": "cactustrade",
+   "author_url": "https://www.reddit.com/user/cactustrade",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 16,
+   "created_utc": 1796951946,
+   "domain": "self.AskSF",
+   "excerpt": "Incredible curious if anyone here knows / are DAHLIA lottery winners - in particular for the renting side. I’ve known 1 person who’s won the housing for BMR house/condo to buy/own, but never the renting/rental side. I know the chances are few and slim especially at this point in time (and I’m sure in other cycles/era of the city before)...",
+   "external_url": "",
+   "first_seen": "2026-12-11T15:00:17+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "open house",
+    "housing",
+    "landlord"
+   ],
+   "id": "t3_1yhz0wv",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-11T15:00:17+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yhz0wv/know_any_dahlia_housing_lottery_winners/",
+   "relevance": 14,
+   "review": null,
+   "score": 13,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "market": {
+     "count": 2,
+     "hits": [
+      "housing",
+      "landlord"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "open house"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Know any DAHLIA Housing Lottery Winners?",
+   "triage": [],
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 380.2,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-28T20:10:52+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "sweeps_this_run": [
-    "home prices",
-    "first time home buyer",
-    "condo",
-    "tenants in common"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -14844,9 +15107,62 @@
     "rss": 0,
     "safari": 551
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 455,
+   "duration_seconds": 34.1,
+   "fetch_log": [],
+   "fetched": 558,
+   "finished_at": "2026-12-11T15:00:47+00:00",
+   "healthy": true,
+   "hot": 0,
+   "kept": 18,
+   "last_successful_crawl": "2026-12-11T15:00:47+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 6,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "property tax",
+    "hoa",
+    "should i buy",
+    "rent vs buy"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 558
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 11,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 15,
  "version": 1
 }
