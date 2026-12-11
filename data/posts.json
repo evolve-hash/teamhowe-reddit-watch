@@ -1,140 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-10T14:50:30+00:00",
+ "last_successful_crawl": "2026-12-11T14:21:35+00:00",
  "posts": {
-  "t3_1x3i266": {
-   "author": "gamescan",
-   "author_url": "https://www.reddit.com/user/gamescan",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791749165,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Asking because I've seen the following situation show up more than once in r/sanfrancisco as well as other local social media sites. --- Someone shares a link to a newly remodeled \"single family home\" that was previously multiple units, but was gut remodeled to become a single home. The MLS text (I'm assuming written by the agent)...",
-   "external_url": "",
-   "first_seen": "2026-10-11T20:20:24+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "listing agent",
-    "mls",
-    "realtor",
-    "housing market",
-    "housing",
-    "sfh",
-    "single family home",
-    "remodel",
-    "dbi"
-   ],
-   "id": "t3_1x3i266",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-27T16:42:21+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x3i266/what_if_any_obligation_does_a_realtor_have_when/",
-   "relevance": 41,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "listing agent"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "market": {
-     "count": 6,
-     "hits": [
-      "realtor",
-      "housing market",
-      "housing",
-      "sfh",
-      "single family home",
-      "remodel"
-     ],
-     "label": "Market talk",
-     "points": 12.0
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "dbi"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "mls"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "What (if any) obligation does a Realtor have when listing a property w/illegal work?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x3vgbr": {
-   "author": "Scary_Percentage1294",
-   "author_url": "https://www.reddit.com/user/Scary_Percentage1294",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791789988,
-   "domain": "self.sanfrancisco",
-   "excerpt": "Hello, I am travelling with my wife and 4 years old to SF this October. We are from Europe and it is out first visit to United States. During our stay we also want to experience driverless taxi like Waymo, Zoox or Robotaxi. The easiest way is to order a cab from its application. Since we are from Europe, I cannot download directly the...",
-   "external_url": "",
-   "first_seen": "2026-10-12T17:56:36+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "should i buy"
-   ],
-   "id": "t3_1x3vgbr",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-14T20:42:46+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x3vgbr/how_to_order_driverless_taxis_in_sf_as_an_european/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "should i buy"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    }
-   },
-   "title": "how to order driverless taxis in SF as an European ?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x4fvuv": {
    "author": "larryinthesky",
    "author_url": "https://www.reddit.com/user/larryinthesky",
@@ -11053,7 +10920,7 @@
    "id": "t3_1y59710",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:14+00:00",
+   "last_seen": "2026-12-11T14:21:18+00:00",
    "neighborhoods": [
     "Inner Mission",
     "Mission Bay"
@@ -11125,7 +10992,7 @@
    "id": "t3_1y5ge9y",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:14+00:00",
+   "last_seen": "2026-12-11T14:21:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11186,7 +11053,7 @@
    "id": "t3_1y5r8z8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:13+00:00",
+   "last_seen": "2026-12-11T14:21:18+00:00",
    "neighborhoods": [
     "Sunnyside"
    ],
@@ -11265,7 +11132,7 @@
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:13+00:00",
+   "last_seen": "2026-12-11T14:21:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11347,7 +11214,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:23+00:00",
+   "last_seen": "2026-12-11T14:21:27+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11424,7 +11291,7 @@
    "id": "t3_1y6fssr",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:13+00:00",
+   "last_seen": "2026-12-11T14:21:17+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11665,7 +11532,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:12+00:00",
+   "last_seen": "2026-12-11T14:21:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11721,7 +11588,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:12+00:00",
+   "last_seen": "2026-12-11T14:21:16+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11765,7 +11632,8 @@
    },
    "title": "Thinking of buying or renting at Bayside Commons in Albany? Watch out for Airbnbs, constant short-term guests, zero parking, and neglected maintenance.",
    "triage": [
-    "Not clearly San Francisco"
+    "Not clearly San Francisco",
+    "Older than 10 days"
    ],
    "unplaced": true,
    "verdict": "watch"
@@ -11793,7 +11661,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:21+00:00",
+   "last_seen": "2026-12-11T14:21:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11952,7 +11820,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:10+00:00",
+   "last_seen": "2026-12-11T14:21:15+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12058,7 +11926,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:10+00:00",
+   "last_seen": "2026-12-11T14:21:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12120,7 +11988,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:10+00:00",
+   "last_seen": "2026-12-11T14:21:14+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12181,7 +12049,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:09+00:00",
+   "last_seen": "2026-12-11T14:21:13+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12367,7 +12235,7 @@
    "id": "t3_1yg10fx",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:05+00:00",
+   "last_seen": "2026-12-11T14:21:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12433,7 +12301,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:09+00:00",
+   "last_seen": "2026-12-11T14:21:13+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12508,7 +12376,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1yghc3t/is_1500month_realistic_for_two_friends_sharing_a/",
    "relevance": 15,
-   "review": null,
+   "review": {
+    "kind": "renter",
+    "why": "Two friends moving to San Francisco want a cheap shared room to rent. No buy, sell or owner decision involved.",
+    "worth_reply": false
+   },
    "score": 0,
    "sources": "safari",
    "subreddit": "AskSF",
@@ -12567,13 +12439,17 @@
    "id": "t3_1yguaw0",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-10T14:50:03+00:00",
+   "last_seen": "2026-12-11T14:21:07+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yguaw0/exclusive_45story_apartment_tower_proposed_for/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News article about a proposed 45-story downtown apartment tower, already at 42 comments. No one is making a buy or sell decision.",
+    "worth_reply": false
+   },
    "score": 306,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12623,14 +12499,18 @@
    ],
    "id": "t3_1yh0jjw",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-10T14:50:02+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-11T14:21:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yh0jjw/hundreds_died_in_sf_housing_for_formerly_homeless/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News article about deaths in housing for formerly homeless residents, with 92 comments. Not a real estate decision Team Howe can help with.",
+    "worth_reply": false
+   },
    "score": 192,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12662,68 +12542,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 326.2,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-28T11:52:43+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 0,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "realtor",
-    "real estate agent",
-    "buying a house",
-    "selling my house"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -14972,9 +14790,63 @@
     "rss": 0,
     "safari": 551
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 399,
+   "duration_seconds": 29.5,
+   "fetch_log": [],
+   "fetched": 551,
+   "finished_at": "2026-12-11T14:21:35+00:00",
+   "healthy": true,
+   "hot": 0,
+   "kept": 17,
+   "last_successful_crawl": "2026-12-11T14:21:35+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 2,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "bayarea",
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 9,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "tenants in common",
+    "mortgage",
+    "open house",
+    "housing market"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 551
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 7,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 11,
  "version": 1
 }

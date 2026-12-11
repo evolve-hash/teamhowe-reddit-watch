@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-08T22:53:53Z",
+ "updated_at": "2026-12-10T15:05:40Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -79,6 +79,24 @@
    "kind": "other",
    "why": "General Bay Area discussion asking what homeowners wish they had known, with no buy or sell decision and already 38 comments.",
    "reviewed_at": "2026-12-08T22:53:53Z"
+  },
+  "t3_1yghc3t": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Two friends moving to San Francisco want a cheap shared room to rent. No buy, sell or owner decision involved.",
+   "reviewed_at": "2026-12-10T15:05:40Z"
+  },
+  "t3_1yguaw0": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News article about a proposed 45-story downtown apartment tower, already at 42 comments. No one is making a buy or sell decision.",
+   "reviewed_at": "2026-12-10T15:05:40Z"
+  },
+  "t3_1yh0jjw": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News article about deaths in housing for formerly homeless residents, with 92 comments. Not a real estate decision Team Howe can help with.",
+   "reviewed_at": "2026-12-10T15:05:40Z"
   }
  }
 }
