@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-10T15:05:40Z",
+ "updated_at": "2026-12-11T15:16:22Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -97,6 +97,42 @@
    "kind": "news",
    "why": "News article about deaths in housing for formerly homeless residents, with 92 comments. Not a real estate decision Team Howe can help with.",
    "reviewed_at": "2026-12-10T15:05:40Z"
+  },
+  "t3_1yhu4ff": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News article on developers and a proposed tax cut, already 82 comments, with no buy or sell decision to help with.",
+   "reviewed_at": "2026-12-11T15:16:22Z"
+  },
+  "t3_1yhmsiz": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News about a $240M tech company housing pledge, already saturated with 197 comments.",
+   "reviewed_at": "2026-12-11T15:16:22Z"
+  },
+  "t3_1yhz0wv": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Renter curious about DAHLIA housing lottery winners; no buying, selling or owner leasing decision.",
+   "reviewed_at": "2026-12-11T15:16:22Z"
+  },
+  "t3_1yhw9bz": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Looking for a tenant lawyer for elderly friends facing a possible Ellis Act notice; a legal question, not a brokerage one.",
+   "reviewed_at": "2026-12-11T15:16:22Z"
+  },
+  "t3_1yhmtsq": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Moving from LA and looking to rent a one-bedroom; the condo being sold is not in San Francisco.",
+   "reviewed_at": "2026-12-11T15:16:22Z"
+  },
+  "t3_1yhoglb": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News about an OpenAI and Anthropic backed housing fund, already 80 comments.",
+   "reviewed_at": "2026-12-11T15:16:22Z"
   }
  }
 }
