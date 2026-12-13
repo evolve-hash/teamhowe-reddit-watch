@@ -1,30 +1,29 @@
 {
- "generated_at": "2026-12-13T14:41:07+00:00",
+ "generated_at": "2026-12-13T18:41:23+00:00",
  "last_run": {
-  "subreddits_ok": 10,
+  "subreddits_ok": 11,
   "subreddits_failed": [
-   "sanfranciscohousing",
    "marincounty"
   ],
-  "fetched": 506,
-  "considered": 440,
-  "kept": 23,
-  "new": 0,
-  "hot": 0,
-  "leads": 0,
+  "fetched": 544,
+  "considered": 435,
+  "kept": 27,
+  "new": 3,
+  "hot": 1,
+  "leads": 1,
   "transport_counts": {
    "rss": 0,
    "old_html": 0,
    "old_search": 0,
    "pullpush": 0,
-   "safari": 506
+   "safari": 544
   },
   "mode": "safari",
   "sweeps_this_run": [
-   "condo",
-   "tenants in common",
-   "mortgage",
-   "open house"
+   "housing market",
+   "property tax",
+   "hoa",
+   "should i buy"
   ],
   "subreddits_this_run": [
    "sanfrancisco",
@@ -41,16 +40,16 @@
    "FirstTimeHomeBuyer"
   ],
   "subreddits_configured": 12,
-  "new_worth_reply": 0,
-  "pruned": 6,
-  "duration_seconds": 337.3,
-  "finished_at": "2026-12-13T14:41:07+00:00",
+  "new_worth_reply": 1,
+  "pruned": 1,
+  "duration_seconds": 109.7,
+  "finished_at": "2026-12-13T18:41:23+00:00",
   "blocked_hosts": {},
   "rate_limited": 0,
   "rate_limit_wait_seconds": 0.0,
   "fetch_log": [],
   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
   "healthy": true,
-  "last_successful_crawl": "2026-12-13T14:41:07+00:00"
+  "last_successful_crawl": "2026-12-13T18:41:23+00:00"
  }
 }

@@ -1,56 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-13T14:41:07+00:00",
+ "last_successful_crawl": "2026-12-13T18:41:23+00:00",
  "posts": {
-  "t3_1x5uf0i": {
-   "author": "HolidayBird26",
-   "author_url": "https://www.reddit.com/user/HolidayBird26",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791992091,
-   "domain": "self.bayarea",
-   "excerpt": "Hii! We’re in the process of buying a home and looking for recommendations for homeowners insurance. Which companies offer reasonable premiums, good coverage, and a smooth claims process? Also, which insurers are currently accepting new homeowners in California? Thanks in advance!",
-   "external_url": "",
-   "first_seen": "2026-10-15T04:43:39+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buying a home"
-   ],
-   "id": "t3_1x5uf0i",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-16T17:27:58+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1x5uf0i/home_insurance_recommendations_in_bayarea/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buying a home"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    }
-   },
-   "title": "Home insurance recommendations in BayArea?",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
   "t3_1x64c16": {
    "author": "RateEagle",
    "author_url": "https://www.reddit.com/user/RateEagle",
@@ -10651,7 +10602,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:41:01+00:00",
+   "last_seen": "2026-12-13T18:40:01+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10815,7 +10766,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:47+00:00",
+   "last_seen": "2026-12-13T18:39:46+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -10889,7 +10840,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:47+00:00",
+   "last_seen": "2026-12-13T18:39:46+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11009,28 +10960,24 @@
    "comments": 0,
    "created_utc": 1796068200,
    "domain": "self.BayAreaRealEstate",
-   "excerpt": "Bayside Commons, 535 Pierce St, Albany, CA, 94706, 2 Bed 2 Bath, Owner, Renter Board Actions and Corporate Rentals at Bayside Commons The governing board is responsible for the commercial operations in this building. Board members are leasing units from owners and turning them over to various corporate housing networks. They...",
+   "excerpt": "",
    "external_url": "",
    "first_seen": "2026-12-08T16:22:44+00:00",
-   "flair": "Condos/Townhomes/HOAs",
-   "found_via": null,
-   "has_body": true,
+   "flair": "",
+   "found_via": "rent out",
+   "has_body": false,
    "hits": [
-    "thinking of buying",
-    "buy a condo",
-    "property values",
-    "housing",
-    "2 bed 2 bath"
+    "thinking of buying"
    ],
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:51+00:00",
+   "last_seen": "2026-12-13T18:39:52+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1y9hvgg/thinking_of_buying_or_renting_at_bayside_commons/",
-   "relevance": 30,
+   "relevance": 14,
    "review": {
     "kind": "other",
     "why": "A complaint about short-term rentals in one Albany building. Outside San Francisco.",
@@ -11041,30 +10988,12 @@
    "subreddit": "BayAreaRealEstate",
    "tiers": {
     "intent": {
-     "count": 2,
-     "hits": [
-      "thinking of buying",
-      "buy a condo"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 17.5
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "property values",
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "patterns": {
      "count": 1,
      "hits": [
-      "2 bed 2 bath"
+      "thinking of buying"
      ],
-     "label": "Price / listing pattern",
-     "points": 5.0
+     "label": "Buyer / seller intent",
+     "points": 14.0
     }
    },
    "title": "Thinking of buying or renting at Bayside Commons in Albany? Watch out for Airbnbs, constant short-term guests, zero parking, and neglected maintenance.",
@@ -11098,7 +11027,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:41:00+00:00",
+   "last_seen": "2026-12-13T18:39:59+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11165,7 +11094,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:46+00:00",
+   "last_seen": "2026-12-13T18:39:46+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -11260,7 +11189,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:50+00:00",
+   "last_seen": "2026-12-13T18:39:55+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11366,7 +11295,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:49+00:00",
+   "last_seen": "2026-12-13T18:39:54+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11400,10 +11329,9 @@
    },
    "title": "Absurd contractor quotes for a kitchen renovation? Or normal?",
    "triage": [
-    "Not clearly San Francisco",
     "50+ comments already"
    ],
-   "unplaced": true,
+   "unplaced": false,
    "verdict": "watch"
   },
   "t3_1ydujix": {
@@ -11428,7 +11356,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:49+00:00",
+   "last_seen": "2026-12-13T18:39:54+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11461,10 +11389,8 @@
     }
    },
    "title": "$389k price dropped on this one. Why?",
-   "triage": [
-    "Not clearly San Francisco"
-   ],
-   "unplaced": true,
+   "triage": [],
+   "unplaced": false,
    "verdict": "watch"
   },
   "t3_1ye1c1y": {
@@ -11524,12 +11450,12 @@
    "city_unknown": false,
    "comments": 6,
    "created_utc": 1796608306,
-   "domain": "self.BayAreaRealEstate",
+   "domain": "kqed.org",
    "excerpt": "",
-   "external_url": "",
+   "external_url": "https://www.kqed.org/news/12112362/tensions-build-as-proposal-to-cut-san-francisco-real-estate-transfer-tax-moves-forward",
    "first_seen": "2026-12-08T16:22:43+00:00",
-   "flair": "",
-   "found_via": "selling",
+   "flair": "San Francisco",
+   "found_via": null,
    "has_body": false,
    "hits": [
     "real estate",
@@ -11538,7 +11464,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:53+00:00",
+   "last_seen": "2026-12-13T18:39:53+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11571,7 +11497,9 @@
     }
    },
    "title": "Tensions Build as Proposal to Cut San Francisco Real Estate Transfer Tax Moves Forward",
-   "triage": [],
+   "triage": [
+    "News or article link"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -11765,10 +11693,10 @@
   "t3_1yg4mjm": {
    "author": "MaxDSousaRealEstate",
    "author_url": "https://www.reddit.com/user/MaxDSousaRealEstate",
-   "base_is_lead": false,
-   "base_verdict": "watch",
+   "base_is_lead": true,
+   "base_verdict": "hot",
    "city_unknown": false,
-   "comments": 91,
+   "comments": 97,
    "created_utc": 1796754736,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "The Bay Area is quite a unique real estate market, with its own culture, strategies, and processes. Those countless pages of disclosure packages can be overwhelming sometimes, right? But beyond the paperwork, what's something about buying a home here that you wish you had known beforehand? Maybe pricing, insurance, the actual costs of...",
@@ -11788,7 +11716,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T14:27:04+00:00",
+   "last_seen": "2026-12-13T18:39:53+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11799,7 +11727,7 @@
     "why": "General Bay Area discussion asking what homeowners wish they had known, with no buy or sell decision and already 38 comments.",
     "worth_reply": false
    },
-   "score": 37,
+   "score": 39,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11826,10 +11754,9 @@
    },
    "title": "What do you wish you had known before buying your home in the Bay Area?",
    "triage": [
-    "Not clearly San Francisco",
     "50+ comments already"
    ],
-   "unplaced": true,
+   "unplaced": false,
    "verdict": "watch"
   },
   "t3_1yghc3t": {
@@ -12445,6 +12372,121 @@
    "unplaced": true,
    "verdict": "watch"
   },
+  "t3_1yidnh5": {
+   "author": "DrRealBug",
+   "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 1,
+   "created_utc": 1797001403,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Unpopular opinion: with 41 open houses in San Francisco this weekend, down from 79 in mid-November, December is the best month of the year to be looking. Fewer homes, fewer buyers, and sellers who would not be listing now unless they had to. 7 of the 41 homes below have already cut their asking price at least once. Two groups to pay...",
+   "external_url": "",
+   "first_seen": "2026-12-13T18:39:48+00:00",
+   "flair": "Area/City Specific",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "asking price",
+    "real estate",
+    "price per square foot",
+    "$0.90m",
+    "108 square feet",
+    "nevada",
+    "Bernal Heights",
+    "Noe Valley",
+    "Lower Pacific Heights",
+    "Lake Street",
+    "Inner Richmond",
+    "Outer Richmond"
+   ],
+   "id": "t3_1yidnh5",
+   "is_lead": false,
+   "is_new": false,
+   "last_seen": "2026-12-13T18:39:53+00:00",
+   "neighborhoods": [
+    "Bernal Heights",
+    "Noe Valley",
+    "Lower Pacific Heights",
+    "Lake Street",
+    "Inner Richmond",
+    "Outer Richmond",
+    "Central Richmond",
+    "Potrero Hill",
+    "Pacific Heights",
+    "Haight Ashbury",
+    "Western Addition",
+    "Alamo Square"
+   ],
+   "out_of_area": [
+    "nevada"
+   ],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yidnh5/open_houses_dec_1213_san_francisco_haightashbury/",
+   "relevance": 21,
+   "review": null,
+   "score": 1,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 2,
+     "hits": [
+      "real estate",
+      "price per square foot"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "neighborhoods": {
+     "count": 12,
+     "hits": [
+      "Bernal Heights",
+      "Noe Valley",
+      "Lower Pacific Heights",
+      "Lake Street",
+      "Inner Richmond",
+      "Outer Richmond",
+      "Central Richmond",
+      "Potrero Hill"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    },
+    "out_of_area": {
+     "count": 1,
+     "hits": [
+      "nevada"
+     ],
+     "label": "Outside Team Howe's area",
+     "points": 0.0
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "$0.90m",
+      "108 square feet"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "asking price"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Open Houses Dec 12-13: San Francisco: Haight-Ashbury, Bernal Heights, Inner Richmond, Central Richmond, Visitacion Valley",
+   "triage": [
+    "Roundup or data post"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
   "t3_1yikxbk": {
    "author": "parttimelarry",
    "author_url": "https://www.reddit.com/user/parttimelarry",
@@ -12527,14 +12569,14 @@
    "id": "t3_1yil2xe",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:31+00:00",
+   "last_seen": "2026-12-13T18:39:36+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yil2xe/sf_advances_affordable_housing_site_redevelopment/",
    "relevance": 14,
    "review": null,
-   "score": 35,
+   "score": 36,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12569,7 +12611,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 77,
+   "comments": 81,
    "created_utc": 1797022770,
    "domain": "missionlocal.org",
    "excerpt": "",
@@ -12585,14 +12627,14 @@
    "id": "t3_1yim9we",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:31+00:00",
+   "last_seen": "2026-12-13T18:39:36+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yim9we/feds_interestrate_hike_makes_sf_housing_harder_to/",
    "relevance": 13,
    "review": null,
-   "score": 45,
+   "score": 47,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12627,7 +12669,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 56,
+   "comments": 85,
    "created_utc": 1797044871,
    "domain": "kqed.org",
    "excerpt": "",
@@ -12643,14 +12685,14 @@
    "id": "t3_1yitsj2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:30+00:00",
+   "last_seen": "2026-12-13T18:39:35+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yitsj2/board_of_supervisors_approves_build_act_to_cut/",
    "relevance": 14,
    "review": null,
-   "score": 49,
+   "score": 77,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12685,7 +12727,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 30,
+   "comments": 46,
    "created_utc": 1797049358,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12702,7 +12744,7 @@
    "id": "t3_1yiv4oc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:30+00:00",
+   "last_seen": "2026-12-13T18:39:35+00:00",
    "neighborhoods": [
     "Parkside",
     "Outer Sunset"
@@ -12712,7 +12754,7 @@
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yiv4oc/sf_police_investigate_fatal_shooting_involving/",
    "relevance": 11,
    "review": null,
-   "score": 114,
+   "score": 144,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12747,7 +12789,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 73,
+   "comments": 214,
    "created_utc": 1797054413,
    "domain": "self.sanfrancisco",
    "excerpt": "For context: I’ve lived in SF for a little under 2 years now (before the crazy housing price boom). I’ve always been under the impression that my apartment was under California Rent Control (because my lease literally stated that my apartment was under California Rent Control). However 6 months ago that all changed when my landlord sent...",
@@ -12772,14 +12814,14 @@
    "id": "t3_1yiwkpd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:30+00:00",
+   "last_seen": "2026-12-13T18:39:35+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yiwkpd/i_beat_my_115b_landlord/",
    "relevance": 12,
    "review": null,
-   "score": 797,
+   "score": 2758,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12836,7 +12878,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 22,
+   "comments": 28,
    "created_utc": 1797060174,
    "domain": "self.AskSF",
    "excerpt": "Ive been in my rent controlled apt since 2003. When I moved in, it was a dump and nothing had been updated for at least 20 years. By now, everything is truly falling apart and unrepairable. There are only 4 small wall cabinets, which have laminate peeling off the doors. The kitchen sink counter thing is just disintegrating, it was cheap...",
@@ -12852,7 +12894,7 @@
    "id": "t3_1yiy47y",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:34+00:00",
+   "last_seen": "2026-12-13T18:39:40+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12891,7 +12933,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 16,
+   "comments": 77,
    "created_utc": 1797061354,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -12908,7 +12950,7 @@
    "id": "t3_1yiyex8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:35:29+00:00",
+   "last_seen": "2026-12-13T18:39:35+00:00",
    "neighborhoods": [
     "Haight Ashbury"
    ],
@@ -12917,7 +12959,7 @@
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yiyex8/hostage_situation_at_san_francisco_home_ends_in/",
    "relevance": 17,
    "review": null,
-   "score": 61,
+   "score": 404,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -12948,75 +12990,119 @@
    },
    "title": "Hostage situation at San Francisco home ends in police shooting, woman’s death",
    "triage": [
+    "50+ comments already",
     "News or article link"
    ],
    "unplaced": false,
    "verdict": "watch"
+  },
+  "t3_1yj4dvc": {
+   "author": "bloomberg",
+   "author_url": "https://www.reddit.com/user/bloomberg",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 34,
+   "created_utc": 1797083785,
+   "domain": "bloomberg.com",
+   "excerpt": "",
+   "external_url": "https://www.bloomberg.com/news/articles/2026-12-11/san-francisco-s-ai-fueled-boom-has-renters-facing-surge-pricing-buyouts?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzYyNCwiZXhwIjoxNzk3NTk4NDI0LCJhcnRpY2xlSWQiOiJUUFZITjBWVFREMEYwMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.QuAXciCzgo6YfFo1IPL4375GWDcJ1PcTs3HNayIKDBk&utm_source=reddit&utm_medium=social&utm_content=business&utm_campaign=giftlink",
+   "first_seen": "2026-12-13T18:39:35+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing market",
+    "housing",
+    "bloomberg.com"
+   ],
+   "id": "t3_1yj4dvc",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-13T18:39:35+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yj4dvc/what_its_like_to_be_a_renter_in_americas_hottest/",
+   "relevance": 14,
+   "review": null,
+   "score": 63,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "bloomberg.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 2,
+     "hits": [
+      "housing market",
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    }
+   },
+   "title": "What It's Like to Be a Renter in America's Hottest Housing Market",
+   "triage": [
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yjgdeb": {
+   "author": "2BadCard",
+   "author_url": "https://www.reddit.com/user/2BadCard",
+   "base_is_lead": true,
+   "base_verdict": "hot",
+   "city_unknown": false,
+   "comments": 2,
+   "created_utc": 1797117116,
+   "domain": "self.AskSF",
+   "excerpt": "Considering buying my girlfriend a silver/titanium septum nose ring for Xmas. Where is the best store(s) to buy one in SF? Thanx!",
+   "external_url": "",
+   "first_seen": "2026-12-13T18:39:39+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "considering buying"
+   ],
+   "id": "t3_1yjgdeb",
+   "is_lead": true,
+   "is_new": true,
+   "last_seen": "2026-12-13T18:39:39+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yjgdeb/septum_nose_rings/",
+   "relevance": 14,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "considering buying"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    }
+   },
+   "title": "Septum nose rings",
+   "triage": [],
+   "unplaced": false,
+   "verdict": "hot"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 422.2,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-30T00:25:31+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "sweeps_this_run": [
-    "selling my house",
-    "home prices",
-    "first time home buyer",
-    "condo"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15219,9 +15305,61 @@
     "rss": 0,
     "safari": 506
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 435,
+   "duration_seconds": 109.7,
+   "fetch_log": [],
+   "fetched": 544,
+   "finished_at": "2026-12-13T18:41:23+00:00",
+   "healthy": true,
+   "hot": 1,
+   "kept": 27,
+   "last_successful_crawl": "2026-12-13T18:41:23+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 3,
+   "new_worth_reply": 1,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 1,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "marincounty"
+   ],
+   "subreddits_ok": 11,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "housing market",
+    "property tax",
+    "hoa",
+    "should i buy"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 544
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 10,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 14,
  "version": 1
 }
