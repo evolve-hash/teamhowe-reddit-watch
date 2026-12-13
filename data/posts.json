@@ -1,422 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-12T15:36:45+00:00",
+ "last_successful_crawl": "2026-12-13T14:41:07+00:00",
  "posts": {
-  "t3_1x564n2": {
-   "author": "mindlace",
-   "author_url": "https://www.reddit.com/user/mindlace",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791919465,
-   "domain": "i.redd.it",
-   "excerpt": "I have a hard time visualizing what it would take to have \"enough\" housing in SF. So I made https://sfhousing.mindlace.net . Right now it allows you to \"paint\" new zoning rules and have those immediately filled in with buildings of the maximum size (limited by lot size in addition to zoning rule.) You can share your vision with others...",
-   "external_url": "https://i.redd.it/xa06q4hkcavh1.jpeg",
-   "first_seen": "2026-10-13T21:15:46+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "housing",
-    "sf housing"
-   ],
-   "id": "t3_1x564n2",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-16T12:26:41+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x564n2/sf_housing_simulator/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "sf housing"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    }
-   },
-   "title": "SF housing simulator",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x58y9p": {
-   "author": "DrRealBug",
-   "author_url": "https://www.reddit.com/user/DrRealBug",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791926026,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "** i redid my previous post after getting some pushback - agree, my first post was not clear *** Been thinking about this after running numbers on a Noe Valley house with a view. There were basically no sales for homes with view on the same streets, so you could build the comps two ways. Closest houses, no view: around $2.9M. View houses...",
-   "external_url": "",
-   "first_seen": "2026-10-13T21:17:34+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "appraiser",
-    "comps",
-    "$400k",
-    "$2.9m",
-    "Noe Valley"
-   ],
-   "id": "t3_1x58y9p",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-28T16:07:34+00:00",
-   "neighborhoods": [
-    "Noe Valley"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x58y9p/san_francisco_does_anyone_actually_question_the/",
-   "relevance": 22,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "comps"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Noe Valley"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$400k",
-      "$2.9m"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "appraiser"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "San Francisco - Does anyone actually question the CMA their agent gives them?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x5c18r": {
-   "author": "AndrewUnicorn",
-   "author_url": "https://www.reddit.com/user/AndrewUnicorn",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791934066,
-   "domain": "self.bayarea",
-   "excerpt": "Hey all. I’m thinking about moving to the Bay Area and want to see what daily life is actually like before I decide. I’m a SWE in my 20s, East Asian, and social life matters a lot to me. I imagine I will live near night life area rather than close to my workplace (I don’t have an offer yet) I’ll be there Oct 16 to 21 and I’m trying not...",
-   "external_url": "",
-   "first_seen": "2026-10-14T11:56:57+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "moving to the bay area",
-    "moving to the bay",
-    "open house",
-    "oakland",
-    "palo alto",
-    "mountain view",
-    "Inner Sunset",
-    "Inner Richmond",
-    "Marina District",
-    "Cow Hollow",
-    "Downtown SF",
-    "SoMa"
-   ],
-   "id": "t3_1x5c18r",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-15T22:22:50+00:00",
-   "neighborhoods": [
-    "Inner Sunset",
-    "Inner Richmond",
-    "Marina District",
-    "Cow Hollow",
-    "Downtown SF",
-    "SoMa"
-   ],
-   "out_of_area": [
-    "mountain view",
-    "oakland",
-    "palo alto"
-   ],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1x5c18r/5_days_in_the_bay_area_im_considering_it_as_a/",
-   "relevance": 17,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "neighborhoods": {
-     "count": 6,
-     "hits": [
-      "Inner Sunset",
-      "Inner Richmond",
-      "Marina District",
-      "Cow Hollow",
-      "Downtown SF",
-      "SoMa"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 6.0
-    },
-    "out_of_area": {
-     "count": 3,
-     "hits": [
-      "oakland",
-      "palo alto",
-      "mountain view"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "relocation": {
-     "count": 2,
-     "hits": [
-      "moving to the bay area",
-      "moving to the bay"
-     ],
-     "label": "Moving to the area",
-     "points": 10.0
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "open house"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "5 days in the Bay Area. I’m considering it as a place to live",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x5hcy5": {
-   "author": "Remarkable_Host6827",
-   "author_url": "https://www.reddit.com/user/Remarkable_Host6827",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791949969,
-   "domain": "sfchronicle.com",
-   "excerpt": "FTA: “When the new international code goes into effect, the vast majority of cities and states will have more lenient rules around egress than what San Francisco is currently planning.\" “Furthermore, the code already allows one interior and one exterior stair for five- and six-story buildings, according to experts.” “What was announced...",
-   "external_url": "https://www.sfchronicle.com/bayarea/article/san-francisco-single-stair-reform-22475923.php",
-   "first_seen": "2026-10-14T06:09:39+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "housing",
-    "yimby",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1x5hcy5",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-16T23:36:59+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x5hcy5/mayor_daniel_lurie_touted_a_key_housing_reform/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "housing",
-      "yimby"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    }
-   },
-   "title": "Mayor Daniel Lurie touted a key housing reform. Critics say it changes almost nothing (pseudo single stair reform)",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x5hvo6": {
-   "author": "HolidayBird26",
-   "author_url": "https://www.reddit.com/user/HolidayBird26",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791951693,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Hii! We’re in the process of buying a home and looking for recommendations for homeowners insurance. Which companies offer reasonable premiums, good coverage, and a smooth claims process? Also, which insurers are currently accepting new homeowners in California? Thanks in advance!",
-   "external_url": "",
-   "first_seen": "2026-10-14T06:11:28+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buying a home"
-   ],
-   "id": "t3_1x5hvo6",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-28T16:07:34+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x5hvo6/home_insurance_recommendations/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buying a home"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    }
-   },
-   "title": "Home insurance recommendations?",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
-  "t3_1x5ll8w": {
-   "author": "CapableMinute6913",
-   "author_url": "https://www.reddit.com/user/CapableMinute6913",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1791965565,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "https://www.sfchronicle.com/sf/article/sfusd-vote-student-school-assignment-22475254.php Shifting from lottery to neighborhood guarantee. Curious what everyone’s thoughts are on impacts to sf housing market?",
-   "external_url": "",
-   "first_seen": "2026-10-14T11:56:18+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "housing market",
-    "housing",
-    "sf housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1x5ll8w",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-29T01:00:14+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x5ll8w/sfusd_votes_to_overhaul_current_lottery_system/",
-   "relevance": 22,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "housing market",
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "sf housing"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    }
-   },
-   "title": "SFUSD votes to overhaul current lottery system starting in 2028",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x5uf0i": {
    "author": "HolidayBird26",
    "author_url": "https://www.reddit.com/user/HolidayBird26",
@@ -11002,7 +10587,7 @@
    "id": "t3_1y5t3lp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:31+00:00",
+   "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11066,7 +10651,7 @@
    "id": "t3_1y5tli8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:39+00:00",
+   "last_seen": "2026-12-13T14:41:01+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11143,7 +10728,7 @@
    "id": "t3_1y6fssr",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:29+00:00",
+   "last_seen": "2026-12-13T14:40:52+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11230,7 +10815,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:24+00:00",
+   "last_seen": "2026-12-13T14:40:47+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -11304,7 +10889,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:24+00:00",
+   "last_seen": "2026-12-13T14:40:47+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11384,7 +10969,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:29+00:00",
+   "last_seen": "2026-12-13T14:40:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11440,7 +11025,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:28+00:00",
+   "last_seen": "2026-12-13T14:40:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11513,7 +11098,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:37+00:00",
+   "last_seen": "2026-12-13T14:41:00+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11580,7 +11165,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:23+00:00",
+   "last_seen": "2026-12-13T14:40:46+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -11675,7 +11260,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:27+00:00",
+   "last_seen": "2026-12-13T14:40:50+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11781,7 +11366,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:27+00:00",
+   "last_seen": "2026-12-13T14:40:49+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11843,7 +11428,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:26+00:00",
+   "last_seen": "2026-12-13T14:40:49+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11902,8 +11487,8 @@
    ],
    "id": "t3_1ye1c1y",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:30+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11953,7 +11538,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-12T15:36:31+00:00",
+   "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12831,8 +12416,8 @@
    ],
    "id": "t3_1yi2049",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:30+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12881,8 +12466,8 @@
    ],
    "id": "t3_1yikxbk",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:19+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:40:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12941,8 +12526,8 @@
    ],
    "id": "t3_1yil2xe",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:13+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12999,8 +12584,8 @@
    ],
    "id": "t3_1yim9we",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:13+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -13057,8 +12642,8 @@
    ],
    "id": "t3_1yitsj2",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:12+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:30+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -13116,8 +12701,8 @@
    ],
    "id": "t3_1yiv4oc",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:12+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:30+00:00",
    "neighborhoods": [
     "Parkside",
     "Outer Sunset"
@@ -13186,8 +12771,8 @@
    ],
    "id": "t3_1yiwkpd",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:12+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:30+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -13266,8 +12851,8 @@
    ],
    "id": "t3_1yiy47y",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:16+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -13322,8 +12907,8 @@
    ],
    "id": "t3_1yiyex8",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-12T15:36:11+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-13T14:35:29+00:00",
    "neighborhoods": [
     "Haight Ashbury"
    ],
@@ -13370,68 +12955,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 284.3,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-11-29T17:57:29+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 3,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "down payment",
-    "realtor",
-    "real estate agent",
-    "buying a house"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15643,9 +15166,62 @@
     "rss": 0,
     "safari": 506
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 440,
+   "duration_seconds": 337.3,
+   "fetch_log": [],
+   "fetched": 506,
+   "finished_at": "2026-12-13T14:41:07+00:00",
+   "healthy": true,
+   "hot": 0,
+   "kept": 23,
+   "last_successful_crawl": "2026-12-13T14:41:07+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 6,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "condo",
+    "tenants in common",
+    "mortgage",
+    "open house"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 506
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 6,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 10,
  "version": 1
 }
