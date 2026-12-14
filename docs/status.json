@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T13:38:05+00:00",
+ "generated_at": "2026-12-14T14:49:41+00:00",
  "last_run": {
   "subreddits_ok": 12,
   "subreddits_failed": [],
   "fetched": 656,
   "considered": 538,
   "kept": 24,
-  "new": 1,
+  "new": 0,
   "hot": 1,
   "leads": 1,
   "transport_counts": {
@@ -18,10 +18,10 @@
   },
   "mode": "safari",
   "sweeps_this_run": [
-   "rent vs buy",
-   "escrow",
-   "down payment",
-   "realtor"
+   "real estate agent",
+   "buying a house",
+   "selling my house",
+   "home prices"
   ],
   "subreddits_this_run": [
    "sanfrancisco",
@@ -39,15 +39,15 @@
   ],
   "subreddits_configured": 12,
   "new_worth_reply": 0,
-  "pruned": 4,
-  "duration_seconds": 163.4,
-  "finished_at": "2026-12-14T13:38:05+00:00",
+  "pruned": 0,
+  "duration_seconds": 1136.4,
+  "finished_at": "2026-12-14T14:49:41+00:00",
   "blocked_hosts": {},
   "rate_limited": 0,
   "rate_limit_wait_seconds": 0.0,
   "fetch_log": [],
   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
   "healthy": true,
-  "last_successful_crawl": "2026-12-14T13:38:05+00:00"
+  "last_successful_crawl": "2026-12-14T14:49:41+00:00"
  }
 }
