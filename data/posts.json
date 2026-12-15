@@ -1,451 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-14T14:49:41+00:00",
+ "last_successful_crawl": "2026-12-15T14:28:02+00:00",
  "posts": {
-  "t3_1x6redl": {
-   "author": "SightInverted",
-   "author_url": "https://www.reddit.com/user/SightInverted",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792084113,
-   "domain": "sfyimby.com",
-   "excerpt": "“The 390-foot-tall structure is expected to yield around 443,050 square feet, including 51,770 square feet for the basement garage and 4,520 square feet of ground-level retail. Unit sizes will vary, including 105 studios, 209 one-bedrooms, 84 two-bedrooms, and 45 three-bedrooms. The project will provide parking for 108 cars and 180...",
-   "external_url": "https://sfyimby.com/2026/10/36-story-tower-proposed-for-1301-van-ness-avenue-san-francisco.html",
-   "first_seen": "2026-10-15T19:09:34+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "housing",
-    "yimby",
-    "sfyimby.com",
-    "050 square feet",
-    "Van Ness / Civic Center"
-   ],
-   "id": "t3_1x6redl",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-18T01:04:05+00:00",
-   "neighborhoods": [
-    "Van Ness / Civic Center"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x6redl/36story_tower_proposed_for_1301_van_ness_avenue/",
-   "relevance": 20,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfyimby.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "housing",
-      "yimby"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Van Ness / Civic Center"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 1.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "050 square feet"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "36-Story Tower Proposed For 1301 Van Ness Avenue, San Francisco - San Francisco YIMBY",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x6xvq2": {
-   "author": "Helena7x7",
-   "author_url": "https://www.reddit.com/user/Helena7x7",
-   "base_is_lead": false,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792099020,
-   "domain": "self.bayarea",
-   "excerpt": "A record-breaking 91.6% of San Francisco homes sold above their asking price last month, driven by low inventory and intense competition in the luxury market. Single-family home prices rose 17% year-over-year to a median of $2.05 million, while the condo market also showed a modest recovery and faster turnover, according to Compass chief...",
-   "external_url": "",
-   "first_seen": "2026-10-15T22:22:44+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "sold above asking",
-    "asking price",
-    "home prices",
-    "low inventory",
-    "condo market",
-    "single-family home",
-    "bizjournals.com",
-    "$2.05 million"
-   ],
-   "id": "t3_1x6xvq2",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-17T22:23:09+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1x6xvq2/nearly_92_of_san_francisco_homes_sold_above/",
-   "relevance": 31,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "bizjournals.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 4,
-     "hits": [
-      "home prices",
-      "low inventory",
-      "condo market",
-      "single-family home"
-     ],
-     "label": "Market talk",
-     "points": 10.5
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$2.05 million"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    },
-    "transaction": {
-     "count": 2,
-     "hits": [
-      "sold above asking",
-      "asking price"
-     ],
-     "label": "Transaction mechanics",
-     "points": 8.8
-    }
-   },
-   "title": "Nearly 92% of San Francisco homes sold above asking last month",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x6y4n5": {
-   "author": "Ok-Cartographer-5544",
-   "author_url": "https://www.reddit.com/user/Ok-Cartographer-5544",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792099642,
-   "domain": "self.RealEstate",
-   "excerpt": "I'm a long-term buy-and-hold investor. Arguably, the most important part of which is choosing your location. I want to fact-check my current belief and get your opinions, whether they support or go against it. My belief is that the most popular metros that people have historically moved to (NYC, SF, LA, Boston, Miami, DC, etc) will...",
-   "external_url": "",
-   "first_seen": "2026-10-16T12:28:38+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "downsizing",
-    "house prices",
-    "housing prices",
-    "housing",
-    "$100k",
-    "$3m",
-    "palo alto",
-    "austin",
-    "miami",
-    "boston"
-   ],
-   "id": "t3_1x6y4n5",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-05T06:51:12+00:00",
-   "neighborhoods": [],
-   "out_of_area": [
-    "austin",
-    "boston",
-    "miami",
-    "palo alto"
-   ],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/RealEstate/comments/1x6y4n5/cmv_housing_prices_gains_in_the_most_popular/",
-   "relevance": 23,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "RealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "downsizing"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "market": {
-     "count": 3,
-     "hits": [
-      "house prices",
-      "housing prices",
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    },
-    "out_of_area": {
-     "count": 4,
-     "hits": [
-      "palo alto",
-      "austin",
-      "miami",
-      "boston"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$100k",
-      "$3m"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    }
-   },
-   "title": "CMV: Housing prices gains in the most popular metros will outpace price gains over all other metros over the long-term.",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x74op9": {
-   "author": "Rare-Amphibian6285",
-   "author_url": "https://www.reddit.com/user/Rare-Amphibian6285",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792118181,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "I’m worried it’s a mistake. I didn’t apply for an appeal. Bought my 2 BR 1 BA condo in 2018 for 985k. Was last appraised at 1.1 in 2024 for a refi during condo conversion from TIC. And my valuation dropped to $627k. I mean this is lovely but can’t be right?! Anyone have a similar experience or any insight? I prob will just bite the...",
-   "external_url": "",
-   "first_seen": "2026-10-16T07:13:17+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "appraised",
-    "refi",
-    "condo conversion",
-    "$627k",
-    "2 br 1 ba"
-   ],
-   "id": "t3_1x74op9",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-30T07:10:14+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x74op9/sf_prop_tax_dropped_40_from_last_year/",
-   "relevance": 23,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$627k",
-      "2 br 1 ba"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "condo conversion"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    },
-    "transaction": {
-     "count": 2,
-     "hits": [
-      "appraised",
-      "refi"
-     ],
-     "label": "Transaction mechanics",
-     "points": 8.8
-    }
-   },
-   "title": "SF Prop Tax Dropped 40% from last year",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x7a3ts": {
-   "author": "External_Koala971",
-   "author_url": "https://www.reddit.com/user/External_Koala971",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792137009,
-   "domain": "sfexaminer.com",
-   "excerpt": "Fresh round of gentrification is adding to new office leases and squeezing affordability. Gentrification happens when higher income residents move in, driving up property values, shifting local culture, and often displacing existing tenants.",
-   "external_url": "https://www.sfexaminer.com/news/the-city/sfs-high-office-vacancy-rate-drops-again-as-ai-fueled-recovery-shows-legs/article_14d60cc1-a6dc-4228-9a44-b5b8c4d36b8c.html",
-   "first_seen": "2026-10-16T12:26:38+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "property values",
-    "sfexaminer.com"
-   ],
-   "id": "t3_1x7a3ts",
-   "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-10-16T12:26:38+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7a3ts/sf_gentrification_fueling_new_office_leases/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfexaminer.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "property values"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "SF Gentrification fueling new office leases",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x7g6is": {
-   "author": "BadBoyMikeBarnes",
-   "author_url": "https://www.reddit.com/user/BadBoyMikeBarnes",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792157162,
-   "domain": "sfstandard.com",
-   "excerpt": "",
-   "external_url": "https://sfstandard.com/2026/10/15/manny-yekutiel-s-campaign-hasn-t-repaid-255k-public-financing-city-says/",
-   "first_seen": "2026-10-16T17:25:26+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "sfstandard.com",
-    "$255k",
-    "$255,000"
-   ],
-   "id": "t3_1x7g6is",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-18T18:07:09+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x7g6is/manny_yekutiels_campaign_hasnt_repaid_255k_in/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfstandard.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$255k",
-      "$255,000"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    }
-   },
-   "title": "Manny Yekutiel’s campaign hasn’t repaid $255k in public financing yet, city says - Manny Yekutiel says suspended, not ended — a distinction that could determine whether he must return $255,000 in taxpayer funds.",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x7hv6d": {
    "author": "Royzin_",
    "author_url": "https://www.reddit.com/user/Royzin_",
@@ -10621,7 +10177,7 @@
    "id": "t3_1y8wiyc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:49:24+00:00",
+   "last_seen": "2026-12-15T14:27:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10677,7 +10233,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:49:24+00:00",
+   "last_seen": "2026-12-15T14:27:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10911,7 +10467,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:49:22+00:00",
+   "last_seen": "2026-12-15T14:27:46+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -10990,6 +10546,7 @@
    },
    "title": "Open Houses Dec 5-6: San Francisco: Noe Valley, Haight-Ashbury, Bernal Heights, Outer Parkside, Visitacion Valley",
    "triage": [
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -11017,7 +10574,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:27+00:00",
+   "last_seen": "2026-12-15T14:27:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11051,6 +10608,7 @@
    },
    "title": "Absurd contractor quotes for a kitchen renovation? Or normal?",
    "triage": [
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": false,
@@ -11078,7 +10636,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:27+00:00",
+   "last_seen": "2026-12-15T14:27:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11134,7 +10692,7 @@
     "considering buying"
    ],
    "id": "t3_1ye1c1y",
-   "is_lead": false,
+   "is_lead": true,
    "is_new": false,
    "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
@@ -11142,7 +10700,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ye1c1y/considering_buying_a_townhome_because_i_want_a/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "buyer",
+    "why": "Buyer weighing a townhome for a low-maintenance home in a nicer Bay Area town, no city named, but already 110 comments so the thread is fairly saturated.",
+    "worth_reply": true
+   },
    "score": 38,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
@@ -11162,7 +10724,7 @@
     "50+ comments already"
    ],
    "unplaced": true,
-   "verdict": "watch"
+   "verdict": "hot"
   },
   "t3_1yeqw7x": {
    "author": "ShanetheMortgageMan",
@@ -11186,7 +10748,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:26+00:00",
+   "last_seen": "2026-12-15T14:27:45+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11438,7 +11000,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:26+00:00",
+   "last_seen": "2026-12-15T14:27:45+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -12064,7 +11626,7 @@
     "first time home buyer"
    ],
    "id": "t3_1yi2049",
-   "is_lead": false,
+   "is_lead": true,
    "is_new": false,
    "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
@@ -12072,7 +11634,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yi2049/first_time_home_buyer/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "buyer",
+    "why": "First-time Bay Area home buyer asking for guidance, city not named so it could be SF, though the thread already has 51 comments.",
+    "worth_reply": true
+   },
    "score": 7,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
@@ -12092,7 +11658,7 @@
     "50+ comments already"
    ],
    "unplaced": true,
-   "verdict": "watch"
+   "verdict": "hot"
   },
   "t3_1yidnh5": {
    "author": "DrRealBug",
@@ -12126,7 +11692,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:25+00:00",
+   "last_seen": "2026-12-15T14:27:44+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12147,7 +11713,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yidnh5/open_houses_dec_1213_san_francisco_haightashbury/",
    "relevance": 21,
-   "review": null,
+   "review": {
+    "kind": "other",
+    "why": "Another agent's weekend open house roundup with a promotional angle, not a person making a decision.",
+    "worth_reply": false
+   },
    "score": 1,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
@@ -12237,7 +11807,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yikxbk/anthropic_openai_employees_want_to_build_family/",
    "relevance": 11,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "National style news article about AI employees building Bay Area compounds, 317 comments and no buy or sell decision.",
+    "worth_reply": false
+   },
    "score": 835,
    "sources": "safari",
    "subreddit": "bayarea",
@@ -12297,7 +11871,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yil2xe/sf_advances_affordable_housing_site_redevelopment/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "SF news on affordable housing site redevelopment with 5 comments, a general topic with no client decision in it.",
+    "worth_reply": false
+   },
    "score": 36,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12355,7 +11933,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yim9we/feds_interestrate_hike_makes_sf_housing_harder_to/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News about rate hikes making SF housing harder to build, aimed at developers and already at 81 comments.",
+    "worth_reply": false
+   },
    "score": 47,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12407,13 +11989,17 @@
    "id": "t3_1yitsj2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:17+00:00",
+   "last_seen": "2026-12-15T14:27:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yitsj2/board_of_supervisors_approves_build_act_to_cut/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "SF real estate news on the transfer tax cut, a good topic for an expert comment on how it affects sellers, though 86 comments exist.",
+    "worth_reply": true
+   },
    "score": 84,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12442,7 +12028,7 @@
     "News or article link"
    ],
    "unplaced": true,
-   "verdict": "watch"
+   "verdict": "hot"
   },
   "t3_1yiv4oc": {
    "author": "bloobityblurp",
@@ -12467,7 +12053,7 @@
    "id": "t3_1yiv4oc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:17+00:00",
+   "last_seen": "2026-12-15T14:27:34+00:00",
    "neighborhoods": [
     "Parkside",
     "Outer Sunset"
@@ -12476,7 +12062,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yiv4oc/sf_police_investigate_fatal_shooting_involving/",
    "relevance": 11,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "Crime news from the Outer Sunset, not about real estate.",
+    "worth_reply": false
+   },
    "score": 147,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12543,7 +12133,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yiwkpd/i_beat_my_115b_landlord/",
    "relevance": 12,
-   "review": null,
+   "review": {
+    "kind": "renter",
+    "why": "A renter's story about beating a landlord over rent control, 214 comments and no buy or sell decision.",
+    "worth_reply": false
+   },
    "score": 2758,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12623,7 +12217,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1yiy47y/how_to_get_my_ll_to_remodel_the_kitchen/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "renter",
+    "why": "Long-term rent controlled tenant asking how to get the landlord to remodel the kitchen, not a real estate decision.",
+    "worth_reply": false
+   },
    "score": 0,
    "sources": "safari",
    "subreddit": "AskSF",
@@ -12673,7 +12271,7 @@
    "id": "t3_1yiyex8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:16+00:00",
+   "last_seen": "2026-12-15T14:27:34+00:00",
    "neighborhoods": [
     "Haight Ashbury"
    ],
@@ -12681,7 +12279,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yiyex8/hostage_situation_at_san_francisco_home_ends_in/",
    "relevance": 17,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "Crime news about a hostage situation, not about real estate.",
+    "worth_reply": false
+   },
    "score": 445,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12742,13 +12344,17 @@
    "id": "t3_1yj4dvc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:30:55+00:00",
+   "last_seen": "2026-12-15T14:27:34+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yj4dvc/what_its_like_to_be_a_renter_in_americas_hottest/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "renter",
+    "why": "Article about renting in a hot housing market, written for renters.",
+    "worth_reply": false
+   },
    "score": 68,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -12798,7 +12404,7 @@
     "considering buying"
    ],
    "id": "t3_1yjgdeb",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": true,
    "last_seen": "2026-12-13T18:39:39+00:00",
    "neighborhoods": [],
@@ -12806,7 +12412,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1yjgdeb/septum_nose_rings/",
    "relevance": 14,
-   "review": null,
+   "review": {
+    "kind": "other",
+    "why": "Shopping question about a nose ring, unrelated to real estate.",
+    "worth_reply": false
+   },
    "score": 0,
    "sources": "safari",
    "subreddit": "AskSF",
@@ -12823,7 +12433,7 @@
    "title": "Septum nose rings",
    "triage": [],
    "unplaced": false,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1ykbxqu": {
    "author": "Total-Business7070",
@@ -12850,7 +12460,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-14T14:46:18+00:00",
+   "last_seen": "2026-12-15T14:27:36+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -12860,7 +12470,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1ykbxqu/sf_apartment_tours_and_realtime_alerts_dec_13/",
    "relevance": 16,
-   "review": null,
+   "review": {
+    "kind": "renter",
+    "why": "Rental listings and apartment tour promotion, no owner or buyer involved.",
+    "worth_reply": false
+   },
    "score": 1,
    "sources": "safari",
    "subreddit": "SFBayHousing",
@@ -12899,69 +12513,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 388.7,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-01T16:13:25+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 40.0,
-   "rate_limited": 2,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "escrow",
-    "down payment",
-    "realtor",
-    "real estate agent"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -15128,9 +14679,59 @@
     "rss": 0,
     "safari": 656
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 536,
+   "duration_seconds": 342.6,
+   "fetch_log": [],
+   "fetched": 656,
+   "finished_at": "2026-12-15T14:28:02+00:00",
+   "healthy": true,
+   "hot": 3,
+   "kept": 24,
+   "last_successful_crawl": "2026-12-15T14:28:02+00:00",
+   "leads": 2,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 6,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [],
+   "subreddits_ok": 12,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "first time home buyer",
+    "condo",
+    "tenants in common",
+    "mortgage"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 656
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 5,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 9,
  "version": 1
 }

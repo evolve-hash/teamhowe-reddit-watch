@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-11T15:16:22Z",
+ "updated_at": "2026-12-14T15:05:14Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -133,6 +133,90 @@
    "kind": "news",
    "why": "News about an OpenAI and Anthropic backed housing fund, already 80 comments.",
    "reviewed_at": "2026-12-11T15:16:22Z"
+  },
+  "t3_1ye1c1y": {
+   "worth_reply": true,
+   "kind": "buyer",
+   "why": "Buyer weighing a townhome for a low-maintenance home in a nicer Bay Area town, no city named, but already 110 comments so the thread is fairly saturated.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yi2049": {
+   "worth_reply": true,
+   "kind": "buyer",
+   "why": "First-time Bay Area home buyer asking for guidance, city not named so it could be SF, though the thread already has 51 comments.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yidnh5": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Another agent's weekend open house roundup with a promotional angle, not a person making a decision.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yikxbk": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "National style news article about AI employees building Bay Area compounds, 317 comments and no buy or sell decision.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yil2xe": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "SF news on affordable housing site redevelopment with 5 comments, a general topic with no client decision in it.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yim9we": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News about rate hikes making SF housing harder to build, aimed at developers and already at 81 comments.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yitsj2": {
+   "worth_reply": true,
+   "kind": "news",
+   "why": "SF real estate news on the transfer tax cut, a good topic for an expert comment on how it affects sellers, though 86 comments exist.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yiv4oc": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Crime news from the Outer Sunset, not about real estate.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yiwkpd": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "A renter's story about beating a landlord over rent control, 214 comments and no buy or sell decision.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yiy47y": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Long-term rent controlled tenant asking how to get the landlord to remodel the kitchen, not a real estate decision.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yiyex8": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Crime news about a hostage situation, not about real estate.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yj4dvc": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Article about renting in a hot housing market, written for renters.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yjgdeb": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Shopping question about a nose ring, unrelated to real estate.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1ykbxqu": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Rental listings and apartment tour promotion, no owner or buyer involved.",
+   "reviewed_at": "2026-12-14T15:05:14Z"
   }
  }
 }
