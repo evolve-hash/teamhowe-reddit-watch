@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-14T15:05:14Z",
+ "updated_at": "2026-12-16T15:12:34Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -217,6 +217,12 @@
    "kind": "renter",
    "why": "Rental listings and apartment tour promotion, no owner or buyer involved.",
    "reviewed_at": "2026-12-14T15:05:14Z"
+  },
+  "t3_1yl418r": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "California news article about private listings, already 24 comments and no buyer or seller asking for help.",
+   "reviewed_at": "2026-12-16T15:12:34Z"
   }
  }
 }

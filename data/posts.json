@@ -1,196 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-16T15:08:34+00:00",
+ "last_successful_crawl": "2026-12-17T14:52:35+00:00",
  "posts": {
-  "t3_1x8jnj2": {
-   "author": "gumbos",
-   "author_url": "https://www.reddit.com/user/gumbos",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792267130,
-   "domain": "self.sanfrancisco",
-   "excerpt": "There’s some old timey stage setup in front of a Victorian at 24th and Noe they are taking down today. Seems like it’s set in the 20s. It’s a wall of old posters. Anyone have any info?",
-   "external_url": "",
-   "first_seen": "2026-10-17T22:20:33+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "victorian",
-    "Noe Valley"
-   ],
-   "id": "t3_1x8jnj2",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-20T00:21:37+00:00",
-   "neighborhoods": [
-    "Noe Valley"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1x8jnj2/what_were_they_filming_in_noe_valley/",
-   "relevance": 11,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Noe Valley"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "victorian"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    }
-   },
-   "title": "What were they filming in Noe Valley?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x8loqu": {
-   "author": "gjb1",
-   "author_url": "https://www.reddit.com/user/gjb1",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792272320,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Do you just start googling and blindly reach out to people based on reviews, their own websites, etc.? Do you seek out realtors with expertise in whatever particular neighborhood(s) you’re considering? And if so, how do you identify them? In my current neighborhood, I see the same two names on for-sale signs again and again over the...",
-   "external_url": "",
-   "first_seen": "2026-10-17T22:22:22+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buy a home",
-    "realtor",
-    "realtors"
-   ],
-   "id": "t3_1x8loqu",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-02T23:33:44+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1x8loqu/how_do_you_start_working_with_a_realtor_to_buy_a/",
-   "relevance": 22,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buy a home"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "realtor",
-      "realtors"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    }
-   },
-   "title": "How do you start working with a realtor to buy a home in SF?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1x8o3el": {
-   "author": "Visual-Phrase-8597",
-   "author_url": "https://www.reddit.com/user/Visual-Phrase-8597",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792278999,
-   "domain": "self.SFBayHousing",
-   "excerpt": "I'm the outgoing tenant helping the leasing office re-lease Unit 312 at Mt. Sutro Apartments, 480 Warren Dr, San Francisco, CA 94131 (Cole Valley / Mt. Sutro neighborhood, steps to UCSF Parnassus). THE UNIT 1 bedroom / 1 bath (~650 sq ft) $3,795/month, vacant now, available for immediate move-in Updated interiors, full-size kitchen...",
-   "external_url": "",
-   "first_seen": "2026-10-18T01:05:12+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "apartments",
-    "650 sq ft",
-    "1br/1ba",
-    "Cole Valley"
-   ],
-   "id": "t3_1x8o3el",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-30T19:24:13+00:00",
-   "neighborhoods": [
-    "Cole Valley"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1x8o3el/offer_1br1ba_cole_valley_mt_sutro_san_francisco/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "SFBayHousing",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "apartments"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Cole Valley"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 2.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "650 sq ft",
-      "1br/1ba"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    }
-   },
-   "title": "[Offer] 1BR/1BA Cole Valley / Mt. Sutro, San Francisco — $3,795/mo + $1,500 move-in bonus",
-   "triage": [
-    "Older than 10 days",
-    "Renter looking for a place"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1x97clu": {
    "author": "Ibcnu59",
    "author_url": "https://www.reddit.com/user/Ibcnu59",
@@ -9621,7 +9432,7 @@
    "id": "t3_1y72iqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:15+00:00",
+   "last_seen": "2026-12-17T14:35:43+00:00",
    "neighborhoods": [
     "SoMa"
    ],
@@ -9695,7 +9506,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:15+00:00",
+   "last_seen": "2026-12-17T14:35:42+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -9827,7 +9638,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:21+00:00",
+   "last_seen": "2026-12-17T14:35:49+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9882,7 +9693,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:27+00:00",
+   "last_seen": "2026-12-17T14:52:28+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9949,7 +9760,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:14+00:00",
+   "last_seen": "2026-12-17T14:20:12+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -10044,7 +9855,7 @@
    "id": "t3_1ycun12",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:20+00:00",
+   "last_seen": "2026-12-17T14:35:48+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -10151,7 +9962,7 @@
    "id": "t3_1yd70bd",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:19+00:00",
+   "last_seen": "2026-12-17T14:35:47+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10214,7 +10025,7 @@
    "id": "t3_1ydujix",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:19+00:00",
+   "last_seen": "2026-12-17T14:35:47+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10330,7 +10141,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:19+00:00",
+   "last_seen": "2026-12-17T14:35:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10364,6 +10175,7 @@
    },
    "title": "Tensions Build as Proposal to Cut San Francisco Real Estate Transfer Tax Moves Forward",
    "triage": [
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10582,7 +10394,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:18+00:00",
+   "last_seen": "2026-12-17T14:35:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11275,7 +11087,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:18+00:00",
+   "last_seen": "2026-12-17T14:35:45+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -12043,7 +11855,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:11+00:00",
+   "last_seen": "2026-12-17T14:20:08+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -12116,13 +11928,17 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-16T15:08:16+00:00",
+   "last_seen": "2026-12-17T14:35:43+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yl418r/private_listing_backlash_california_regulators/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "California news article about private listings, already 24 comments and no buyer or seller asking for help.",
+    "worth_reply": false
+   },
    "score": 139,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
@@ -12154,70 +11970,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 392.0,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-04T18:05:57+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 85.0,
-   "rate_limited": 3,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "rent vs buy",
-    "escrow",
-    "down payment",
-    "realtor"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -14343,9 +14095,63 @@
     "rss": 0,
     "safari": 542
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 363,
+   "duration_seconds": 1949.6,
+   "fetch_log": [],
+   "fetched": 542,
+   "finished_at": "2026-12-17T14:52:35+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 13,
+   "last_successful_crawl": "2026-12-17T14:52:35+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 3,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "bayarea",
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 9,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "home prices",
+    "first time home buyer",
+    "condo",
+    "tenants in common"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 542
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 4,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 8,
  "version": 1
 }
