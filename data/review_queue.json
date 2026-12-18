@@ -1,4 +1,75 @@
 {
- "generated_at": "2026-12-17T14:52:35+00:00",
- "items": []
+ "generated_at": "2026-12-18T14:56:05+00:00",
+ "items": [
+  {
+   "id": "t3_1yn7a4x",
+   "subreddit": "sanfrancisco",
+   "title": "Daniel Lurie says he wants to make S.F. more affordable. It’s one of his biggest vulnerabilities",
+   "body": "",
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn7a4x/daniel_lurie_says_he_wants_to_make_sf_more/",
+   "comments": 107,
+   "age_days": 0.9,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "neighborhoods": []
+  },
+  {
+   "id": "t3_1yn6pof",
+   "subreddit": "sanfrancisco",
+   "title": "Turning parts of the Castro into a landmark district is an insult to the LGBTQ community",
+   "body": "",
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn6pof/turning_parts_of_the_castro_into_a_landmark/",
+   "comments": 130,
+   "age_days": 0.9,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "neighborhoods": []
+  },
+  {
+   "id": "t3_1ymdc1q",
+   "subreddit": "AskSF",
+   "title": "Relocating to SF with a big dog and only one trip to look at apartments",
+   "body": "I'm moving to San Francisco from out of state for a job in the Financial District, and I can fly out ONE time before I have to sign a lease. My budget is around $3,500 a month for a one bedroom and I have a shepherd mix, around 60 lbs, who needs a big park close by. I'd like my commute to be under 40 minutes or so on transit. With that budget, the dog and a downtown commute, which two or three neighborhoods should I put on my list for that one trip? Thanks SO much in advance!",
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1ymdc1q/relocating_to_sf_with_a_big_dog_and_only_one_trip/",
+   "comments": 27,
+   "age_days": 1.9,
+   "rule_verdict": "watch",
+   "rule_reasons": [],
+   "neighborhoods": []
+  },
+  {
+   "id": "t3_1yky6pb",
+   "subreddit": "AskSF",
+   "title": "What's it like living in Azure apartments",
+   "body": "We put in an application for an apartment in Azure in Mission Bay. We like the area and my wife wants to be close to the Caltrain station for work. We have read a lot of mixed reviews on the building and want to get a true sense of what people who have lived/live in the building think? Also rent prices are insane right now that anything over 1100 sq ft is automatically 7k! Is 6.4k for a 1150 sq ft apartment (new builds) about fair now or still steep?",
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yky6pb/whats_it_like_living_in_azure_apartments/",
+   "comments": 3,
+   "age_days": 3.7,
+   "rule_verdict": "watch",
+   "rule_reasons": [],
+   "neighborhoods": [
+    "Mission Bay"
+   ]
+  },
+  {
+   "id": "t3_1ynnfg2",
+   "subreddit": "BayAreaRealEstate",
+   "title": "SF Architect recommendations",
+   "body": "Hello, purchasing a home in SF in the Portola district and hoping to find an architect. Please share any recommendations and your experience with them? Thanks.",
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ynnfg2/sf_architect_recommendations/",
+   "comments": 5,
+   "age_days": 0.4,
+   "rule_verdict": "watch",
+   "rule_reasons": [],
+   "neighborhoods": [
+    "Portola"
+   ]
+  }
+ ]
 }
