@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-18T14:56:05+00:00",
+ "last_successful_crawl": "2026-12-17T14:52:35+00:00",
  "posts": {
   "t3_1xaasyr": {
    "author": "ServiceOk1839",
@@ -9451,7 +9451,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-18T14:55:48+00:00",
+   "last_seen": "2026-12-17T14:35:49+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9506,7 +9506,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-18T14:56:00+00:00",
+   "last_seen": "2026-12-17T14:52:28+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10902,7 +10902,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-18T14:55:54+00:00",
+   "last_seen": "2026-12-17T14:35:45+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11721,72 +11721,6 @@
    "unplaced": false,
    "verdict": "watch"
   },
-  "t3_1yky6pb": {
-   "author": "Best-Return-4389",
-   "author_url": "https://www.reddit.com/user/Best-Return-4389",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": 3,
-   "created_utc": 1797282373,
-   "domain": "self.AskSF",
-   "excerpt": "We put in an application for an apartment in Azure in Mission Bay. We like the area and my wife wants to be close to the Caltrain station for work. We have read a lot of mixed reviews on the building and want to get a true sense of what people who have lived/live in the building think? Also rent prices are insane right now that anything...",
-   "external_url": "",
-   "first_seen": "2026-12-18T14:55:37+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "apartments",
-    "1100 sq ft",
-    "Mission Bay"
-   ],
-   "id": "t3_1yky6pb",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-12-18T14:55:44+00:00",
-   "neighborhoods": [
-    "Mission Bay"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1yky6pb/whats_it_like_living_in_azure_apartments/",
-   "relevance": 12,
-   "review": null,
-   "score": 0,
-   "sources": "safari",
-   "subreddit": "AskSF",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "apartments"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Mission Bay"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 1.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "1100 sq ft"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "What's it like living in Azure apartments",
-   "triage": [],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1yl418r": {
    "author": "SFStandard",
    "author_url": "https://www.reddit.com/user/SFStandard",
@@ -11809,7 +11743,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-18T14:55:50+00:00",
+   "last_seen": "2026-12-17T14:35:43+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11820,7 +11754,7 @@
     "why": "California news article about private listings, already 24 comments and no buyer or seller asking for help.",
     "worth_reply": false
    },
-   "score": 156,
+   "score": 139,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11843,239 +11777,10 @@
    },
    "title": "Private listing backlash: California regulators take aim at real estate ‘secret databases’",
    "triage": [
+    "Not clearly San Francisco",
     "News or article link"
    ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1ymdc1q": {
-   "author": "Diligent_Leading2274",
-   "author_url": "https://www.reddit.com/user/Diligent_Leading2274",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": 27,
-   "created_utc": 1797437401,
-   "domain": "self.AskSF",
-   "excerpt": "I'm moving to San Francisco from out of state for a job in the Financial District, and I can fly out ONE time before I have to sign a lease. My budget is around $3,500 a month for a one bedroom and I have a shepherd mix, around 60 lbs, who needs a big park close by. I'd like my commute to be under 40 minutes or so on transit. With that...",
-   "external_url": "",
-   "first_seen": "2026-12-18T14:55:34+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "moving to san francisco",
-    "relocating to sf",
-    "apartments"
-   ],
-   "id": "t3_1ymdc1q",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-12-18T14:55:40+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1ymdc1q/relocating_to_sf_with_a_big_dog_and_only_one_trip/",
-   "relevance": 16,
-   "review": null,
-   "score": 0,
-   "sources": "safari",
-   "subreddit": "AskSF",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "apartments"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "relocation": {
-     "count": 2,
-     "hits": [
-      "moving to san francisco",
-      "relocating to sf"
-     ],
-     "label": "Moving to the area",
-     "points": 10.0
-    }
-   },
-   "title": "Relocating to SF with a big dog and only one trip to look at apartments",
-   "triage": [],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1yn6pof": {
-   "author": "LosIsosceles",
-   "author_url": "https://www.reddit.com/user/LosIsosceles",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": 130,
-   "created_utc": 1797524599,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/opinion/openforum/article/castro-historic-district-nimby-22561401.php",
-   "first_seen": "2026-12-18T14:55:27+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "nimby",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1yn6pof",
-   "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-18T14:55:27+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn6pof/turning_parts_of_the_castro_into_a_landmark/",
-   "relevance": 13,
-   "review": null,
-   "score": 66,
-   "sources": "safari",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "nimby"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Turning parts of the Castro into a landmark district is an insult to the LGBTQ community",
-   "triage": [
-    "50+ comments already",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1yn7a4x": {
-   "author": "drkrueger",
-   "author_url": "https://www.reddit.com/user/drkrueger",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": 107,
-   "created_utc": 1797525992,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/sf/article/mayor-lurie-affordability-crisis-housing-22573181.php",
-   "first_seen": "2026-12-18T14:55:27+00:00",
-   "flair": "Crime",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1yn7a4x",
-   "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-18T14:55:27+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn7a4x/daniel_lurie_says_he_wants_to_make_sf_more/",
-   "relevance": 13,
-   "review": null,
-   "score": 78,
-   "sources": "safari",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Daniel Lurie says he wants to make S.F. more affordable. It’s one of his biggest vulnerabilities",
-   "triage": [
-    "50+ comments already",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1ynnfg2": {
-   "author": "TeachMeMrB",
-   "author_url": "https://www.reddit.com/user/TeachMeMrB",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": 5,
-   "created_utc": 1797570903,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Hello, purchasing a home in SF in the Portola district and hoping to find an architect. Please share any recommendations and your experience with them? Thanks.",
-   "external_url": "",
-   "first_seen": "2026-12-18T14:55:45+00:00",
-   "flair": "Buying",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "purchasing a home",
-    "Portola"
-   ],
-   "id": "t3_1ynnfg2",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-12-18T14:55:49+00:00",
-   "neighborhoods": [
-    "Portola"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ynnfg2/sf_architect_recommendations/",
-   "relevance": 17,
-   "review": null,
-   "score": 6,
-   "sources": "safari",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "purchasing a home"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Portola"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    }
-   },
-   "title": "SF Architect recommendations",
-   "triage": [],
-   "unplaced": false,
+   "unplaced": true,
    "verdict": "watch"
   }
  },
@@ -14200,41 +13905,57 @@
   },
   {
    "blocked_hosts": {},
-   "considered": 558,
-   "duration_seconds": 38.3,
-   "fetch_log": [],
-   "fetched": 663,
-   "finished_at": "2026-12-18T14:56:05+00:00",
-   "healthy": true,
+   "considered": 0,
+   "duration_seconds": 1705.2,
+   "fetch_log": [
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "URLError https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fr%2FAskSF%2Fnew%2F%3Flimit%3D100",
+    "URLError https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fsearch%2F%3Fq%3Dsubreddit%253AAskSF%2Bopen%2Bhouse%26sort%3Dnew%26t%3Dmonth%26restrict_sr%3Don",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "URLError https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F%3Flimit%3D100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
+   ],
+   "fetched": 0,
+   "finished_at": "2026-12-18T14:56:24+00:00",
+   "healthy": false,
    "hot": 2,
-   "kept": 16,
-   "last_successful_crawl": "2026-12-18T14:56:05+00:00",
+   "kept": 0,
+   "last_successful_crawl": "2026-12-17T14:52:35+00:00",
    "leads": 1,
-   "mode": "safari",
-   "new": 5,
+   "mode": "network",
+   "new": 0,
    "new_worth_reply": 0,
    "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
    "pruned": 3,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
+   "rate_limit_wait_seconds": 20.0,
+   "rate_limited": 1,
    "subreddits_configured": 12,
    "subreddits_failed": [
-    "marincounty"
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "bayarea",
+    "sanfranciscohousing"
    ],
-   "subreddits_ok": 11,
+   "subreddits_ok": 0,
    "subreddits_this_run": [
     "sanfrancisco",
     "AskSF",
-    "bayarea",
     "SFBayHousing",
     "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
+    "bayarea",
+    "sanfranciscohousing"
    ],
    "sweeps_this_run": [
     "mortgage",
@@ -14247,7 +13968,7 @@
     "old_search": 0,
     "pullpush": 0,
     "rss": 0,
-    "safari": 663
+    "safari": 0
    }
   }
  ],
