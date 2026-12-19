@@ -1,34 +1,19 @@
 {
- "generated_at": "2026-12-19T13:56:03+00:00",
+ "generated_at": "2026-12-19T14:20:34+00:00",
  "items": [
   {
-   "id": "t3_1yo6rwz",
-   "subreddit": "sanfrancisco",
-   "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
-   "body": "",
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yo6rwz/doordash_sues_sf_for_315_million_alleging/",
-   "comments": 89,
-   "age_days": 0.7,
+   "id": "t3_1ynnfg2",
+   "subreddit": "BayAreaRealEstate",
+   "title": "SF Architect recommendations",
+   "body": "Hello, purchasing a home in SF in the Portola district and hoping to find an architect. Please share any recommendations and your experience with them? Thanks.",
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ynnfg2/sf_architect_recommendations/",
+   "comments": 6,
+   "age_days": 1.4,
    "rule_verdict": "watch",
-   "rule_reasons": [
-    "50+ comments already",
-    "News or article link"
-   ],
-   "neighborhoods": []
-  },
-  {
-   "id": "t3_1yo6s83",
-   "subreddit": "bayarea",
-   "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
-   "body": "",
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1yo6s83/doordash_sues_sf_for_315_million_alleging/",
-   "comments": 40,
-   "age_days": 0.7,
-   "rule_verdict": "watch",
-   "rule_reasons": [
-    "News or article link"
-   ],
-   "neighborhoods": []
+   "rule_reasons": [],
+   "neighborhoods": [
+    "Portola"
+   ]
   },
   {
    "id": "t3_1yo4mn2",
@@ -58,18 +43,33 @@
    ]
   },
   {
-   "id": "t3_1ynnfg2",
-   "subreddit": "BayAreaRealEstate",
-   "title": "SF Architect recommendations",
-   "body": "Hello, purchasing a home in SF in the Portola district and hoping to find an architect. Please share any recommendations and your experience with them? Thanks.",
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ynnfg2/sf_architect_recommendations/",
-   "comments": 6,
-   "age_days": 1.4,
+   "id": "t3_1yo6rwz",
+   "subreddit": "sanfrancisco",
+   "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
+   "body": "",
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yo6rwz/doordash_sues_sf_for_315_million_alleging/",
+   "comments": 89,
+   "age_days": 0.7,
    "rule_verdict": "watch",
-   "rule_reasons": [],
-   "neighborhoods": [
-    "Portola"
-   ]
+   "rule_reasons": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "neighborhoods": []
+  },
+  {
+   "id": "t3_1yo6s83",
+   "subreddit": "bayarea",
+   "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
+   "body": "",
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yo6s83/doordash_sues_sf_for_315_million_alleging/",
+   "comments": 40,
+   "age_days": 0.7,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "News or article link"
+   ],
+   "neighborhoods": []
   }
  ]
 }

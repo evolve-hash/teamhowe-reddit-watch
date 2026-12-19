@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-19T13:56:03+00:00",
+ "last_successful_crawl": "2026-12-19T14:20:34+00:00",
  "posts": {
   "t3_1xauukr": {
    "author": "Dafty_duck",
@@ -9362,7 +9362,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-19T13:55:59+00:00",
+   "last_seen": "2026-12-19T14:20:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10761,7 +10761,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-19T13:55:52+00:00",
+   "last_seen": "2026-12-19T14:20:20+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11529,7 +11529,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-19T13:55:47+00:00",
+   "last_seen": "2026-12-19T14:20:14+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -11602,7 +11602,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-19T13:55:50+00:00",
+   "last_seen": "2026-12-19T14:20:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11663,8 +11663,8 @@
    ],
    "id": "t3_1ynnfg2",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-19T13:55:50+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-19T14:20:18+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -11730,8 +11730,8 @@
    ],
    "id": "t3_1yo4mn2",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-19T13:55:49+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-19T14:20:17+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11836,7 +11836,7 @@
    "id": "t3_1yo6rwz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-19T13:55:40+00:00",
+   "last_seen": "2026-12-19T14:20:08+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11894,8 +11894,8 @@
    ],
    "id": "t3_1yo6s83",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-19T13:55:42+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-19T14:20:10+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11940,71 +11940,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 516.9,
-   "fetch_log": [
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-05T18:08:46+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 120.0,
-   "rate_limited": 5,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "sweeps_this_run": [
-    "open house",
-    "housing market",
-    "property tax",
-    "hoa"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -14116,9 +14051,62 @@
     "rss": 0,
     "safari": 491
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 382,
+   "duration_seconds": 28.8,
+   "fetch_log": [],
+   "fetched": 491,
+   "finished_at": "2026-12-19T14:20:34+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 9,
+   "last_successful_crawl": "2026-12-19T14:20:34+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "down payment",
+    "realtor",
+    "real estate agent",
+    "buying a house"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 491
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 16,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 3,
  "version": 1
 }
