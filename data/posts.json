@@ -1,151 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-17T14:52:35+00:00",
+ "last_successful_crawl": "2026-12-19T13:56:03+00:00",
  "posts": {
-  "t3_1xaasyr": {
-   "author": "ServiceOk1839",
-   "author_url": "https://www.reddit.com/user/ServiceOk1839",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792448011,
-   "domain": "zillow.com",
-   "excerpt": "What would you pay to rent this home? 95118 4 bedroom, 2 bath, 1910 square feet",
-   "external_url": "https://www.zillow.com/homedetails/1567-Glencrest-Dr-San-Jose-CA-95118/19697943_zpid/",
-   "first_seen": "2026-10-20T00:23:22+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "zillow.com",
-    "1910 square feet"
-   ],
-   "id": "t3_1xaasyr",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-20T20:38:02+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xaasyr/rental_home/",
-   "relevance": 12,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "zillow.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "1910 square feet"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "Rental Home",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
-  "t3_1xahynp": {
-   "author": "Imaginary_Truth_3865",
-   "author_url": "https://www.reddit.com/user/Imaginary_Truth_3865",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792468257,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Long story short: I live in Bayview and the area sucks as its right next to a 24/7 gas station thats jumping all the time (not sure why my parents thought it'd be a good idea to buy this home back in 2008). I see some condos for sale and they're more in a reasonable price range for me especially the ones in Daly City. I've lived in...",
-   "external_url": "",
-   "first_seen": "2026-10-20T06:03:50+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buying a condo",
-    "hoa",
-    "hoa fees",
-    "apartments",
-    "east bay",
-    "daly city",
-    "Downtown SF"
-   ],
-   "id": "t3_1xahynp",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-22T23:25:14+00:00",
-   "neighborhoods": [
-    "Downtown SF"
-   ],
-   "out_of_area": [
-    "daly city",
-    "east bay"
-   ],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xahynp/selling_sf_home_and_buying_a_condo_instead/",
-   "relevance": 18,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buying a condo"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "market": {
-     "count": 3,
-     "hits": [
-      "hoa",
-      "hoa fees",
-      "apartments"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Downtown SF"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 1.0
-    },
-    "out_of_area": {
-     "count": 2,
-     "hits": [
-      "east bay",
-      "daly city"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    }
-   },
-   "title": "Selling SF home and buying a condo instead. Thoughts?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1xauukr": {
    "author": "Dafty_duck",
    "author_url": "https://www.reddit.com/user/Dafty_duck",
@@ -9506,7 +9362,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:52:28+00:00",
+   "last_seen": "2026-12-19T13:55:59+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10177,6 +10033,7 @@
    },
    "title": "San Francisco is sabotaging its own comeback. The BUILD Act will help fix that",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -10248,6 +10105,7 @@
    "title": "What do you wish you had known before buying your home in the Bay Area?",
    "triage": [
     "Not clearly San Francisco",
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": true,
@@ -10320,6 +10178,7 @@
    },
    "title": "Is $1,500/month realistic for two friends sharing a room in San Francisco?",
    "triage": [
+    "Older than 10 days",
     "Renter looking for a place"
    ],
    "unplaced": false,
@@ -10902,7 +10761,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:35:45+00:00",
+   "last_seen": "2026-12-19T13:55:52+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11670,7 +11529,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:20:08+00:00",
+   "last_seen": "2026-12-19T13:55:47+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -11743,7 +11602,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:35:43+00:00",
+   "last_seen": "2026-12-19T13:55:50+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11754,7 +11613,7 @@
     "why": "California news article about private listings, already 24 comments and no buyer or seller asking for help.",
     "worth_reply": false
    },
-   "score": 139,
+   "score": 159,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11782,71 +11641,305 @@
    ],
    "unplaced": true,
    "verdict": "watch"
+  },
+  "t3_1ynnfg2": {
+   "author": "TeachMeMrB",
+   "author_url": "https://www.reddit.com/user/TeachMeMrB",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 6,
+   "created_utc": 1797570903,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Hello, purchasing a home in SF in the Portola district and hoping to find an architect. Please share any recommendations and your experience with them? Thanks.",
+   "external_url": "",
+   "first_seen": "2026-12-19T13:55:50+00:00",
+   "flair": "Buying",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "purchasing a home",
+    "Portola"
+   ],
+   "id": "t3_1ynnfg2",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-19T13:55:50+00:00",
+   "neighborhoods": [
+    "Portola"
+   ],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ynnfg2/sf_architect_recommendations/",
+   "relevance": 17,
+   "review": null,
+   "score": 10,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "purchasing a home"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "neighborhoods": {
+     "count": 1,
+     "hits": [
+      "Portola"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 3.0
+    }
+   },
+   "title": "SF Architect recommendations",
+   "triage": [],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yo4mn2": {
+   "author": "DrRealBug",
+   "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 0,
+   "created_utc": 1797623535,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "6 of the 24 open houses in San Francisco this weekend have already cut their asking price at least once. Fewer listings, fewer buyers and more sellers who need it done: that is December. If you only look in spring, you are shopping with everyone else. As the holidays get closer, you will see more sellers who need to sell, and 8 of these...",
+   "external_url": "",
+   "first_seen": "2026-12-19T13:55:49+00:00",
+   "flair": "Area/City Specific",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "asking price",
+    "days on market",
+    "real estate",
+    "$0.80m",
+    "220 square feet",
+    "aptos",
+    "Bernal Heights",
+    "Noe Valley",
+    "Parkside",
+    "Lower Pacific Heights",
+    "Inner Richmond",
+    "Outer Parkside"
+   ],
+   "id": "t3_1yo4mn2",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-19T13:55:49+00:00",
+   "neighborhoods": [
+    "Bernal Heights",
+    "Noe Valley",
+    "Parkside",
+    "Lower Pacific Heights",
+    "Inner Richmond",
+    "Outer Parkside",
+    "Forest Hill",
+    "Pacific Heights",
+    "Haight Ashbury",
+    "Western Addition",
+    "Balboa Terrace",
+    "St. Francis Wood"
+   ],
+   "out_of_area": [
+    "aptos"
+   ],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yo4mn2/open_houses_dec_1920_san_francisco_lower_pacific/",
+   "relevance": 21,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "real estate"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 12,
+     "hits": [
+      "Bernal Heights",
+      "Noe Valley",
+      "Parkside",
+      "Lower Pacific Heights",
+      "Inner Richmond",
+      "Outer Parkside",
+      "Forest Hill",
+      "Pacific Heights"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    },
+    "out_of_area": {
+     "count": 1,
+     "hits": [
+      "aptos"
+     ],
+     "label": "Outside Team Howe's area",
+     "points": 0.0
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "$0.80m",
+      "220 square feet"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    },
+    "transaction": {
+     "count": 2,
+     "hits": [
+      "asking price",
+      "days on market"
+     ],
+     "label": "Transaction mechanics",
+     "points": 8.8
+    }
+   },
+   "title": "Open Houses Dec 19-20: San Francisco: Lower Pacific Heights, Noe Valley, Western Addition, Outer Parkside, Visitacion Valley",
+   "triage": [
+    "Roundup or data post"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yo6rwz": {
+   "author": "UberDrive",
+   "author_url": "https://www.reddit.com/user/UberDrive",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 89,
+   "created_utc": 1797629225,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/tech/article/sf-doordash-lawsuit-22588002.php",
+   "first_seen": "2026-12-19T13:55:39+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "sfchronicle.com",
+    "$31.5 million"
+   ],
+   "id": "t3_1yo6rwz",
+   "is_lead": false,
+   "is_new": false,
+   "last_seen": "2026-12-19T13:55:40+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yo6rwz/doordash_sues_sf_for_315_million_alleging/",
+   "relevance": 12,
+   "review": null,
+   "score": 85,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$31.5 million"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yo6s83": {
+   "author": "UberDrive",
+   "author_url": "https://www.reddit.com/user/UberDrive",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 40,
+   "created_utc": 1797629250,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/tech/article/sf-doordash-lawsuit-22588002.php",
+   "first_seen": "2026-12-19T13:55:42+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com",
+    "$31.5 million"
+   ],
+   "id": "t3_1yo6s83",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-19T13:55:42+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yo6s83/doordash_sues_sf_for_315_million_alleging/",
+   "relevance": 18,
+   "review": null,
+   "score": 129,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$31.5 million"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
+   "triage": [
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 416.5,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FOaklandCA%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/OaklandCA/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-05T09:13:00+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "SFHousing",
-    "OaklandCA"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "SFHousing",
-    "OaklandCA"
-   ],
-   "sweeps_this_run": [
-    "first time home buyer",
-    "condo",
-    "tenants in common",
-    "mortgage"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -13970,9 +14063,62 @@
     "rss": 0,
     "safari": 0
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 382,
+   "duration_seconds": 25.2,
+   "fetch_log": [],
+   "fetched": 491,
+   "finished_at": "2026-12-19T13:56:03+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 9,
+   "last_successful_crawl": "2026-12-19T13:56:03+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 4,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 2,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "hoa",
+    "should i buy",
+    "rent vs buy",
+    "escrow"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 491
+   }
   }
  ],
- "subreddit_cursor": 2,
- "sweep_cursor": 12,
+ "subreddit_cursor": 4,
+ "sweep_cursor": 16,
  "version": 1
 }

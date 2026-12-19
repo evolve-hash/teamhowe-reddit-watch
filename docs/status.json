@@ -1,19 +1,15 @@
 {
- "generated_at": "2026-12-18T14:56:24+00:00",
+ "generated_at": "2026-12-19T13:56:03+00:00",
  "last_run": {
-  "subreddits_ok": 0,
+  "subreddits_ok": 10,
   "subreddits_failed": [
-   "sanfrancisco",
-   "AskSF",
-   "SFBayHousing",
-   "BayAreaRealEstate",
-   "bayarea",
-   "sanfranciscohousing"
+   "sanfranciscohousing",
+   "marincounty"
   ],
-  "fetched": 0,
-  "considered": 0,
-  "kept": 0,
-  "new": 0,
+  "fetched": 491,
+  "considered": 382,
+  "kept": 9,
+  "new": 4,
   "hot": 2,
   "leads": 1,
   "transport_counts": {
@@ -21,51 +17,40 @@
    "old_html": 0,
    "old_search": 0,
    "pullpush": 0,
-   "safari": 0
+   "safari": 491
   },
-  "mode": "network",
+  "mode": "safari",
   "sweeps_this_run": [
-   "mortgage",
-   "open house",
-   "housing market",
-   "property tax"
+   "hoa",
+   "should i buy",
+   "rent vs buy",
+   "escrow"
   ],
   "subreddits_this_run": [
    "sanfrancisco",
    "AskSF",
+   "bayarea",
    "SFBayHousing",
    "BayAreaRealEstate",
-   "bayarea",
-   "sanfranciscohousing"
+   "sanfranciscohousing",
+   "SFHousing",
+   "OaklandCA",
+   "marincounty",
+   "SouthBay",
+   "RealEstate",
+   "FirstTimeHomeBuyer"
   ],
   "subreddits_configured": 12,
   "new_worth_reply": 0,
-  "pruned": 3,
-  "duration_seconds": 1705.2,
-  "finished_at": "2026-12-18T14:56:24+00:00",
+  "pruned": 2,
+  "duration_seconds": 25.2,
+  "finished_at": "2026-12-19T13:56:03+00:00",
   "blocked_hosts": {},
-  "rate_limited": 1,
-  "rate_limit_wait_seconds": 20.0,
-  "fetch_log": [
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-   "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-   "URLError https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fr%2FAskSF%2Fnew%2F%3Flimit%3D100",
-   "URLError https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fsearch%2F%3Fq%3Dsubreddit%253AAskSF%2Bopen%2Bhouse%26sort%3Dnew%26t%3Dmonth%26restrict_sr%3Don",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-   "URLError https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fold.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F%3Flimit%3D100",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-   "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
-   "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-  ],
+  "rate_limited": 0,
+  "rate_limit_wait_seconds": 0.0,
+  "fetch_log": [],
   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-  "healthy": false,
-  "last_successful_crawl": "2026-12-17T14:52:35+00:00"
+  "healthy": true,
+  "last_successful_crawl": "2026-12-19T13:56:03+00:00"
  }
 }
