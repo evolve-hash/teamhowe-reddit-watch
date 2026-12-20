@@ -1,67 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-20T14:20:54+00:00",
+ "last_successful_crawl": "2026-12-20T17:25:05+00:00",
  "posts": {
-  "t3_1xbqkb5": {
-   "author": "Inner-Commercial-398",
-   "author_url": "https://www.reddit.com/user/Inner-Commercial-398",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792597195,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Technically, I make 220 K but 15 K goes to pension. The pension is nice and should cover most retirement expenses with Social Security covering the rest. I am 35 years old. I have 300 K in retirement accounts in 100 K equity in a house that’s currently rented out to someone. That house cash flow flows negative $600 dollars per month. I...",
-   "external_url": "",
-   "first_seen": "2026-10-21T19:22:52+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "closing costs",
-    "down payment",
-    "$205,000"
-   ],
-   "id": "t3_1xbqkb5",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-05T22:01:19+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xbqkb5/am_i_crazy_to_buy_million_dollar_house_on_a/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$205,000"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    },
-    "transaction": {
-     "count": 2,
-     "hits": [
-      "closing costs",
-      "down payment"
-     ],
-     "label": "Transaction mechanics",
-     "points": 8.8
-    }
-   },
-   "title": "Am I crazy to buy million dollar house on a single $205,000 salary?",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
   "t3_1xc1nw6": {
    "author": "huckleberry-pie123",
    "author_url": "https://www.reddit.com/user/huckleberry-pie123",
@@ -8744,7 +8684,7 @@
    "id": "t3_1y8nhwo",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:35:42+00:00",
+   "last_seen": "2026-12-20T17:24:47+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -8876,7 +8816,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:35:49+00:00",
+   "last_seen": "2026-12-20T17:24:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8931,7 +8871,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:49+00:00",
+   "last_seen": "2026-12-20T17:24:58+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8998,7 +8938,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:20:12+00:00",
+   "last_seen": "2026-12-20T17:24:46+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -9365,12 +9305,12 @@
    "city_unknown": false,
    "comments": 6,
    "created_utc": 1796608306,
-   "domain": "kqed.org",
+   "domain": "self.BayAreaRealEstate",
    "excerpt": "",
-   "external_url": "https://www.kqed.org/news/12112362/tensions-build-as-proposal-to-cut-san-francisco-real-estate-transfer-tax-moves-forward",
+   "external_url": "",
    "first_seen": "2026-12-08T16:22:43+00:00",
-   "flair": "San Francisco",
-   "found_via": null,
+   "flair": "",
+   "found_via": "selling",
    "has_body": false,
    "hits": [
     "real estate",
@@ -9379,7 +9319,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-17T14:35:46+00:00",
+   "last_seen": "2026-12-20T17:24:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9413,8 +9353,7 @@
    },
    "title": "Tensions Build as Proposal to Cut San Francisco Real Estate Transfer Tax Moves Forward",
    "triage": [
-    "Older than 10 days",
-    "News or article link"
+    "Older than 10 days"
    ],
    "unplaced": false,
    "verdict": "watch"
@@ -9934,6 +9873,7 @@
    },
    "title": "Anthropic and OpenAI headline $240M pledge to build housing in SF",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -9996,6 +9936,7 @@
    },
    "title": "Moving from LA to SF",
    "triage": [
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": false,
@@ -10332,7 +10273,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:42+00:00",
+   "last_seen": "2026-12-20T17:24:50+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11100,7 +11041,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:36+00:00",
+   "last_seen": "2026-12-20T17:24:02+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -11173,7 +11114,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:40+00:00",
+   "last_seen": "2026-12-20T17:24:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11184,7 +11125,7 @@
     "why": "California news article about private listings, already 24 comments and no buyer or seller asking for help.",
     "worth_reply": false
    },
-   "score": 159,
+   "score": 164,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11213,6 +11154,122 @@
    "unplaced": true,
    "verdict": "watch"
   },
+  "t3_1yn6pof": {
+   "author": "LosIsosceles",
+   "author_url": "https://www.reddit.com/user/LosIsosceles",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 180,
+   "created_utc": 1797524599,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/opinion/openforum/article/castro-historic-district-nimby-22561401.php",
+   "first_seen": "2026-12-20T17:23:48+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "nimby",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yn6pof",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-20T17:23:48+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn6pof/turning_parts_of_the_castro_into_a_landmark/",
+   "relevance": 13,
+   "review": null,
+   "score": 80,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "nimby"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "Turning parts of the Castro into a landmark district is an insult to the LGBTQ community",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yn7a4x": {
+   "author": "drkrueger",
+   "author_url": "https://www.reddit.com/user/drkrueger",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 123,
+   "created_utc": 1797525992,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/sf/article/mayor-lurie-affordability-crisis-housing-22573181.php",
+   "first_seen": "2026-12-20T17:23:47+00:00",
+   "flair": "Crime",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yn7a4x",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-20T17:23:47+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn7a4x/daniel_lurie_says_he_wants_to_make_sf_more/",
+   "relevance": 13,
+   "review": null,
+   "score": 86,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "Daniel Lurie says he wants to make S.F. more affordable. It’s one of his biggest vulnerabilities",
+   "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
   "t3_1ynnfg2": {
    "author": "TeachMeMrB",
    "author_url": "https://www.reddit.com/user/TeachMeMrB",
@@ -11235,7 +11292,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:40+00:00",
+   "last_seen": "2026-12-20T17:24:48+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -11302,7 +11359,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:39+00:00",
+   "last_seen": "2026-12-20T17:24:47+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11324,7 +11381,7 @@
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yo4mn2/open_houses_dec_1920_san_francisco_lower_pacific/",
    "relevance": 21,
    "review": null,
-   "score": 0,
+   "score": 1,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -11391,7 +11448,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 89,
+   "comments": 105,
    "created_utc": 1797629225,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -11407,14 +11464,14 @@
    "id": "t3_1yo6rwz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:29+00:00",
+   "last_seen": "2026-12-20T17:23:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yo6rwz/doordash_sues_sf_for_315_million_alleging/",
    "relevance": 12,
    "review": null,
-   "score": 85,
+   "score": 110,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -11449,7 +11506,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 40,
+   "comments": 50,
    "created_utc": 1797629250,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -11466,14 +11523,14 @@
    "id": "t3_1yo6s83",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T14:20:31+00:00",
+   "last_seen": "2026-12-20T17:24:00+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yo6s83/doordash_sues_sf_for_315_million_alleging/",
    "relevance": 18,
    "review": null,
-   "score": 129,
+   "score": 160,
    "sources": "safari",
    "subreddit": "bayarea",
    "tiers": {
@@ -11504,6 +11561,121 @@
    },
    "title": "DoorDash sues SF for $31.5 million, alleging ‘unlawful’ taxes",
    "triage": [
+    "50+ comments already",
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yp4ibf": {
+   "author": "Party-Belt-3624",
+   "author_url": "https://www.reddit.com/user/Party-Belt-3624",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 10,
+   "created_utc": 1797735221,
+   "domain": "i.redd.it",
+   "excerpt": "",
+   "external_url": "https://i.redd.it/8iy9zubgpm8i1.jpeg",
+   "first_seen": "2026-12-20T17:23:44+00:00",
+   "flair": "Pic / Video",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "victorian",
+    "Hayes Valley"
+   ],
+   "id": "t3_1yp4ibf",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-20T17:23:44+00:00",
+   "neighborhoods": [
+    "Hayes Valley"
+   ],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yp4ibf/italianate_victorian_on_page_street_hayes_valley/",
+   "relevance": 11,
+   "review": null,
+   "score": 323,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "neighborhoods": {
+     "count": 1,
+     "hits": [
+      "Hayes Valley"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 3.0
+    },
+    "sf_specific": {
+     "count": 1,
+     "hits": [
+      "victorian"
+     ],
+     "label": "SF-specific real estate signals",
+     "points": 8.0
+    }
+   },
+   "title": "Italianate Victorian on Page Street, Hayes Valley",
+   "triage": [],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yp6ltv": {
+   "author": "Okbro24",
+   "author_url": "https://www.reddit.com/user/Okbro24",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 5,
+   "created_utc": 1797742547,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/sf/article/parkmerced-apartment-complex-san-francisco-22584065.php",
+   "first_seen": "2026-12-20T17:23:55+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1yp6ltv",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-20T17:23:55+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yp6ltv/rentcontrolled_parkmerced_residents_face_mold/",
+   "relevance": 13,
+   "review": null,
+   "score": 26,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "Rent-controlled Parkmerced residents face mold, hazards; SF asks courts for help",
+   "triage": [
     "News or article link"
    ],
    "unplaced": false,
@@ -11511,68 +11683,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 338.2,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fbayarea%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/bayarea/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfranciscohousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfranciscohousing/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-06T07:41:27+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "bayarea",
-    "sanfranciscohousing"
-   ],
-   "sweeps_this_run": [
-    "realtor",
-    "real estate agent",
-    "buying a house",
-    "selling my house"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -13666,9 +13776,63 @@
     "rss": 0,
     "safari": 491
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 557,
+   "duration_seconds": 81.2,
+   "fetch_log": [],
+   "fetched": 766,
+   "finished_at": "2026-12-20T17:25:05+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 16,
+   "last_successful_crawl": "2026-12-20T17:25:05+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 4,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 1,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "SFHousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 9,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "tenants in common",
+    "mortgage",
+    "open house",
+    "housing market"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 766
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 7,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 11,
  "version": 1
 }
