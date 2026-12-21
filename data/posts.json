@@ -1,115 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-20T17:25:05+00:00",
+ "last_successful_crawl": "2026-12-21T14:35:21+00:00",
  "posts": {
-  "t3_1xc1nw6": {
-   "author": "huckleberry-pie123",
-   "author_url": "https://www.reddit.com/user/huckleberry-pie123",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792622176,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Are preemptive offers a good idea from the buyer side? Does it help cut out the competition? Or are you more likely to just provide the listing agent a bargaining chip?",
-   "external_url": "",
-   "first_seen": "2026-10-21T23:22:52+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "listing agent"
-   ],
-   "id": "t3_1xc1nw6",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-06T18:00:15+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xc1nw6/preemptive_offers_in_sf/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "listing agent"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    }
-   },
-   "title": "Preemptive offers in SF",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xc5vmp": {
-   "author": "Queasy-Ad2193",
-   "author_url": "https://www.reddit.com/user/Queasy-Ad2193",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792633970,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Hey everyone, I’m in my 30s, based in the Bay Area, and have about six years of experience in renovation project management, mainly in multifamily housing. I currently make around 130k. I’m more like owner’s rep managing general contractors. My work involves managing renovation schedules, budgets, change orders,,, materials and project...",
-   "external_url": "",
-   "first_seen": "2026-10-22T04:50:39+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "housing",
-    "renovation",
-    "$200k"
-   ],
-   "id": "t3_1xc5vmp",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-07T10:14:26+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xc5vmp/multifamily_reno_project_manager_making_130_k_how/",
-   "relevance": 12,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "housing",
-      "renovation"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$200k"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "Multifamily reno project manager making 130 K, how do I make 200 K?",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
   "t3_1xcmahi": {
    "author": "ary31415",
    "author_url": "https://www.reddit.com/user/ary31415",
@@ -8816,7 +8708,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:51+00:00",
+   "last_seen": "2026-12-21T14:35:08+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8871,7 +8763,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:58+00:00",
+   "last_seen": "2026-12-21T14:35:15+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8938,7 +8830,7 @@
    "id": "t3_1ya87wp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:46+00:00",
+   "last_seen": "2026-12-21T14:35:00+00:00",
    "neighborhoods": [
     "Hayes Valley",
     "Duboce Triangle",
@@ -9319,7 +9211,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:51+00:00",
+   "last_seen": "2026-12-21T14:35:08+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9998,6 +9890,7 @@
    },
    "title": "OpenAI, Anthropic back housing fund aiming to unlock 2,500 S.F. homes in three years",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -10060,6 +9953,7 @@
    },
    "title": "S.F. developers say they’re close to building thousands of homes, if this tax cut passes",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -10122,6 +10016,7 @@
    },
    "title": "Best tenant rights lawyer in SF",
    "triage": [
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": false,
@@ -10184,7 +10079,9 @@
     }
    },
    "title": "Know any DAHLIA Housing Lottery Winners?",
-   "triage": [],
+   "triage": [
+    "Older than 10 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -10207,7 +10104,7 @@
     "first time home buyer"
    ],
    "id": "t3_1yi2049",
-   "is_lead": true,
+   "is_lead": false,
    "is_new": false,
    "last_seen": "2026-12-13T14:40:53+00:00",
    "neighborhoods": [],
@@ -10236,10 +10133,11 @@
    "title": "First time home buyer",
    "triage": [
     "Not clearly San Francisco",
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": true,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1yidnh5": {
    "author": "DrRealBug",
@@ -10273,7 +10171,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:50+00:00",
+   "last_seen": "2026-12-21T14:35:08+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11041,7 +10939,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:02+00:00",
+   "last_seen": "2026-12-21T14:34:57+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -11114,7 +11012,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:48+00:00",
+   "last_seen": "2026-12-21T14:35:06+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11175,8 +11073,8 @@
    ],
    "id": "t3_1yn6pof",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-20T17:23:48+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-21T14:31:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11233,8 +11131,8 @@
    ],
    "id": "t3_1yn7a4x",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-20T17:23:47+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-21T14:31:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11292,7 +11190,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:48+00:00",
+   "last_seen": "2026-12-21T14:35:01+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -11359,7 +11257,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:47+00:00",
+   "last_seen": "2026-12-21T14:35:00+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11464,7 +11362,7 @@
    "id": "t3_1yo6rwz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:23:46+00:00",
+   "last_seen": "2026-12-21T14:31:40+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11523,7 +11421,7 @@
    "id": "t3_1yo6s83",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-20T17:24:00+00:00",
+   "last_seen": "2026-12-21T14:34:54+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11588,8 +11486,8 @@
    ],
    "id": "t3_1yp4ibf",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-20T17:23:44+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-21T14:31:39+00:00",
    "neighborhoods": [
     "Hayes Valley"
    ],
@@ -11645,8 +11543,8 @@
    ],
    "id": "t3_1yp6ltv",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-20T17:23:55+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-21T14:34:50+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11683,68 +11581,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 332.3,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FOaklandCA%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/OaklandCA/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-06T17:16:02+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 0,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "SFHousing",
-    "OaklandCA"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "SFHousing",
-    "OaklandCA"
-   ],
-   "sweeps_this_run": [
-    "home prices",
-    "first time home buyer",
-    "condo",
-    "tenants in common"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -13830,9 +13666,63 @@
     "rss": 0,
     "safari": 766
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 550,
+   "duration_seconds": 222.9,
+   "fetch_log": [],
+   "fetched": 766,
+   "finished_at": "2026-12-21T14:35:21+00:00",
+   "healthy": true,
+   "hot": 1,
+   "kept": 15,
+   "last_successful_crawl": "2026-12-21T14:35:21+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 2,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "SFHousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 9,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "property tax",
+    "hoa",
+    "should i buy",
+    "rent vs buy"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 766
+   }
   }
  ],
- "subreddit_cursor": 2,
- "sweep_cursor": 11,
+ "subreddit_cursor": 4,
+ "sweep_cursor": 15,
  "version": 1
 }
