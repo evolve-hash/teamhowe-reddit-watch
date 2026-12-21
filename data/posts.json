@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-21T14:35:21+00:00",
+ "last_successful_crawl": "2026-12-21T14:46:24+00:00",
  "posts": {
   "t3_1xcmahi": {
    "author": "ary31415",
@@ -8708,7 +8708,7 @@
    "id": "t3_1y9hvgg",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-21T14:35:08+00:00",
+   "last_seen": "2026-12-21T14:46:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8763,7 +8763,7 @@
    "id": "t3_1ya5ejb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-21T14:35:15+00:00",
+   "last_seen": "2026-12-21T14:46:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10091,7 +10091,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 51,
+   "comments": 66,
    "created_utc": 1796961246,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "",
@@ -10106,7 +10106,7 @@
    "id": "t3_1yi2049",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-13T14:40:53+00:00",
+   "last_seen": "2026-12-21T14:46:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10117,7 +10117,7 @@
     "why": "First-time Bay Area home buyer asking for guidance, city not named so it could be SF, though the thread already has 51 comments.",
     "worth_reply": true
    },
-   "score": 7,
+   "score": 13,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -10939,7 +10939,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-21T14:34:57+00:00",
+   "last_seen": "2026-12-21T14:46:07+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -11528,7 +11528,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 5,
+   "comments": 32,
    "created_utc": 1797742547,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -11544,14 +11544,14 @@
    "id": "t3_1yp6ltv",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-21T14:34:50+00:00",
+   "last_seen": "2026-12-21T14:46:03+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yp6ltv/rentcontrolled_parkmerced_residents_face_mold/",
    "relevance": 13,
    "review": null,
-   "score": 26,
+   "score": 62,
    "sources": "safari",
    "subreddit": "bayarea",
    "tiers": {
@@ -11581,68 +11581,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 326.4,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-06T23:28:45+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 3,
-   "rate_limit_wait_seconds": 20.0,
-   "rate_limited": 1,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "sweeps_this_run": [
-    "mortgage",
-    "open house",
-    "housing market",
-    "property tax"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -13720,9 +13658,62 @@
     "rss": 0,
     "safari": 766
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 438,
+   "duration_seconds": 31.5,
+   "fetch_log": [],
+   "fetched": 657,
+   "finished_at": "2026-12-21T14:46:24+00:00",
+   "healthy": true,
+   "hot": 1,
+   "kept": 5,
+   "last_successful_crawl": "2026-12-21T14:46:24+00:00",
+   "leads": 0,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "escrow",
+    "down payment",
+    "realtor",
+    "real estate agent"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 657
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 15,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 2,
  "version": 1
 }
