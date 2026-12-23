@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-16T15:12:34Z",
+ "updated_at": "2026-12-21T15:02:23Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -223,6 +223,54 @@
    "kind": "news",
    "why": "California news article about private listings, already 24 comments and no buyer or seller asking for help.",
    "reviewed_at": "2026-12-16T15:12:34Z"
+  },
+  "t3_1yn6pof": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Opinion thread about a Castro landmark district; local news debate, not a buy or sell decision.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1yn7a4x": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News article on Mayor Lurie and affordability; heavy debate, not a real estate decision.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1ynnfg2": {
+   "worth_reply": true,
+   "kind": "buyer",
+   "why": "Buyer purchasing a home in Portola asking for architect recommendations, only 6 comments so far. A chance to help with trusted vendors.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1yo4mn2": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Another agent's open house roundup and promotion, no person deciding anything.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1yo6rwz": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News about DoorDash suing SF over taxes, not real estate.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1yo6s83": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Same DoorDash lawsuit news in r/bayarea, not real estate.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1yp4ibf": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Photo post of a Hayes Valley Victorian with no question or decision.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1yp6ltv": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News about Parkmerced renters and mold, a tenant issue rather than a buy or sell decision.",
+   "reviewed_at": "2026-12-21T15:02:23Z"
   }
  }
 }

@@ -2,328 +2,6 @@
  "alerted": {},
  "last_successful_crawl": "2026-12-21T14:46:24+00:00",
  "posts": {
-  "t3_1xcmahi": {
-   "author": "ary31415",
-   "author_url": "https://www.reddit.com/user/ary31415",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792684209,
-   "domain": "nytimes.com",
-   "excerpt": "",
-   "external_url": "https://www.nytimes.com/2026/10/21/us/san-francisco-cost-living-affordable-housing.html?unlocked_article_code=1.KlE.gwrC.f5OI5DTB5ak4&smid=nytcore-ios-share",
-   "first_seen": "2026-10-22T20:07:42+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "$325,000"
-   ],
-   "id": "t3_1xcmahi",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-24T23:16:18+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xcmahi/in_san_francisco_a_family_earning_325000/",
-   "relevance": 11,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$325,000"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "In San Francisco, a Family Earning $325,000 Qualifies for Government Aid (Gift Article)",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xd5nsu": {
-   "author": "Total-Business7070",
-   "author_url": "https://www.reddit.com/user/Total-Business7070",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792734286,
-   "domain": "self.SFBayHousing",
-   "excerpt": "Here is a sample of rentals listed in the last day: Rincon Hill, studio, ~500 sqft, ~$3,500/month, in-unit laundry, parking, available now Crocker Amazon, 1 bed, ~600 sqft, ~$2,900/month, shared laundry, parking included, available Nov 1 North Beach, 2 bed, ~$5,600/month, in-unit laundry, no parking, available now Dolores Heights, 3 bed,...",
-   "external_url": "",
-   "first_seen": "2026-10-23T19:15:13+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "apartments",
-    "landlord",
-    "500 sqft",
-    "Eureka Valley / Dolores Heights",
-    "Crocker Amazon",
-    "North Beach"
-   ],
-   "id": "t3_1xd5nsu",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-13T00:27:25+00:00",
-   "neighborhoods": [
-    "Eureka Valley / Dolores Heights",
-    "Crocker Amazon",
-    "North Beach"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xd5nsu/sf_apartments_listed_this_week_updated_daily/",
-   "relevance": 17,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "SFBayHousing",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "apartments",
-      "landlord"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "neighborhoods": {
-     "count": 3,
-     "hits": [
-      "Eureka Valley / Dolores Heights",
-      "Crocker Amazon",
-      "North Beach"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 4.5
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "500 sqft"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "SF Apartments Listed This Week (Updated Daily!)",
-   "triage": [
-    "Older than 10 days",
-    "Renter looking for a place"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xd9s08": {
-   "author": "noodlekrebs",
-   "author_url": "https://www.reddit.com/user/noodlekrebs",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792749358,
-   "domain": "self.AskSF",
-   "excerpt": "I’m considering moving to SF for a job opportunity and would appreciate some perspective from people who know the city well. For context, I'd be moving down for a banking-related role. I currently make $110k in Dallas and pay around $1,750/month in housing. The opportunity in SF would pay around $170k. I’m trying to get a better sense of...",
-   "external_url": "",
-   "first_seen": "2026-10-23T10:05:00+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "moving to sf",
-    "housing",
-    "$110k"
-   ],
-   "id": "t3_1xd9s08",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-28T16:05:14+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1xd9s08/considering_a_move_from_dallas_to_sf_looking_for/",
-   "relevance": 19,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "AskSF",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$110k"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    },
-    "relocation": {
-     "count": 1,
-     "hits": [
-      "moving to sf"
-     ],
-     "label": "Moving to the area",
-     "points": 8.0
-    }
-   },
-   "title": "Considering a move from Dallas to SF — looking for honest advice",
-   "triage": [
-    "Older than 10 days",
-    "Renter looking for a place"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xdg9tw": {
-   "author": "sfgate",
-   "author_url": "https://www.reddit.com/user/sfgate",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792767254,
-   "domain": "sfgate.com",
-   "excerpt": "",
-   "external_url": "https://www.sfgate.com/realestate/article/sf-verdier-mansion-listing-22488220.php",
-   "first_seen": "2026-10-23T15:05:11+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "sfgate.com",
-    "$25m"
-   ],
-   "id": "t3_1xdg9tw",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-26T06:15:59+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xdg9tw/this_25m_san_francisco_mansion_has_been_an_opium/",
-   "relevance": 12,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfgate.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$25m"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "This $25M San Francisco mansion has been an opium den, a brothel, an officers’ club and a Netflix filming location",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xdiofb": {
-   "author": "AcademicSand1034",
-   "author_url": "https://www.reddit.com/user/AcademicSand1034",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792772608,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/politics/article/scott-wiener-connie-chan-housing-22463501.php?utm_content=hed&sid=630f83c1ebb896623d0c6542&ss=A&st_rid=9b94397b-8613-4b79-b54f-61776d055201&utm_source=newsletter&utm_medium=email&utm_term=headlines&utm_campaign=sfc_morningfix",
-   "first_seen": "2026-10-23T19:14:39+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "yimby",
-    "nimby",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1xdiofb",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-26T06:15:59+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xdiofb/do_chan_and_wiener_nimby_or_yimby_records_heres/",
-   "relevance": 16,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 3,
-     "hits": [
-      "housing",
-      "yimby",
-      "nimby"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    }
-   },
-   "title": "Do Chan and Wiener 'NIMBY' or ‘YIMBY’ records? Here’s the data",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1xef8q1": {
    "author": "bloobityblurp",
    "author_url": "https://www.reddit.com/user/bloobityblurp",
@@ -10253,6 +9931,7 @@
    },
    "title": "Open Houses Dec 12-13: San Francisco: Haight-Ashbury, Bernal Heights, Inner Richmond, Central Richmond, Visitacion Valley",
    "triage": [
+    "Older than 10 days",
     "Roundup or data post"
    ],
    "unplaced": false,
@@ -10315,6 +9994,7 @@
    "title": "Anthropic, OpenAI employees want to build family compounds in the Bay Area with their newfound wealth, often with $10M–$20M budgets",
    "triage": [
     "Not clearly San Francisco",
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -10379,6 +10059,7 @@
    },
    "title": "SF advances affordable housing site redevelopment",
    "triage": [
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10440,6 +10121,7 @@
    },
    "title": "Fed’s interest-rate hike makes S.F. housing harder to build, developers say",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -10503,11 +10185,12 @@
    "title": "Board of Supervisors approves BUILD Act to cut real estate transfer tax",
    "triage": [
     "Not clearly San Francisco",
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
    "unplaced": true,
-   "verdict": "hot"
+   "verdict": "watch"
   },
   "t3_1yiv4oc": {
    "author": "bloobityblurp",
@@ -10570,6 +10253,7 @@
    },
    "title": "S.F. police investigate fatal shooting involving federal officer [Outer Sunset]",
    "triage": [
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -10663,6 +10347,7 @@
    },
    "title": "I Beat My $11.5B Landlord",
    "triage": [
+    "Older than 10 days",
     "50+ comments already"
    ],
    "unplaced": false,
@@ -10723,7 +10408,9 @@
     }
    },
    "title": "How to get my LL to remodel the kitchen?",
-   "triage": [],
+   "triage": [
+    "Older than 10 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -10794,6 +10481,7 @@
    },
    "title": "Hostage situation at San Francisco home ends in police shooting, woman’s death",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -10859,6 +10547,7 @@
    "title": "What It's Like to Be a Renter in America's Hottest Housing Market",
    "triage": [
     "Not clearly San Francisco",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -10910,7 +10599,9 @@
     }
    },
    "title": "Septum nose rings",
-   "triage": [],
+   "triage": [
+    "Older than 10 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -11080,7 +10771,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn6pof/turning_parts_of_the_castro_into_a_landmark/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "Opinion thread about a Castro landmark district; local news debate, not a buy or sell decision.",
+    "worth_reply": false
+   },
    "score": 80,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -11138,7 +10833,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yn7a4x/daniel_lurie_says_he_wants_to_make_sf_more/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News article on Mayor Lurie and affordability; heavy debate, not a real estate decision.",
+    "worth_reply": false
+   },
    "score": 86,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -11188,7 +10887,7 @@
     "Portola"
    ],
    "id": "t3_1ynnfg2",
-   "is_lead": false,
+   "is_lead": true,
    "is_new": false,
    "last_seen": "2026-12-21T14:35:01+00:00",
    "neighborhoods": [
@@ -11198,7 +10897,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ynnfg2/sf_architect_recommendations/",
    "relevance": 17,
-   "review": null,
+   "review": {
+    "kind": "buyer",
+    "why": "Buyer purchasing a home in Portola asking for architect recommendations, only 6 comments so far. A chance to help with trusted vendors.",
+    "worth_reply": true
+   },
    "score": 10,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
@@ -11223,7 +10926,7 @@
    "title": "SF Architect recommendations",
    "triage": [],
    "unplaced": false,
-   "verdict": "watch"
+   "verdict": "hot"
   },
   "t3_1yo4mn2": {
    "author": "DrRealBug",
@@ -11278,7 +10981,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yo4mn2/open_houses_dec_1920_san_francisco_lower_pacific/",
    "relevance": 21,
-   "review": null,
+   "review": {
+    "kind": "other",
+    "why": "Another agent's open house roundup and promotion, no person deciding anything.",
+    "worth_reply": false
+   },
    "score": 1,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
@@ -11368,7 +11075,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yo6rwz/doordash_sues_sf_for_315_million_alleging/",
    "relevance": 12,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News about DoorDash suing SF over taxes, not real estate.",
+    "worth_reply": false
+   },
    "score": 110,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -11427,7 +11138,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yo6s83/doordash_sues_sf_for_315_million_alleging/",
    "relevance": 18,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "Same DoorDash lawsuit news in r/bayarea, not real estate.",
+    "worth_reply": false
+   },
    "score": 160,
    "sources": "safari",
    "subreddit": "bayarea",
@@ -11495,7 +11210,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yp4ibf/italianate_victorian_on_page_street_hayes_valley/",
    "relevance": 11,
-   "review": null,
+   "review": {
+    "kind": "other",
+    "why": "Photo post of a Hayes Valley Victorian with no question or decision.",
+    "worth_reply": false
+   },
    "score": 323,
    "sources": "safari",
    "subreddit": "sanfrancisco",
@@ -11550,7 +11269,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yp6ltv/rentcontrolled_parkmerced_residents_face_mold/",
    "relevance": 13,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News about Parkmerced renters and mold, a tenant issue rather than a buy or sell decision.",
+    "worth_reply": false
+   },
    "score": 62,
    "sources": "safari",
    "subreddit": "bayarea",
@@ -11581,69 +11304,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 388.5,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-07T08:21:32+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 40.0,
-   "rate_limited": 2,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "hoa",
-    "should i buy",
-    "rent vs buy",
-    "escrow"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 0,
@@ -13711,9 +13371,74 @@
     "rss": 0,
     "safari": 657
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 0,
+   "duration_seconds": 4376.5,
+   "fetch_log": [
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 429 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FRealEstate%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/RealEstate/new/.rss?limit=100",
+    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FFirstTimeHomeBuyer%2Fnew%2F.rss%3Flimit%3D100",
+    "HTTP 404 https://www.reddit.com/r/FirstTimeHomeBuyer/new/.rss?limit=100"
+   ],
+   "fetched": 0,
+   "finished_at": "2026-12-23T15:48:54+00:00",
+   "healthy": false,
+   "hot": 1,
+   "kept": 0,
+   "last_successful_crawl": "2026-12-21T14:46:24+00:00",
+   "leads": 1,
+   "mode": "network",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 5,
+   "rate_limit_wait_seconds": 20.0,
+   "rate_limited": 1,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "subreddits_ok": 0,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "buying a house",
+    "selling my house",
+    "home prices",
+    "first time home buyer"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 0
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 2,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 6,
  "version": 1
 }
