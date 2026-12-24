@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-24T14:27:26+00:00",
+ "last_successful_crawl": "2026-12-24T15:14:58+00:00",
  "posts": {
   "t3_1xf71y8": {
    "author": "ncsudrn",
@@ -8687,7 +8687,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:15+00:00",
+   "last_seen": "2026-12-24T15:14:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8943,7 +8943,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:14+00:00",
+   "last_seen": "2026-12-24T15:14:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9648,7 +9648,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:14+00:00",
+   "last_seen": "2026-12-24T15:14:30+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -10429,7 +10429,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:07+00:00",
+   "last_seen": "2026-12-24T15:14:24+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -10504,7 +10504,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:11+00:00",
+   "last_seen": "2026-12-24T15:14:28+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10690,7 +10690,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:10+00:00",
+   "last_seen": "2026-12-24T15:14:28+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -10761,7 +10761,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:10+00:00",
+   "last_seen": "2026-12-24T15:14:27+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11109,7 +11109,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 65,
+   "comments": 66,
    "created_utc": 1797803658,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Before Prop 19 a child could inherit a rental property from the parents and the property taxes could stay the same. Now the property would be reassessed to market price and the property taxes could go up thousands of dollars. That will either be passed to the current tenant or the new tenant or the house will be sold. I know a lot of...",
@@ -11126,7 +11126,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:10+00:00",
+   "last_seen": "2026-12-24T15:14:27+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11169,7 +11169,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 246,
+   "comments": 248,
    "created_utc": 1797876486,
    "domain": "sfgate.com",
    "excerpt": "",
@@ -11186,14 +11186,14 @@
    "id": "t3_1yqdkm3",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:21:52+00:00",
+   "last_seen": "2026-12-24T15:14:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yqdkm3/sf_home_values_are_up_183_in_a_year_the_typical/",
    "relevance": 18,
    "review": null,
-   "score": 426,
+   "score": 451,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -11258,7 +11258,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:09+00:00",
+   "last_seen": "2026-12-24T15:14:27+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11326,14 +11326,14 @@
    "id": "t3_1yqk4a8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:21:52+00:00",
+   "last_seen": "2026-12-24T15:14:09+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yqk4a8/californias_adu_boom_is_uneven_and_experts_say_it/",
    "relevance": 15,
    "review": null,
-   "score": 35,
+   "score": 37,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -11367,7 +11367,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 55,
+   "comments": 61,
    "created_utc": 1797979239,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "\"Bay Area natives are pretty sheltered and have little understanding of why cost of living is so high in their area\" Low supply, high demand. Roughly 1 new home per 4 jobs in the 2010s Prop 13 caps property tax increases at 2% per yr, so owners who bought decades ago pay a fraction of what new buyers do. Moving means getting reassessed,...",
@@ -11386,7 +11386,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:08+00:00",
+   "last_seen": "2026-12-24T15:14:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11455,7 +11455,7 @@
    "id": "t3_1yrn4bn",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T14:27:05+00:00",
+   "last_seen": "2026-12-24T15:14:21+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11490,73 +11490,270 @@
    ],
    "unplaced": true,
    "verdict": "watch"
+  },
+  "t3_1yrn78f": {
+   "author": "Ok-Impression-8048",
+   "author_url": "https://www.reddit.com/user/Ok-Impression-8048",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 12,
+   "created_utc": 1798010073,
+   "domain": "self.bayarea",
+   "excerpt": "We're remodeling our house in the Bay Area, and a lot of what we're taking out is basically brand new: sinks, cabinets, light fixtures, ceiling fans, hardware, etc. It's all in great condition, just not our style. The remodel is expensive, so we'd love to recover some of the cost. We're open to anything: cash, trades for things we need,...",
+   "external_url": "",
+   "first_seen": "2026-12-24T15:14:20+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "appraisal",
+    "housing",
+    "remodel"
+   ],
+   "id": "t3_1yrn78f",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-24T15:14:20+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yrn78f/remodeling_and_replacing_brand_new_fixtures_and/",
+   "relevance": 14,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "market": {
+     "count": 2,
+     "hits": [
+      "housing",
+      "remodel"
+     ],
+     "label": "Market talk",
+     "points": 7.5
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "appraisal"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Remodeling and replacing brand new fixtures and cabinets. Best way to get some money back?",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ys0eja": {
+   "author": "4dxn",
+   "author_url": "https://www.reddit.com/user/4dxn",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 73,
+   "created_utc": 1798050385,
+   "domain": "redfin.com",
+   "excerpt": "",
+   "external_url": "https://www.redfin.com/CA/San-Francisco/1055-Alabama-St-94110/home/974298#property-history",
+   "first_seen": "2026-12-24T15:14:19+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "redfin.com",
+    "$1.2m"
+   ],
+   "id": "t3_1ys0eja",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-24T15:14:19+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1ys0eja/ai_money_going_to_housing_12m_in_2025_to_15m_flip/",
+   "relevance": 18,
+   "review": null,
+   "score": 143,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "redfin.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$1.2m"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "AI Money Going to Housing? $1.2m in 2025 to $1.5m flip listing to $3.5m Sold",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1ys66no": {
+   "author": "iambatman28",
+   "author_url": "https://www.reddit.com/user/iambatman28",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 54,
+   "created_utc": 1798065664,
+   "domain": "self.bayarea",
+   "excerpt": "I'm posting this so anyone considering buying a car from AutoBahn Motors in Belmont knows exactly what they're potentially getting themselves into. I bought a 2018 Audi SQ5 from them IN CASH. Before purchasing, I specifically asked what work had been done on the car, what had been replaced, and whether there were any issues I should know...",
+   "external_url": "",
+   "first_seen": "2026-12-24T15:14:18+00:00",
+   "flair": "Food, Shopping & Services",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "considering buying"
+   ],
+   "id": "t3_1ys66no",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-24T15:14:18+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1ys66no/warning_about_autobahn_motors_in_belmont_my/",
+   "relevance": 14,
+   "review": null,
+   "score": 49,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "considering buying"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    }
+   },
+   "title": "Warning about AutoBahn Motors in Belmont - my experience buying a used Audi SQ5",
+   "triage": [
+    "Not clearly San Francisco",
+    "50+ comments already"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ysbtef": {
+   "author": "Expensive_Capital627",
+   "author_url": "https://www.reddit.com/user/Expensive_Capital627",
+   "base_is_lead": true,
+   "base_verdict": "hot",
+   "city_unknown": false,
+   "comments": 49,
+   "created_utc": 1798083055,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "The bay area, in particular the peninsula and SF, is a pretty HCOL area which is largely driven by proximity to jobs. The job market has also been part of what insulated the bay from broader market trends. I’m a (potential) first time home buyer. My fiancée and I are weighing the pros and cons of buying in the bay. Interest rates are...",
+   "external_url": "",
+   "first_seen": "2026-12-24T15:14:26+00:00",
+   "flair": "Discussion",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "buying in the bay",
+    "first time home buyer",
+    "home prices",
+    "house prices",
+    "housing prices",
+    "interest rates",
+    "housing",
+    "$1.5 million",
+    "the peninsula"
+   ],
+   "id": "t3_1ysbtef",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-24T15:14:26+00:00",
+   "neighborhoods": [],
+   "out_of_area": [
+    "the peninsula"
+   ],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ysbtef/do_you_think_ai_disrupting_the_job_market_will/",
+   "relevance": 28,
+   "review": null,
+   "score": 24,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 2,
+     "hits": [
+      "buying in the bay",
+      "first time home buyer"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 17.5
+    },
+    "market": {
+     "count": 5,
+     "hits": [
+      "home prices",
+      "house prices",
+      "housing prices",
+      "interest rates",
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 12.0
+    },
+    "out_of_area": {
+     "count": 1,
+     "hits": [
+      "the peninsula"
+     ],
+     "label": "Outside Team Howe's area",
+     "points": 0.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$1.5 million"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Do you think AI disrupting the job market will influence home prices?",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 0,
-   "duration_seconds": 391.4,
-   "fetch_log": [
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsanfrancisco%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/sanfrancisco/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FAskSF%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/AskSF/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSFBayHousing%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SFBayHousing/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FBayAreaRealEstate%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/BayAreaRealEstate/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fmarincounty%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 404 https://www.reddit.com/r/marincounty/new/.rss?limit=100",
-    "HTTP 404 https://teamhowe-reddit-watch.teamhowe.workers.dev/fetch?url=https%3A%2F%2Fwww.reddit.com%2Fr%2FSouthBay%2Fnew%2F.rss%3Flimit%3D100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "HTTP 429 https://www.reddit.com/r/SouthBay/new/.rss?limit=100",
-    "HTTP 404 https://www.reddit.com/r/SouthBay/new/.rss?limit=100"
-   ],
-   "fetched": 0,
-   "finished_at": "2026-12-08T07:49:56+00:00",
-   "healthy": false,
-   "hot": 0,
-   "kept": 0,
-   "last_successful_crawl": "2026-11-17T13:31:19+00:00",
-   "leads": 0,
-   "new": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 85.0,
-   "rate_limited": 3,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "subreddits_ok": 0,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "marincounty",
-    "SouthBay"
-   ],
-   "sweeps_this_run": [
-    "tenants in common",
-    "mortgage",
-    "open house",
-    "housing market"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 594,
@@ -13607,9 +13804,62 @@
     "rss": 0,
     "safari": 589
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 508,
+   "duration_seconds": 53.0,
+   "fetch_log": [],
+   "fetched": 639,
+   "finished_at": "2026-12-24T15:14:58+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 17,
+   "last_successful_crawl": "2026-12-24T15:14:58+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 4,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "rent vs buy",
+    "escrow",
+    "down payment",
+    "realtor"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 639
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 14,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 1,
  "version": 1
 }
