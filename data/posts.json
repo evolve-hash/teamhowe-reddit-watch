@@ -1,281 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-24T15:14:58+00:00",
+ "last_successful_crawl": "2026-12-25T14:22:43+00:00",
  "posts": {
-  "t3_1xf71y8": {
-   "author": "ncsudrn",
-   "author_url": "https://www.reddit.com/user/ncsudrn",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792946279,
-   "domain": "i.redd.it",
-   "excerpt": "When I first moved to Cole Valley years ago, I randomly stumbled upon the insane houses of Belgrave Ave while walking my dog. Something about the architectural diversity, privacy, and forested vibe (they have their own Sutro entrance!) of this street made it way more interesting to galk at than pac heights or sea cliff. Fast forward a...",
-   "external_url": "https://i.redd.it/z2ortp9t5nxh1.jpeg",
-   "first_seen": "2026-10-25T19:38:12+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "victorian",
-    "Glen Park",
-    "Pacific Heights",
-    "Cole Valley",
-    "Sea Cliff"
-   ],
-   "id": "t3_1xf71y8",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-28T08:34:34+00:00",
-   "neighborhoods": [
-    "Glen Park",
-    "Pacific Heights",
-    "Cole Valley",
-    "Sea Cliff"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xf71y8/secret_mansion_streets_of_san_francisco/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "neighborhoods": {
-     "count": 4,
-     "hits": [
-      "Glen Park",
-      "Pacific Heights",
-      "Cole Valley",
-      "Sea Cliff"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 5.2
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "victorian"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    }
-   },
-   "title": "“Secret” mansion streets of San Francisco",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xfb14p": {
-   "author": "Excellent_Water7391",
-   "author_url": "https://www.reddit.com/user/Excellent_Water7391",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792955678,
-   "domain": "self.AskSF",
-   "excerpt": "My 3 story rental building shares a yard with a 2 story over-garage ADU that was built pre-1900. Workers are replacing the ADU roof. Apparently they found and removed 4 layers of unspecified roofing material over the original wood roof deck. No protective measures were taken and there is dust everywhere in the yard and on our...",
-   "external_url": "",
-   "first_seen": "2026-10-25T19:38:18+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "landlord",
-    "adu"
-   ],
-   "id": "t3_1xfb14p",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-10-28T16:05:11+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1xfb14p/unpermitted_roof_replacement_questions/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "AskSF",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "landlord"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "sf_specific": {
-     "count": 1,
-     "hits": [
-      "adu"
-     ],
-     "label": "SF-specific real estate signals",
-     "points": 8.0
-    }
-   },
-   "title": "Unpermitted roof replacement questions",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xfjxrv": {
-   "author": "Vegetable-Roy-2244",
-   "author_url": "https://www.reddit.com/user/Vegetable-Roy-2244",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1792978704,
-   "domain": "zillow.com",
-   "excerpt": "Major price cut. A similar house in the same block got sold for 3.4M just a month ago",
-   "external_url": "https://www.zillow.com/homedetails/975-Darien-Way-San-Francisco-CA-94127/15141929_zpid/",
-   "first_seen": "2026-10-26T06:17:20+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "price cut",
-    "zillow.com",
-    "West Portal"
-   ],
-   "id": "t3_1xfjxrv",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-11T22:01:39+00:00",
-   "neighborhoods": [
-    "West Portal"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xfjxrv/why_is_this_house_in_sf_near_west_portal_not/",
-   "relevance": 17,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "zillow.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "West Portal"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "price cut"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "Why is this house in SF near West Portal not selling?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xfvqng": {
-   "author": "ftwin",
-   "author_url": "https://www.reddit.com/user/ftwin",
-   "base_is_lead": false,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793018554,
-   "domain": "self.RealEstate",
-   "excerpt": "https://www.zillow.com/homedetails/440-Parkside-Way-Lititz-PA-17543/457231272_zpid/ We are considering purchasing the last remaining new construction home in a development in Pennsylvania. It's listed at approximately $807K and has been sitting unsold for over a year. The home was originally built for another buyer who backed out. It was...",
-   "external_url": "",
-   "first_seen": "2026-10-28T01:26:09+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "realtor",
-    "mortgage rate",
-    "new construction",
-    "zillow.com",
-    "$807k",
-    "Parkside"
-   ],
-   "id": "t3_1xfvqng",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-15T01:59:18+00:00",
-   "neighborhoods": [
-    "Parkside"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/RealEstate/comments/1xfvqng/last_house_in_new_subdivision_unsold_for_over_a/",
-   "relevance": 24,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "RealEstate",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "zillow.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 3,
-     "hits": [
-      "realtor",
-      "mortgage rate",
-      "new construction"
-     ],
-     "label": "Market talk",
-     "points": 9.0
-    },
-    "neighborhoods": {
-     "count": 1,
-     "hits": [
-      "Parkside"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 3.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$807k"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "Last house in new subdivision, unsold for over a year. Do we have any leverage?",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1xg19v4": {
    "author": "ShopProp",
    "author_url": "https://www.reddit.com/user/ShopProp",
@@ -8687,7 +8413,7 @@
    "id": "t3_1yeqw7x",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:31+00:00",
+   "last_seen": "2026-12-25T14:22:33+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8943,7 +8669,7 @@
    "id": "t3_1yg4mjm",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:31+00:00",
+   "last_seen": "2026-12-25T14:22:33+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9648,7 +9374,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:30+00:00",
+   "last_seen": "2026-12-25T14:22:32+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -10429,7 +10155,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:24+00:00",
+   "last_seen": "2026-12-25T14:22:26+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -10504,7 +10230,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:28+00:00",
+   "last_seen": "2026-12-25T14:22:31+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10539,6 +10265,7 @@
    "title": "Private listing backlash: California regulators take aim at real estate ‘secret databases’",
    "triage": [
     "Not clearly San Francisco",
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": true,
@@ -10690,7 +10417,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:28+00:00",
+   "last_seen": "2026-12-25T14:22:30+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -10761,7 +10488,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:27+00:00",
+   "last_seen": "2026-12-25T14:22:30+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -11126,7 +10853,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:27+00:00",
+   "last_seen": "2026-12-25T14:22:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11186,7 +10913,7 @@
    "id": "t3_1yqdkm3",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:09+00:00",
+   "last_seen": "2026-12-25T14:22:12+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11258,7 +10985,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:27+00:00",
+   "last_seen": "2026-12-25T14:22:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11326,7 +11053,7 @@
    "id": "t3_1yqk4a8",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:09+00:00",
+   "last_seen": "2026-12-25T14:22:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11386,7 +11113,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:26+00:00",
+   "last_seen": "2026-12-25T14:22:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11455,7 +11182,7 @@
    "id": "t3_1yrn4bn",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-24T15:14:21+00:00",
+   "last_seen": "2026-12-25T14:22:24+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11513,8 +11240,8 @@
    ],
    "id": "t3_1yrn78f",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-24T15:14:20+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-25T14:22:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11572,8 +11299,8 @@
    ],
    "id": "t3_1ys0eja",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-24T15:14:19+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-25T14:22:21+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11636,8 +11363,8 @@
    ],
    "id": "t3_1ys66no",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-24T15:14:18+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-25T14:22:21+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -11693,8 +11420,8 @@
    ],
    "id": "t3_1ysbtef",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-24T15:14:26+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-25T14:22:28+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -11754,55 +11481,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 594,
-   "duration_seconds": 9.6,
-   "fetch_log": [],
-   "fetched": 705,
-   "finished_at": "2026-12-08T16:22:48+00:00",
-   "healthy": true,
-   "hot": 2,
-   "kept": 22,
-   "last_successful_crawl": "2026-12-08T16:22:48+00:00",
-   "leads": 0,
-   "mode": "safari",
-   "new": 22,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 3,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [],
-   "subreddits_ok": 12,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "property tax",
-    "hoa",
-    "should i buy",
-    "rent vs buy"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 705
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 594,
@@ -13857,9 +13535,62 @@
     "rss": 0,
     "safari": 639
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 502,
+   "duration_seconds": 35.7,
+   "fetch_log": [],
+   "fetched": 639,
+   "finished_at": "2026-12-25T14:22:43+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 17,
+   "last_successful_crawl": "2026-12-25T14:22:43+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 4,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "real estate agent",
+    "buying a house",
+    "selling my house",
+    "home prices"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 639
+   }
   }
  ],
- "subreddit_cursor": 6,
- "sweep_cursor": 1,
+ "subreddit_cursor": 0,
+ "sweep_cursor": 5,
  "version": 1
 }
