@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-25T17:15:21+00:00",
+ "last_successful_crawl": "2026-12-28T15:17:15+00:00",
  "posts": {
   "t3_1xiqlbv": {
    "author": "Ange415",
@@ -8326,7 +8326,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T14:22:32+00:00",
+   "last_seen": "2026-12-28T15:17:03+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -9107,7 +9107,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:02+00:00",
+   "last_seen": "2026-12-28T15:16:57+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -9182,7 +9182,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:06+00:00",
+   "last_seen": "2026-12-28T15:17:02+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9371,7 +9371,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:06+00:00",
+   "last_seen": "2026-12-28T15:17:01+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -9444,7 +9444,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:05+00:00",
+   "last_seen": "2026-12-28T15:17:01+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -9792,7 +9792,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 68,
+   "comments": 70,
    "created_utc": 1797803658,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Before Prop 19 a child could inherit a rental property from the parents and the property taxes could stay the same. Now the property would be reassessed to market price and the property taxes could go up thousands of dollars. That will either be passed to the current tenant or the new tenant or the house will be sold. I know a lot of...",
@@ -9809,7 +9809,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:05+00:00",
+   "last_seen": "2026-12-28T15:17:00+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9919,7 +9919,7 @@
    "base_is_lead": false,
    "base_verdict": "hot",
    "city_unknown": false,
-   "comments": 6,
+   "comments": 8,
    "created_utc": 1797887973,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "I’m a loan officer specializing in jumbo mortgages. Here are a few things Bay Area buyers may not realize: You don’t always need 20% down. Some credit unions offer jumbo financing with as little as 10% down on loan amounts up to $2M. You could potentially purchase a $2M home with $200K down instead of $400K, minimizing the need to...",
@@ -9941,7 +9941,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:05+00:00",
+   "last_seen": "2026-12-28T15:17:00+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10069,7 +10069,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:04+00:00",
+   "last_seen": "2026-12-28T15:17:00+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10354,7 +10354,7 @@
    "base_is_lead": true,
    "base_verdict": "hot",
    "city_unknown": false,
-   "comments": 60,
+   "comments": 69,
    "created_utc": 1798083055,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "The bay area, in particular the peninsula and SF, is a pretty HCOL area which is largely driven by proximity to jobs. The job market has also been part of what insulated the bay from broader market trends. I’m a (potential) first time home buyer. My fiancée and I are weighing the pros and cons of buying in the bay. Interest rates are...",
@@ -10377,7 +10377,7 @@
    "id": "t3_1ysbtef",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-25T17:15:04+00:00",
+   "last_seen": "2026-12-28T15:17:00+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -10386,7 +10386,7 @@
    "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ysbtef/do_you_think_ai_disrupting_the_job_market_will/",
    "relevance": 28,
    "review": null,
-   "score": 29,
+   "score": 36,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -10500,7 +10500,7 @@
    "base_is_lead": true,
    "base_verdict": "hot",
    "city_unknown": false,
-   "comments": 7,
+   "comments": 9,
    "created_utc": 1798134314,
    "domain": "self.AskSF",
    "excerpt": "I’ve lived in the city for more than a decade, but it’s been a while since I looked at apartments. Given the amount of slop I’m seeing on Zillow/Trulia/etc, I was looking for a realtor/relocation service to help with the hunt. I found San Francisco Relocate (https://sanfranciscorelocate.com/) but all of the reviews are from years ago and...",
@@ -10516,8 +10516,8 @@
    ],
    "id": "t3_1ysr6gj",
    "is_lead": true,
-   "is_new": true,
-   "last_seen": "2026-12-25T17:14:53+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-28T15:16:49+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10618,59 +10618,430 @@
    ],
    "unplaced": false,
    "verdict": "watch"
+  },
+  "t3_1yteuu1": {
+   "author": "jeevithasellshome",
+   "author_url": "https://www.reddit.com/user/jeevithasellshome",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 97,
+   "created_utc": 1798218080,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "With 2026 almost behind us, I’m curious to hear what prospective homebuyers are thinking. Are you planning to buy in 2027, or are you still waiting for interest rates or home prices to come down? What’s your biggest concern right now - affordability, down payment, competition, or finding the right neighborhood? As a local Realtor, I’d...",
+   "external_url": "",
+   "first_seen": "2026-12-28T15:16:59+00:00",
+   "flair": "Buying",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "planning to buy",
+    "buy a home",
+    "down payment",
+    "realtor",
+    "home prices",
+    "interest rates"
+   ],
+   "id": "t3_1yteuu1",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-28T15:16:59+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yteuu1/anyone_planning_to_buy_a_home_in_the_bay_area_in/",
+   "relevance": 34,
+   "review": null,
+   "score": 22,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 2,
+     "hits": [
+      "planning to buy",
+      "buy a home"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 17.5
+    },
+    "market": {
+     "count": 3,
+     "hits": [
+      "realtor",
+      "home prices",
+      "interest rates"
+     ],
+     "label": "Market talk",
+     "points": 9.0
+    },
+    "transaction": {
+     "count": 1,
+     "hits": [
+      "down payment"
+     ],
+     "label": "Transaction mechanics",
+     "points": 7.0
+    }
+   },
+   "title": "Anyone planning to buy a home in the Bay Area in 2027?",
+   "triage": [
+    "Not clearly San Francisco",
+    "50+ comments already"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ytg8su": {
+   "author": "DrRealBug",
+   "author_url": "https://www.reddit.com/user/DrRealBug",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 0,
+   "created_utc": 1798222090,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "6 open houses in San Francisco this weekend, and that count always shrinks over the holidays. Most buyers read that as a signal to stop looking. Hot take: it is the opposite, because nobody lists a house in December for fun, and the best week to make an offer is the one when nobody else is making them. Over the holidays, more of the...",
+   "external_url": "",
+   "first_seen": "2026-12-28T15:16:59+00:00",
+   "flair": "Area/City Specific",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "days on market",
+    "open house",
+    "mls",
+    "$0.90m",
+    "108 square feet",
+    "Noe Valley",
+    "Parkside",
+    "Inner Richmond",
+    "Ingleside",
+    "Outer Parkside",
+    "Ingleside Heights"
+   ],
+   "id": "t3_1ytg8su",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-28T15:16:59+00:00",
+   "neighborhoods": [
+    "Noe Valley",
+    "Parkside",
+    "Inner Richmond",
+    "Ingleside",
+    "Outer Parkside",
+    "Ingleside Heights",
+    "Western Addition",
+    "St. Francis Wood"
+   ],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ytg8su/open_houses_dec_2627_san_francisco_noe_valley/",
+   "relevance": 23,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "neighborhoods": {
+     "count": 8,
+     "hits": [
+      "Noe Valley",
+      "Parkside",
+      "Inner Richmond",
+      "Ingleside",
+      "Outer Parkside",
+      "Ingleside Heights",
+      "Western Addition",
+      "St. Francis Wood"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 2,
+     "hits": [
+      "$0.90m",
+      "108 square feet"
+     ],
+     "label": "Price / listing pattern",
+     "points": 6.2
+    },
+    "transaction": {
+     "count": 3,
+     "hits": [
+      "days on market",
+      "open house",
+      "mls"
+     ],
+     "label": "Transaction mechanics",
+     "points": 10.5
+    }
+   },
+   "title": "Open Houses Dec 26-27: San Francisco: Noe Valley, Western Addition, St Francis Wood, Inner Richmond, Outer Parkside",
+   "triage": [
+    "Roundup or data post"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1yth2zz": {
+   "author": "LDRispurehell",
+   "author_url": "https://www.reddit.com/user/LDRispurehell",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 84,
+   "created_utc": 1798224572,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Merry Christmas 🎄 My spouse and I (30s) are considering buying a small multifamily (>4 units) property. Our combined income is $380k, with $16k/month take-home after retirement contributions. Mortgage + 1.2% property tax + insurance would be around $8k/month, while current rents bring in only about $5.5k. We’d be putting nearly all our...",
+   "external_url": "",
+   "first_seen": "2026-12-28T15:16:59+00:00",
+   "flair": "Buying",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "considering buying",
+    "real estate",
+    "property tax",
+    "sfh",
+    "multi-unit",
+    "$380k"
+   ],
+   "id": "t3_1yth2zz",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-28T15:16:59+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yth2zz/pulse_check_on_buying_this_multiunit_rental/",
+   "relevance": 30,
+   "review": null,
+   "score": 15,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "considering buying"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "market": {
+     "count": 4,
+     "hits": [
+      "real estate",
+      "property tax",
+      "sfh",
+      "multi-unit"
+     ],
+     "label": "Market talk",
+     "points": 10.5
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$380k"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Pulse check on buying this multi-unit rental",
+   "triage": [
+    "Not clearly San Francisco",
+    "50+ comments already"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ytoj67": {
+   "author": "Over-Society-2610",
+   "author_url": "https://www.reddit.com/user/Over-Society-2610",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 12,
+   "created_utc": 1798247667,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "I want to sell my house to family while keeping my <3% mortgage rate for them. Renting is not an option since I will need their downpayment to buy another house. Anyone try this before? Share your stories please!",
+   "external_url": "",
+   "first_seen": "2026-12-28T15:16:59+00:00",
+   "flair": "Selling",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "sell my house",
+    "mortgage rate",
+    "3% mortgage"
+   ],
+   "id": "t3_1ytoj67",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-28T15:16:59+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ytoj67/family_member_inheriting_my_interest_rate_is_this/",
+   "relevance": 25,
+   "review": null,
+   "score": 7,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "sell my house"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "mortgage rate"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "3% mortgage"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Family member inheriting my interest rate. Is this possible?",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yv4xw3": {
+   "author": "Ok_Rent_2937",
+   "author_url": "https://www.reddit.com/user/Ok_Rent_2937",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 31,
+   "created_utc": 1798410878,
+   "domain": "self.bayarea",
+   "excerpt": "On r/Fire and r/Financialindependence, folks seem to think that a budget of $20k per month is for a lavish, FatFIRE type lifestyle. I say this budget just affords a comfortable lifestyle in the VHCOL Bay Area. What do Bay Area folks think? Is a retirement budget of $20k per month (which comes from $5M portfolio plus 2 social security...",
+   "external_url": "",
+   "first_seen": "2026-12-28T15:16:51+00:00",
+   "flair": "Work & Housing",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "housing",
+    "$5m"
+   ],
+   "id": "t3_1yv4xw3",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-28T15:16:51+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yv4xw3/retirement_budget_for_bay_area/",
+   "relevance": 11,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$5m"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Retirement budget for Bay Area",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yv82t1": {
+   "author": "Intelligent_Pea2965",
+   "author_url": "https://www.reddit.com/user/Intelligent_Pea2965",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 50,
+   "created_utc": 1798419372,
+   "domain": "self.AskSF",
+   "excerpt": "I live in a small town in Northern California. I have just finished high school, have a bit of a college experience, and am employed full time in the remediation/restoration trade. I'm currently enrolled in online community college as well. I'm looking for a change of pace and really want to experience city life. I would like to get a...",
+   "external_url": "",
+   "first_seen": "2026-12-28T15:16:45+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "moving to san francisco",
+    "move to sf",
+    "housing"
+   ],
+   "id": "t3_1yv82t1",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-28T15:16:45+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yv82t1/turning_18_and_considering_moving_to_san/",
+   "relevance": 16,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "relocation": {
+     "count": 2,
+     "hits": [
+      "moving to san francisco",
+      "move to sf"
+     ],
+     "label": "Moving to the area",
+     "points": 10.0
+    }
+   },
+   "title": "Turning 18 and considering moving to San Francisco without a degree, realistic or terrible idea?",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 627,
-   "duration_seconds": 10.2,
-   "fetch_log": [],
-   "fetched": 821,
-   "finished_at": "2026-12-08T17:01:09+00:00",
-   "healthy": true,
-   "hot": 0,
-   "kept": 22,
-   "last_successful_crawl": "2026-12-08T17:01:09+00:00",
-   "leads": 0,
-   "mode": "safari",
-   "new": 0,
-   "new_worth_reply": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 0,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [],
-   "subreddits_ok": 12,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "condo",
-    "tenants in common",
-    "mortgage",
-    "open house"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 821
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 627,
@@ -12748,9 +13119,61 @@
     "rss": 0,
     "safari": 0
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 514,
+   "duration_seconds": 34.3,
+   "fetch_log": [],
+   "fetched": 712,
+   "finished_at": "2026-12-28T15:17:15+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 16,
+   "last_successful_crawl": "2026-12-28T15:17:15+00:00",
+   "leads": 1,
+   "mode": "safari",
+   "new": 6,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "marincounty"
+   ],
+   "subreddits_ok": 11,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "should i buy",
+    "rent vs buy",
+    "escrow",
+    "down payment"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 712
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 13,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 0,
  "version": 1
 }
