@@ -1,14 +1,17 @@
 {
- "generated_at": "2026-12-29T14:49:04+00:00",
+ "generated_at": "2026-12-29T14:57:43+00:00",
  "last_run": {
-  "subreddits_ok": 11,
+  "subreddits_ok": 8,
   "subreddits_failed": [
-   "marincounty"
+   "sanfranciscohousing",
+   "OaklandCA",
+   "marincounty",
+   "RealEstate"
   ],
-  "fetched": 712,
-  "considered": 506,
-  "kept": 16,
-  "new": 0,
+  "fetched": 554,
+  "considered": 453,
+  "kept": 17,
+  "new": 2,
   "hot": 2,
   "leads": 2,
   "transport_counts": {
@@ -16,14 +19,14 @@
    "old_html": 0,
    "old_search": 0,
    "pullpush": 0,
-   "safari": 712
+   "safari": 554
   },
   "mode": "safari",
   "sweeps_this_run": [
-   "realtor",
-   "real estate agent",
-   "buying a house",
-   "selling my house"
+   "home prices",
+   "first time home buyer",
+   "condo",
+   "tenants in common"
   ],
   "subreddits_this_run": [
    "sanfrancisco",
@@ -41,15 +44,15 @@
   ],
   "subreddits_configured": 12,
   "new_worth_reply": 0,
-  "pruned": 5,
-  "duration_seconds": 1053.6,
-  "finished_at": "2026-12-29T14:49:04+00:00",
+  "pruned": 0,
+  "duration_seconds": 20.2,
+  "finished_at": "2026-12-29T14:57:43+00:00",
   "blocked_hosts": {},
   "rate_limited": 0,
   "rate_limit_wait_seconds": 0.0,
   "fetch_log": [],
   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
   "healthy": true,
-  "last_successful_crawl": "2026-12-29T14:49:04+00:00"
+  "last_successful_crawl": "2026-12-29T14:57:43+00:00"
  }
 }
