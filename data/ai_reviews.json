@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-21T15:02:23Z",
+ "updated_at": "2026-12-28T15:18:13Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -271,6 +271,120 @@
    "kind": "news",
    "why": "News about Parkmerced renters and mold, a tenant issue rather than a buy or sell decision.",
    "reviewed_at": "2026-12-21T15:02:23Z"
+  },
+  "t3_1ypq3vc": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Discussion of Prop 19 effects on inherited rentals, 70 comments already and no one making a buy or sell decision.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yqdkm3": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News article on SF home values, 248 comments and saturated, so no room for a useful answer.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yqi9dw": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "A loan officer promoting jumbo mortgage tips. Competitor style promotion, not a person deciding something.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yqk4a8": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Statewide ADU news article, not specific to a buyer or seller decision.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yrdfza": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Venting about Bay Area cost of living. No buy or sell decision and 62 comments already.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yrn4bn": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Engineer looking for a flatmate and a 2 bedroom apartment to rent. Not a buyer, seller or owner.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yrn78f": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Remodeling homeowner wants to sell used fixtures and cabinets. No buy or sell decision on the home.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ys0eja": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Post about a flip selling far above list price, 73 comments and mostly venting, with no one deciding anything.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ys66no": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Complaint about a used car dealer in Belmont, unrelated to real estate.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ysbtef": {
+   "worth_reply": true,
+   "kind": "buyer",
+   "why": "Potential first-time buyer weighing a $1.5M Bay Area purchase (peninsula and SF) and asking for advice. 69 comments, but a thoughtful answer on timing could still stand out.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ysqhlk": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Waymo fine news, not real estate.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ysr6gj": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Long-time SF resident wants help finding an apartment to rent and doubts a relocation service. A rental search, not a buyer or seller.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ysrm5t": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News about a proposed 30-story SoMa apartment tower, only 5 comments but no buy or sell decision involved.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yv82t1": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Young person asking whether to move to SF for a job and cheap shared housing. Not a buyer or seller.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yv4xw3": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Retirement budget discussion for the Bay Area, no home buying or selling decision.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ytoj67": {
+   "worth_reply": true,
+   "kind": "seller",
+   "why": "Owner wants to sell to a family member while the buyer keeps their under 3% mortgage rate, only 12 comments. Good chance to explain assumptions and what is realistic.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yth2zz": {
+   "worth_reply": false,
+   "kind": "buyer",
+   "why": "Couple weighing a small multifamily purchase, Bay Area city not named. A real decision, but 84 comments already so it is saturated.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1ytg8su": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Another poster's weekly open house roundup with zero comments. Promotional content, no one deciding.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yteuu1": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Another realtor polling who plans to buy in 2027, 97 comments already. Competitor engagement post, not a client question.",
+   "reviewed_at": "2026-12-28T15:18:13Z"
   }
  }
 }
