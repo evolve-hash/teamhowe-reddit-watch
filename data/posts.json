@@ -1,395 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-29T14:57:43+00:00",
+ "last_successful_crawl": "2026-12-30T14:23:34+00:00",
  "posts": {
-  "t3_1xjie9h": {
-   "author": "Medical-Decision-125",
-   "author_url": "https://www.reddit.com/user/Medical-Decision-125",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793374017,
-   "domain": "missionlocal.org",
-   "excerpt": "",
-   "external_url": "https://missionlocal.org/2026/10/san-francisco-proposition-i-affordable-social-housing/",
-   "first_seen": "2026-10-31T05:46:03+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "missionlocal.org"
-   ],
-   "id": "t3_1xjie9h",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-01T01:14:03+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1xjie9h/realestate_money_floods_fight_against_san/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "missionlocal.org"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Real-estate money floods fight against San Francisco ‘social housing’ measure",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xjp666": {
-   "author": "Total-Business7070",
-   "author_url": "https://www.reddit.com/user/Total-Business7070",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793389152,
-   "domain": "self.SFBayHousing",
-   "excerpt": "Hi sub, Here is a sample of rentals listed in the last day: West Portal, 3 bed, ~1300 sqft, in-unit laundry, no parking, available Nov 1, listed under an hour ago North Beach, studio, ~400 sqft, no laundry, no parking, available now, listed under an hour ago Inner Richmond, 2 bed, no laundry, no parking, available now, listed 2 hours ago...",
-   "external_url": "",
-   "first_seen": "2026-10-30T23:49:35+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "apartments",
-    "landlord",
-    "1300 sqft",
-    "Inner Richmond",
-    "West Portal",
-    "Buena Vista / Ashbury Heights",
-    "North Beach"
-   ],
-   "id": "t3_1xjp666",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-17T13:29:46+00:00",
-   "neighborhoods": [
-    "Inner Richmond",
-    "West Portal",
-    "Buena Vista / Ashbury Heights",
-    "North Beach"
-   ],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1xjp666/sf_apartments_listed_this_week_updated_daily/",
-   "relevance": 18,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "SFBayHousing",
-   "tiers": {
-    "market": {
-     "count": 2,
-     "hits": [
-      "apartments",
-      "landlord"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    },
-    "neighborhoods": {
-     "count": 4,
-     "hits": [
-      "Inner Richmond",
-      "West Portal",
-      "Buena Vista / Ashbury Heights",
-      "North Beach"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 5.2
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "1300 sqft"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "SF Apartments Listed This Week (Updated Daily!)",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xjpl1c": {
-   "author": "DrRealBug",
-   "author_url": "https://www.reddit.com/user/DrRealBug",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793390135,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "Title: Open Houses Oct 31-Nov 1: San Francisco: Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission, Bernal Heights 28 of the 90 open houses in San Francisco are Sunday only this weekend. Plan around those first; the rest of the list is below, grouped by neighborhood and sorted by price. Two groups to pay attention to: the 14...",
-   "external_url": "",
-   "first_seen": "2026-10-30T23:50:06+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "days on market",
-    "open house",
-    "mls",
-    "$0.65m",
-    "635 square feet",
-    "moraga",
-    "san jose",
-    "Bernal Heights",
-    "Noe Valley",
-    "Parkside",
-    "Lower Pacific Heights",
-    "Eureka Valley / Dolores Heights"
-   ],
-   "id": "t3_1xjpl1c",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-17T13:30:19+00:00",
-   "neighborhoods": [
-    "Bernal Heights",
-    "Noe Valley",
-    "Parkside",
-    "Lower Pacific Heights",
-    "Eureka Valley / Dolores Heights",
-    "Excelsior",
-    "Inner Sunset",
-    "Lake Street",
-    "Miraloma Park",
-    "Glen Park",
-    "Inner Richmond",
-    "Outer Richmond",
-    "Sunnyside",
-    "Central Richmond",
-    "Inner Parkside",
-    "Portola",
-    "Central Sunset",
-    "Ingleside",
-    "Outer Mission",
-    "Outer Parkside",
-    "Golden Gate Heights",
-    "Mission Terrace",
-    "Potrero Hill",
-    "Pacific Heights",
-    "Corona Heights",
-    "Ingleside Heights",
-    "Cow Hollow",
-    "Haight Ashbury",
-    "Western Addition",
-    "Balboa Terrace",
-    "Crocker Amazon",
-    "Diamond Heights",
-    "Merced Heights",
-    "Van Ness / Civic Center",
-    "Clarendon Heights",
-    "Twin Peaks"
-   ],
-   "out_of_area": [
-    "moraga",
-    "san jose"
-   ],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xjpl1c/open_houses_oct_31nov_1_san_francisco_noe_valley/",
-   "relevance": 17,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "neighborhoods": {
-     "count": 36,
-     "hits": [
-      "Bernal Heights",
-      "Noe Valley",
-      "Parkside",
-      "Lower Pacific Heights",
-      "Eureka Valley / Dolores Heights",
-      "Excelsior",
-      "Inner Sunset",
-      "Lake Street"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 6.0
-    },
-    "out_of_area": {
-     "count": 2,
-     "hits": [
-      "moraga",
-      "san jose"
-     ],
-     "label": "Outside Team Howe's area",
-     "points": 0.0
-    },
-    "patterns": {
-     "count": 2,
-     "hits": [
-      "$0.65m",
-      "635 square feet"
-     ],
-     "label": "Price / listing pattern",
-     "points": 6.2
-    },
-    "transaction": {
-     "count": 3,
-     "hits": [
-      "days on market",
-      "open house",
-      "mls"
-     ],
-     "label": "Transaction mechanics",
-     "points": 10.5
-    }
-   },
-   "title": "Open Houses Oct 31-Nov 1: San Francisco: Noe Valley, Castro / Eureka Valley, Haight-Ashbury, Mission, Bernal Heights",
-   "triage": [
-    "Older than 10 days",
-    "Roundup or data post"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xjsqny": {
-   "author": "sfgate",
-   "author_url": "https://www.reddit.com/user/sfgate",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793397658,
-   "domain": "sfgate.com",
-   "excerpt": "",
-   "external_url": "https://www.sfgate.com/food/article/sf-reds-place-closure-22488007.php",
-   "first_seen": "2026-10-30T23:48:15+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "sfgate.com",
-    "$500k"
-   ],
-   "id": "t3_1xjsqny",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-02T06:06:11+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xjsqny/chinatowns_historic_reds_place_bar_to_close_due/",
-   "relevance": 12,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfgate.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "patterns": {
-     "count": 1,
-     "hits": [
-      "$500k"
-     ],
-     "label": "Price / listing pattern",
-     "points": 5.0
-    }
-   },
-   "title": "Chinatown's historic Red's Place bar to close due to $500K upgrade cost",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xjvhz8": {
-   "author": "Positive-Lobster-158",
-   "author_url": "https://www.reddit.com/user/Positive-Lobster-158",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793404847,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "The flood of more than a trillion dollars into the hands of a few thousand people in the Bay is going to make everything more expensive. Rent, home prices, food, insurance, labor, electricity just to name a few. I’ve been saving to buy a home for the past 5 years and don’t think I’ll be able to afford anything here to set down roots",
-   "external_url": "",
-   "first_seen": "2026-10-31T12:33:14+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buy a home",
-    "home prices"
-   ],
-   "id": "t3_1xjvhz8",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-17T13:30:19+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xjvhz8/anyone_nervous_about_how_the_anthropic_ipo_is/",
-   "relevance": 20,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buy a home"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "home prices"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Anyone nervous about how the Anthropic IPO is going to make everything more expensive?",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
   "t3_1xkdsgv": {
    "author": "LosIsosceles",
    "author_url": "https://www.reddit.com/user/LosIsosceles",
@@ -8021,7 +7633,7 @@
    "id": "t3_1yidnh5",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:38+00:00",
+   "last_seen": "2026-12-30T14:23:28+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -8802,7 +8414,7 @@
    "id": "t3_1ykbxqu",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:35+00:00",
+   "last_seen": "2026-12-30T14:23:22+00:00",
    "neighborhoods": [
     "Glen Park",
     "Corona Heights",
@@ -8877,7 +8489,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:37+00:00",
+   "last_seen": "2026-12-30T14:23:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9066,7 +8678,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:37+00:00",
+   "last_seen": "2026-12-30T14:23:25+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -9139,7 +8751,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:37+00:00",
+   "last_seen": "2026-12-30T14:23:25+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -9419,7 +9031,9 @@
     }
    },
    "title": "Italianate Victorian on Page Street, Hayes Valley",
-   "triage": [],
+   "triage": [
+    "Older than 10 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -9479,6 +9093,7 @@
    },
    "title": "Rent-controlled Parkmerced residents face mold, hazards; SF asks courts for help",
    "triage": [
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -9507,7 +9122,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:37+00:00",
+   "last_seen": "2026-12-30T14:23:25+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9647,7 +9262,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:24+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9783,7 +9398,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:24+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9856,7 +9471,7 @@
    "id": "t3_1yrn4bn",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:34+00:00",
+   "last_seen": "2026-12-30T14:23:20+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10111,7 +9726,7 @@
    "id": "t3_1ysbtef",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:24+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -10395,7 +10010,7 @@
    "id": "t3_1yteuu1",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:24+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10477,7 +10092,7 @@
    "id": "t3_1ytg8su",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:24+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Parkside",
@@ -10569,7 +10184,7 @@
    "id": "t3_1yth2zz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:24+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10643,7 +10258,7 @@
    "id": "t3_1ytoj67",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:36+00:00",
+   "last_seen": "2026-12-30T14:23:23+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10774,7 +10389,7 @@
    "id": "t3_1yv82t1",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-29T14:57:28+00:00",
+   "last_seen": "2026-12-30T14:23:11+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10835,8 +10450,8 @@
    ],
    "id": "t3_1yvxhok",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-29T14:57:32+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-30T14:23:17+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10895,8 +10510,8 @@
    ],
    "id": "t3_1ywdu40",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-29T14:57:26+00:00",
+   "is_new": false,
+   "last_seen": "2026-12-30T14:23:09+00:00",
    "neighborhoods": [
     "Central Waterfront / Dogpatch",
     "Mission Bay"
@@ -10944,56 +10559,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 627,
-   "duration_seconds": 11.4,
-   "fetch_log": [],
-   "fetched": 821,
-   "finished_at": "2026-12-08T17:19:55+00:00",
-   "healthy": true,
-   "hot": 1,
-   "kept": 22,
-   "last_successful_crawl": "2026-12-08T17:19:55+00:00",
-   "leads": 1,
-   "mode": "safari",
-   "new": 0,
-   "new_worth_reply": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 0,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [],
-   "subreddits_ok": 12,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "real estate agent",
-    "buying a house",
-    "selling my house",
-    "home prices"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 821
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 545,
@@ -13080,9 +12645,64 @@
     "rss": 0,
     "safari": 554
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 450,
+   "duration_seconds": 31.4,
+   "fetch_log": [],
+   "fetched": 554,
+   "finished_at": "2026-12-30T14:23:34+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 17,
+   "last_successful_crawl": "2026-12-30T14:23:34+00:00",
+   "leads": 2,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 5,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "OaklandCA",
+    "marincounty",
+    "RealEstate"
+   ],
+   "subreddits_ok": 8,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "mortgage",
+    "open house",
+    "housing market",
+    "property tax"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 554
+   }
   }
  ],
- "subreddit_cursor": 2,
- "sweep_cursor": 8,
+ "subreddit_cursor": 4,
+ "sweep_cursor": 12,
  "version": 1
 }
