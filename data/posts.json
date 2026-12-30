@@ -1,6 +1,6 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-30T14:23:34+00:00",
+ "last_successful_crawl": "2026-12-30T15:01:35+00:00",
  "posts": {
   "t3_1xkdsgv": {
    "author": "LosIsosceles",
@@ -8489,7 +8489,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:26+00:00",
+   "last_seen": "2026-12-30T15:01:28+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8678,7 +8678,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:25+00:00",
+   "last_seen": "2026-12-30T15:01:27+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -8751,7 +8751,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:25+00:00",
+   "last_seen": "2026-12-30T15:01:27+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -9122,7 +9122,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:25+00:00",
+   "last_seen": "2026-12-30T15:01:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9262,7 +9262,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:24+00:00",
+   "last_seen": "2026-12-30T15:01:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9398,7 +9398,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:24+00:00",
+   "last_seen": "2026-12-30T15:01:26+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9471,7 +9471,7 @@
    "id": "t3_1yrn4bn",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:20+00:00",
+   "last_seen": "2026-12-30T15:01:22+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9703,7 +9703,7 @@
    "base_is_lead": true,
    "base_verdict": "hot",
    "city_unknown": false,
-   "comments": 71,
+   "comments": 73,
    "created_utc": 1798083055,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "The bay area, in particular the peninsula and SF, is a pretty HCOL area which is largely driven by proximity to jobs. The job market has also been part of what insulated the bay from broader market trends. I’m a (potential) first time home buyer. My fiancée and I are weighing the pros and cons of buying in the bay. Interest rates are...",
@@ -9726,7 +9726,7 @@
    "id": "t3_1ysbtef",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:24+00:00",
+   "last_seen": "2026-12-30T15:01:26+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -9990,7 +9990,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 105,
+   "comments": 107,
    "created_utc": 1798218080,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "With 2026 almost behind us, I’m curious to hear what prospective homebuyers are thinking. Are you planning to buy in 2027, or are you still waiting for interest rates or home prices to come down? What’s your biggest concern right now - affordability, down payment, competition, or finding the right neighborhood? As a local Realtor, I’d...",
@@ -10010,7 +10010,7 @@
    "id": "t3_1yteuu1",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:24+00:00",
+   "last_seen": "2026-12-30T15:01:25+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10021,7 +10021,7 @@
     "why": "Another realtor polling who plans to buy in 2027, 97 comments already. Competitor engagement post, not a client question.",
     "worth_reply": false
    },
-   "score": 25,
+   "score": 27,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -10092,7 +10092,7 @@
    "id": "t3_1ytg8su",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:24+00:00",
+   "last_seen": "2026-12-30T15:01:25+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Parkside",
@@ -10112,7 +10112,7 @@
     "why": "Another poster's weekly open house roundup with zero comments. Promotional content, no one deciding.",
     "worth_reply": false
    },
-   "score": 0,
+   "score": 1,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -10164,7 +10164,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 88,
+   "comments": 91,
    "created_utc": 1798224572,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Merry Christmas 🎄 My spouse and I (30s) are considering buying a small multifamily (>4 units) property. Our combined income is $380k, with $16k/month take-home after retirement contributions. Mortgage + 1.2% property tax + insurance would be around $8k/month, while current rents bring in only about $5.5k. We’d be putting nearly all our...",
@@ -10184,7 +10184,7 @@
    "id": "t3_1yth2zz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:24+00:00",
+   "last_seen": "2026-12-30T15:01:25+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10241,7 +10241,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 15,
+   "comments": 16,
    "created_utc": 1798247667,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "I want to sell my house to family while keeping my <3% mortgage rate for them. Renting is not an option since I will need their downpayment to buy another house. Anyone try this before? Share your stories please!",
@@ -10258,7 +10258,7 @@
    "id": "t3_1ytoj67",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:23+00:00",
+   "last_seen": "2026-12-30T15:01:25+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10492,36 +10492,30 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 15,
+   "comments": 75,
    "created_utc": 1798543892,
    "domain": "self.AskSF",
-   "excerpt": "Hey everyone! I’m moving to San Francisco soon for work and looking at apartments around the Caltrain corridor, particularly Mission Bay and Dogpatch. I’ve been browsing Zillow, and I’m seeing studios going for around $3,900–4,300/month. Interestingly, some 2-bedroom apartments seem to come out to around $3,100 per person when splitting...",
+   "excerpt": "",
    "external_url": "",
    "first_seen": "2026-12-29T14:57:26+00:00",
    "flair": "",
-   "found_via": null,
-   "has_body": true,
+   "found_via": "rent out",
+   "has_body": false,
    "hits": [
-    "moving to san francisco",
     "moving to sf",
-    "apartments",
-    "Central Waterfront / Dogpatch",
-    "Mission Bay"
+    "apartments"
    ],
    "id": "t3_1ywdu40",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-30T14:23:09+00:00",
-   "neighborhoods": [
-    "Central Waterfront / Dogpatch",
-    "Mission Bay"
-   ],
+   "last_seen": "2026-12-30T15:01:15+00:00",
+   "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1ywdu40/moving_to_sf_are_4k_studios_and_31kperson/",
-   "relevance": 18,
+   "relevance": 14,
    "review": null,
-   "score": 8,
+   "score": 45,
    "sources": "safari",
    "subreddit": "AskSF",
    "tiers": {
@@ -10533,84 +10527,329 @@
      "label": "Market talk",
      "points": 6.0
     },
-    "neighborhoods": {
-     "count": 2,
-     "hits": [
-      "Central Waterfront / Dogpatch",
-      "Mission Bay"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 2.5
-    },
     "relocation": {
-     "count": 2,
+     "count": 1,
      "hits": [
-      "moving to san francisco",
       "moving to sf"
      ],
      "label": "Moving to the area",
-     "points": 10.0
+     "points": 8.0
     }
    },
    "title": "Moving to SF – Are $4k studios and $3.1k/person 2-bedroom apartments the norm?",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1ywm5kb": {
+   "author": "Remarkable_Host6827",
+   "author_url": "https://www.reddit.com/user/Remarkable_Host6827",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 30,
+   "created_utc": 1798566167,
+   "domain": "sfchronicle.com",
+   "excerpt": "",
+   "external_url": "https://www.sfchronicle.com/sf/article/housing-proposals-construction-record-low-22595654.php?",
+   "first_seen": "2026-12-30T15:01:13+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "housing",
+    "sfchronicle.com"
+   ],
+   "id": "t3_1ywm5kb",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-30T15:01:13+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1ywm5kb/sf_just_got_applications_for_2000plus_marquee/",
+   "relevance": 13,
+   "review": null,
+   "score": 53,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfchronicle.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "housing"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "S.F. just got applications for 2,000-plus marquee homes. Will any actually get built in 2027?",
+   "triage": [
+    "News or article link"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1ywohbb": {
+   "author": "realtordotcom",
+   "author_url": "https://www.reddit.com/user/realtordotcom",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 1,
+   "created_utc": 1798571602,
+   "domain": "realtor.com",
+   "excerpt": "",
+   "external_url": "http://realtor.com/news/trends/san-francisco-squatter-mansion-sea-cliff-auction-sold",
+   "first_seen": "2026-12-30T15:01:13+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "realtor",
+    "realtor.com",
+    "$3.9 million"
+   ],
+   "id": "t3_1ywohbb",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-30T15:01:13+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1ywohbb/infamous_san_francisco_squatter_mansion_sells_at/",
+   "relevance": 18,
+   "review": null,
+   "score": 46,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "realtor.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "realtor"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$3.9 million"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Infamous San Francisco Squatter Mansion Sells at Auction For $3.9 Million",
    "triage": [],
    "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1ywqsqy": {
+   "author": "modular-panda",
+   "author_url": "https://www.reddit.com/user/modular-panda",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 7,
+   "created_utc": 1798577102,
+   "domain": "self.SFBayHousing",
+   "excerpt": "Hi everyone! My wife and I are relocating from NYC to San Francisco with our cat. I recently finished my PhD and will be starting a new job in the Bay Area in January. We're looking for a place to call home for the next couple of years. What we're looking for 1BR or 2BR apartment January 15, 2027 move-in Up to $5,000/month Cat-friendly...",
+   "external_url": "",
+   "first_seen": "2026-12-30T15:01:20+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "apartments",
+    "Noe Valley",
+    "Hayes Valley",
+    "Eureka Valley / Dolores Heights",
+    "Glen Park",
+    "Duboce Triangle",
+    "Potrero Hill"
+   ],
+   "id": "t3_1ywqsqy",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-30T15:01:20+00:00",
+   "neighborhoods": [
+    "Noe Valley",
+    "Hayes Valley",
+    "Eureka Valley / Dolores Heights",
+    "Glen Park",
+    "Duboce Triangle",
+    "Potrero Hill"
+   ],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/SFBayHousing/comments/1ywqsqy/seeking_married_couple_looking_for_a_catfriendly/",
+   "relevance": 12,
+   "review": null,
+   "score": 0,
+   "sources": "safari",
+   "subreddit": "SFBayHousing",
+   "tiers": {
+    "market": {
+     "count": 1,
+     "hits": [
+      "apartments"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    },
+    "neighborhoods": {
+     "count": 6,
+     "hits": [
+      "Noe Valley",
+      "Hayes Valley",
+      "Eureka Valley / Dolores Heights",
+      "Glen Park",
+      "Duboce Triangle",
+      "Potrero Hill"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 6.0
+    }
+   },
+   "title": "[Seeking] Married couple looking for a cat-friendly 1BR/2BR in San Francisco | January 15 | Up to $5,000/month",
+   "triage": [
+    "Renter looking for a place"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
+  },
+  "t3_1ywweei": {
+   "author": "PoolSmart582",
+   "author_url": "https://www.reddit.com/user/PoolSmart582",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 12,
+   "created_utc": 1798591617,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Many standard Bay Area listing contracts say the listing agent gets the buyer's agent commission if a buyer is unrepresented. In my view, everyone listing a property should object to that clause. I was recently selling a property ( between $2-3 million) and told the agent to strike that clause. She at first balked, but when it was clear...",
+   "external_url": "",
+   "first_seen": "2026-12-30T15:01:24+00:00",
+   "flair": "Agent Commissions",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "buyer's agent",
+    "listing agent",
+    "agent commission"
+   ],
+   "id": "t3_1ywweei",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-30T15:01:24+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ywweei/the_very_least_every_seller_should_do_re_buyer/",
+   "relevance": 24,
+   "review": null,
+   "score": 20,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 4,
+     "hits": [
+      "buyer's agent",
+      "listing agent",
+      "agent commission",
+      "agent commission"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 24.5
+    }
+   },
+   "title": "The very least every seller should do (re: buyer commissions) . . .",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1ywz6m4": {
+   "author": "Ok_Occasion4252",
+   "author_url": "https://www.reddit.com/user/Ok_Occasion4252",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 1,
+   "created_utc": 1798599716,
+   "domain": "self.BayAreaRealEstate",
+   "excerpt": "Repost) given old post was removed for some reason , what went against this house from getting sold? Source: Realtor.com https://www.realtor.com/realestateandhomes-detail/256-E-Charleston-Rd_Palo-Alto_CA_94306_M29822-94408 (Close to street and caltrain are some reason but what’s the expected fair price then?) I see being on the street...",
+   "external_url": "",
+   "first_seen": "2026-12-30T15:01:24+00:00",
+   "flair": "Why is this property not worth the price?",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "realtor",
+    "realtor.com"
+   ],
+   "id": "t3_1ywz6m4",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-30T15:01:24+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1ywz6m4/why_this_property_in_pa_went_unsold/",
+   "relevance": 13,
+   "review": null,
+   "score": 2,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "realtor.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "market": {
+     "count": 1,
+     "hits": [
+      "realtor"
+     ],
+     "label": "Market talk",
+     "points": 6.0
+    }
+   },
+   "title": "Why this property in PA went unsold?",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": true,
    "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 545,
-   "duration_seconds": 29.6,
-   "fetch_log": [],
-   "fetched": 645,
-   "finished_at": "2026-12-08T17:38:52+00:00",
-   "healthy": true,
-   "hot": 1,
-   "kept": 22,
-   "last_successful_crawl": "2026-12-08T17:38:52+00:00",
-   "leads": 1,
-   "mode": "safari",
-   "new": 0,
-   "new_worth_reply": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 0,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "marincounty"
-   ],
-   "subreddits_ok": 11,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "first time home buyer",
-    "condo",
-    "tenants in common",
-    "mortgage"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 645
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 566,
@@ -12700,9 +12939,62 @@
     "rss": 0,
     "safari": 554
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 371,
+   "duration_seconds": 23.5,
+   "fetch_log": [],
+   "fetched": 500,
+   "finished_at": "2026-12-30T15:01:35+00:00",
+   "healthy": true,
+   "hot": 2,
+   "kept": 18,
+   "last_successful_crawl": "2026-12-30T15:01:35+00:00",
+   "leads": 2,
+   "mode": "safari",
+   "new": 5,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 0,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "hoa",
+    "should i buy",
+    "rent vs buy",
+    "escrow"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 500
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 12,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 16,
  "version": 1
 }
