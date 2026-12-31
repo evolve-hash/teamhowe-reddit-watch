@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-28T15:18:13Z",
+ "updated_at": "2026-12-30T15:04:19Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -385,6 +385,48 @@
    "kind": "other",
    "why": "Another realtor polling who plans to buy in 2027, 97 comments already. Competitor engagement post, not a client question.",
    "reviewed_at": "2026-12-28T15:18:13Z"
+  },
+  "t3_1yvxhok": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Gardening service costs and tips, no city named and no buying or selling decision.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1ywdu40": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Newcomer asking about San Francisco apartment rents, 75 comments already. A renter question, not a buyer or seller.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1ywohbb": {
+   "worth_reply": true,
+   "kind": "news",
+   "why": "SF real estate news on a squatter mansion selling at auction, only 1 comment so far. A good topic for an expert comment from Sherri.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1ywm5kb": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "Housing policy news on new home applications, 30 comments and no one making a buy or sell decision.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1ywqsqy": {
+   "worth_reply": false,
+   "kind": "renter",
+   "why": "Couple relocating from NYC looking to rent a cat-friendly 1BR or 2BR. A rental search, not a purchase.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1ywz6m4": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Curiosity about why a Palo Alto house went unsold. Another city and no client decision.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1ywweei": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "Seller opinion on buyer commission clauses, no city named. Venting about agents rather than a decision to help with.",
+   "reviewed_at": "2026-12-30T15:04:19Z"
   }
  }
 }
