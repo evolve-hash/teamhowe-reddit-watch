@@ -1,4 +1,36 @@
 {
- "generated_at": "2026-12-31T14:36:27+00:00",
- "items": []
+ "generated_at": "2026-12-31T17:06:01+00:00",
+ "items": [
+  {
+   "id": "t3_1yxosmp",
+   "subreddit": "AskSF",
+   "title": "mid-30s considering moving to SF from NYC",
+   "body": "Hi! I'm considering moving to the Bay Area. I've lived in NYC for about 10 years and have loved it, but loved it more in my 20s. I have a job offer for a position in Mission Bay. From what I understand, that's kind of the Hudson Yards of SF? Looking for any neighborhood recs for a decent commute and more neighborhood-y vibes... good coffee shops, restaurants, walkable, etc. Appreciate any advice while I make this tough decision!",
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yxosmp/mid30s_considering_moving_to_sf_from_nyc/",
+   "comments": 144,
+   "age_days": 0.7,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "50+ comments already"
+   ],
+   "neighborhoods": [
+    "Mission Bay"
+   ]
+  },
+  {
+   "id": "t3_1yxdott",
+   "subreddit": "bayarea",
+   "title": "Bay Area mall sells for $31.6 million after over a year on the market",
+   "body": "",
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yxdott/bay_area_mall_sells_for_316_million_after_over_a/",
+   "comments": 38,
+   "age_days": 1.0,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "Not clearly San Francisco",
+    "News or article link"
+   ],
+   "neighborhoods": []
+  }
+ ]
 }

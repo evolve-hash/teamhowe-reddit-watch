@@ -1,133 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-31T14:36:27+00:00",
+ "last_successful_crawl": "2026-12-31T17:06:01+00:00",
  "posts": {
-  "t3_1xl4ufo": {
-   "author": "LosIsosceles",
-   "author_url": "https://www.reddit.com/user/LosIsosceles",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793544362,
-   "domain": "sfchronicle.com",
-   "excerpt": "",
-   "external_url": "https://www.sfchronicle.com/opinion/article/california-san-francisco-housing-ballot-measures-22497180.php",
-   "first_seen": "2026-11-01T15:11:08+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "sfchronicle.com"
-   ],
-   "id": "t3_1xl4ufo",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-03T21:00:08+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xl4ufo/san_franciscans_are_voting_on_5_housing_measures/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfchronicle.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "San Franciscans are voting on 5 housing measures this election. Will it make a difference?",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xl8a4p": {
-   "author": "Spacecowboy3541",
-   "author_url": "https://www.reddit.com/user/Spacecowboy3541",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793552594,
-   "domain": "self.AskSF",
-   "excerpt": "So I’ve spent the past month or so looking for a 1bd apartment and average price is around 4k. My budget is around 3-3.3k and I am having luck finding units that check my boxes. I also think that instead of paying so much for rent, I can just throw all this money into equity. Is it better to just buy a condo instead of spending this much...",
-   "external_url": "",
-   "first_seen": "2026-11-01T19:41:45+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buy a condo",
-    "preapproval",
-    "fha loan",
-    "hoa"
-   ],
-   "id": "t3_1xl8a4p",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-06T02:27:18+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1xl8a4p/rent_is_so_expensive_is_it_better_to_just_buy_a/",
-   "relevance": 30,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "AskSF",
-   "tiers": {
-    "intent": {
-     "count": 2,
-     "hits": [
-      "buy a condo",
-      "preapproval"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 17.5
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "hoa"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "fha loan"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "Rent is so expensive is it better to just buy a condo",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1xl951v": {
    "author": "Spacecowboy3541",
    "author_url": "https://www.reddit.com/user/Spacecowboy3541",
@@ -8313,7 +8187,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:19+00:00",
+   "last_seen": "2026-12-31T17:05:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8502,7 +8376,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:19+00:00",
+   "last_seen": "2026-12-31T17:05:48+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -8575,7 +8449,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:18+00:00",
+   "last_seen": "2026-12-31T17:05:47+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -8946,7 +8820,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:18+00:00",
+   "last_seen": "2026-12-31T17:05:47+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9087,7 +8961,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:18+00:00",
+   "last_seen": "2026-12-31T17:05:47+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9223,7 +9097,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:17+00:00",
+   "last_seen": "2026-12-31T17:05:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9296,7 +9170,7 @@
    "id": "t3_1yrn4bn",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:13+00:00",
+   "last_seen": "2026-12-31T17:05:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9551,7 +9425,7 @@
    "id": "t3_1ysbtef",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:17+00:00",
+   "last_seen": "2026-12-31T17:05:46+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -9815,7 +9689,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 107,
+   "comments": 110,
    "created_utc": 1798218080,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "With 2026 almost behind us, I’m curious to hear what prospective homebuyers are thinking. Are you planning to buy in 2027, or are you still waiting for interest rates or home prices to come down? What’s your biggest concern right now - affordability, down payment, competition, or finding the right neighborhood? As a local Realtor, I’d...",
@@ -9835,7 +9709,7 @@
    "id": "t3_1yteuu1",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:17+00:00",
+   "last_seen": "2026-12-31T17:05:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9917,7 +9791,7 @@
    "id": "t3_1ytg8su",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:17+00:00",
+   "last_seen": "2026-12-31T17:05:46+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Parkside",
@@ -9989,7 +9863,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 91,
+   "comments": 92,
    "created_utc": 1798224572,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Merry Christmas 🎄 My spouse and I (30s) are considering buying a small multifamily (>4 units) property. Our combined income is $380k, with $16k/month take-home after retirement contributions. Mortgage + 1.2% property tax + insurance would be around $8k/month, while current rents bring in only about $5.5k. We’d be putting nearly all our...",
@@ -10009,7 +9883,7 @@
    "id": "t3_1yth2zz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:17+00:00",
+   "last_seen": "2026-12-31T17:05:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10083,7 +9957,7 @@
    "id": "t3_1ytoj67",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:17+00:00",
+   "last_seen": "2026-12-31T17:05:46+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10321,34 +10195,40 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 75,
+   "comments": 85,
    "created_utc": 1798543892,
    "domain": "self.AskSF",
-   "excerpt": "",
+   "excerpt": "Hey everyone! I’m moving to San Francisco soon for work and looking at apartments around the Caltrain corridor, particularly Mission Bay and Dogpatch. I’ve been browsing Zillow, and I’m seeing studios going for around $3,900–4,300/month. Interestingly, some 2-bedroom apartments seem to come out to around $3,100 per person when splitting...",
    "external_url": "",
    "first_seen": "2026-12-29T14:57:26+00:00",
    "flair": "",
-   "found_via": "rent out",
-   "has_body": false,
+   "found_via": null,
+   "has_body": true,
    "hits": [
+    "moving to san francisco",
     "moving to sf",
-    "apartments"
+    "apartments",
+    "Central Waterfront / Dogpatch",
+    "Mission Bay"
    ],
    "id": "t3_1ywdu40",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:05+00:00",
-   "neighborhoods": [],
+   "last_seen": "2026-12-31T17:03:35+00:00",
+   "neighborhoods": [
+    "Central Waterfront / Dogpatch",
+    "Mission Bay"
+   ],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1ywdu40/moving_to_sf_are_4k_studios_and_31kperson/",
-   "relevance": 14,
+   "relevance": 18,
    "review": {
     "kind": "renter",
     "why": "Newcomer asking about San Francisco apartment rents, 75 comments already. A renter question, not a buyer or seller.",
     "worth_reply": false
    },
-   "score": 45,
+   "score": 48,
    "sources": "safari",
    "subreddit": "AskSF",
    "tiers": {
@@ -10360,13 +10240,23 @@
      "label": "Market talk",
      "points": 6.0
     },
-    "relocation": {
-     "count": 1,
+    "neighborhoods": {
+     "count": 2,
      "hits": [
+      "Central Waterfront / Dogpatch",
+      "Mission Bay"
+     ],
+     "label": "Team Howe neighborhood",
+     "points": 2.5
+    },
+    "relocation": {
+     "count": 2,
+     "hits": [
+      "moving to san francisco",
       "moving to sf"
      ],
      "label": "Moving to the area",
-     "points": 8.0
+     "points": 10.0
     }
    },
    "title": "Moving to SF – Are $4k studios and $3.1k/person 2-bedroom apartments the norm?",
@@ -10382,7 +10272,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 30,
+   "comments": 35,
    "created_utc": 1798566167,
    "domain": "sfchronicle.com",
    "excerpt": "",
@@ -10398,7 +10288,7 @@
    "id": "t3_1ywm5kb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:30:58+00:00",
+   "last_seen": "2026-12-31T17:03:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10409,7 +10299,7 @@
     "why": "Housing policy news on new home applications, 30 comments and no one making a buy or sell decision.",
     "worth_reply": false
    },
-   "score": 53,
+   "score": 64,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -10443,7 +10333,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 1,
+   "comments": 3,
    "created_utc": 1798571602,
    "domain": "realtor.com",
    "excerpt": "",
@@ -10460,7 +10350,7 @@
    "id": "t3_1ywohbb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:30:58+00:00",
+   "last_seen": "2026-12-31T17:03:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10471,7 +10361,7 @@
     "why": "SF real estate news on a squatter mansion selling at auction, only 1 comment so far. A good topic for an expert comment from Sherri.",
     "worth_reply": true
    },
-   "score": 46,
+   "score": 59,
    "sources": "safari",
    "subreddit": "sanfrancisco",
    "tiers": {
@@ -10511,7 +10401,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 7,
+   "comments": 10,
    "created_utc": 1798577102,
    "domain": "self.SFBayHousing",
    "excerpt": "Hi everyone! My wife and I are relocating from NYC to San Francisco with our cat. I recently finished my PhD and will be starting a new job in the Bay Area in January. We're looking for a place to call home for the next couple of years. What we're looking for 1BR or 2BR apartment January 15, 2027 move-in Up to $5,000/month Cat-friendly...",
@@ -10532,7 +10422,7 @@
    "id": "t3_1ywqsqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:11+00:00",
+   "last_seen": "2026-12-31T17:03:43+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Hayes Valley",
@@ -10589,7 +10479,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 12,
+   "comments": 15,
    "created_utc": 1798591617,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Many standard Bay Area listing contracts say the listing agent gets the buyer's agent commission if a buyer is unrepresented. In my view, everyone listing a property should object to that clause. I was recently selling a property ( between $2-3 million) and told the agent to strike that clause. She at first balked, but when it was clear...",
@@ -10606,7 +10496,7 @@
    "id": "t3_1ywweei",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:15+00:00",
+   "last_seen": "2026-12-31T17:05:44+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10617,7 +10507,7 @@
     "why": "Seller opinion on buyer commission clauses, no city named. Venting about agents rather than a decision to help with.",
     "worth_reply": false
    },
-   "score": 20,
+   "score": 23,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -10646,7 +10536,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 1,
+   "comments": 3,
    "created_utc": 1798599716,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "Repost) given old post was removed for some reason , what went against this house from getting sold? Source: Realtor.com https://www.realtor.com/realestateandhomes-detail/256-E-Charleston-Rd_Palo-Alto_CA_94306_M29822-94408 (Close to street and caltrain are some reason but what’s the expected fair price then?) I see being on the street...",
@@ -10662,7 +10552,7 @@
    "id": "t3_1ywz6m4",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T14:36:15+00:00",
+   "last_seen": "2026-12-31T17:05:44+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10700,62 +10590,130 @@
    ],
    "unplaced": true,
    "verdict": "watch"
+  },
+  "t3_1yxdott": {
+   "author": "BlockIsland401",
+   "author_url": "https://www.reddit.com/user/BlockIsland401",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 38,
+   "created_utc": 1798646252,
+   "domain": "sfgate.com",
+   "excerpt": "",
+   "external_url": "https://www.sfgate.com/local/article/bay-area-mall-sale-22601473.php",
+   "first_seen": "2026-12-31T17:03:41+00:00",
+   "flair": "Food, Shopping & Services",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "sfgate.com",
+    "$31.6 million"
+   ],
+   "id": "t3_1yxdott",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-31T17:03:41+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/bayarea/comments/1yxdott/bay_area_mall_sells_for_316_million_after_over_a/",
+   "relevance": 12,
+   "review": null,
+   "score": 201,
+   "sources": "safari",
+   "subreddit": "bayarea",
+   "tiers": {
+    "domains": {
+     "count": 1,
+     "hits": [
+      "sfgate.com"
+     ],
+     "label": "Real estate news / listing source",
+     "points": 7.0
+    },
+    "patterns": {
+     "count": 1,
+     "hits": [
+      "$31.6 million"
+     ],
+     "label": "Price / listing pattern",
+     "points": 5.0
+    }
+   },
+   "title": "Bay Area mall sells for $31.6 million after over a year on the market",
+   "triage": [
+    "Not clearly San Francisco",
+    "News or article link"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yxosmp": {
+   "author": "Zealousideal_Bill894",
+   "author_url": "https://www.reddit.com/user/Zealousideal_Bill894",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 144,
+   "created_utc": 1798673689,
+   "domain": "self.AskSF",
+   "excerpt": "Hi! I'm considering moving to the Bay Area. I've lived in NYC for about 10 years and have loved it, but loved it more in my 20s. I have a job offer for a position in Mission Bay. From what I understand, that's kind of the Hudson Yards of SF? Looking for any neighborhood recs for a decent commute and more neighborhood-y vibes... good...",
+   "external_url": "",
+   "first_seen": "2026-12-31T17:03:32+00:00",
+   "flair": "",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "moving to sf",
+    "moving to the bay area",
+    "moving to the bay",
+    "Mission Bay"
+   ],
+   "id": "t3_1yxosmp",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2026-12-31T17:03:32+00:00",
+   "neighborhoods": [
+    "Mission Bay"
+   ],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/AskSF/comments/1yxosmp/mid30s_considering_moving_to_sf_from_nyc/",
+   "relevance": 12,
+   "review": null,
+   "score": 31,
+   "sources": "safari",
+   "subreddit": "AskSF",
+   "tiers": {
+    "neighborhoods": {
+     "count": 1,
+     "hits": [
+      "Mission Bay"
+     ],
+     "label": "Team Howe neighborhood (not counted - no property signal)",
+     "points": 0.0
+    },
+    "relocation": {
+     "count": 3,
+     "hits": [
+      "moving to sf",
+      "moving to the bay area",
+      "moving to the bay"
+     ],
+     "label": "Moving to the area",
+     "points": 12.0
+    }
+   },
+   "title": "mid-30s considering moving to SF from NYC",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 458,
-   "duration_seconds": 29.5,
-   "fetch_log": [],
-   "fetched": 542,
-   "finished_at": "2026-12-08T20:07:24+00:00",
-   "healthy": true,
-   "hot": 1,
-   "kept": 23,
-   "last_successful_crawl": "2026-12-08T20:07:24+00:00",
-   "leads": 1,
-   "mode": "safari",
-   "new": 0,
-   "new_worth_reply": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 1,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [
-    "sanfranciscohousing",
-    "marincounty"
-   ],
-   "subreddits_ok": 10,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "should i buy",
-    "rent vs buy",
-    "escrow",
-    "down payment"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 542
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 594,
@@ -12846,9 +12804,62 @@
     "rss": 0,
     "safari": 500
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 534,
+   "duration_seconds": 156.4,
+   "fetch_log": [],
+   "fetched": 707,
+   "finished_at": "2026-12-31T17:06:01+00:00",
+   "healthy": true,
+   "hot": 3,
+   "kept": 20,
+   "last_successful_crawl": "2026-12-31T17:06:01+00:00",
+   "leads": 2,
+   "mode": "safari",
+   "new": 2,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 2,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "selling my house",
+    "home prices",
+    "first time home buyer",
+    "condo"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 707
+   }
   }
  ],
- "subreddit_cursor": 0,
- "sweep_cursor": 3,
+ "subreddit_cursor": 2,
+ "sweep_cursor": 7,
  "version": 1
 }
