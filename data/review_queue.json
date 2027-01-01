@@ -1,4 +1,33 @@
 {
- "generated_at": "2027-01-01T14:21:05+00:00",
- "items": []
+ "generated_at": "2027-01-01T18:26:32+00:00",
+ "items": [
+  {
+   "id": "t3_1yyf803",
+   "subreddit": "sanfrancisco",
+   "title": "San Francisco added a net total of 553 housing units in 2026, an 80% decrease from the 2832 units in 2025.",
+   "body": "EDIT: I don't know why this post was tagged under 'Crime', if mods could please fix.\n\nSource, the San Francisco housing dashboard completed section: San Francisco Housing Dashboard | SF Planning. \n\nThis only makes room for about 1000 -1500 net new residents. On top of this, there are only 2854 units authorized to begin, or currently under, construction -- so we could add at most those many net units in 2027, when clearly far more is needed. \n\nThis is just shameful, especially when the city is facing an influx of newcomers from the AI boom pricing out longtime residents. \n\nA lot has purportedly been done policy wise in the past few years to try and fix this (Lurie's family zoning plan, density bonuses, streamlined approval etc...) but it will take time to see their effects (if there are any). There are still 78,000 units in the approval/development pipeline. Rising construction and development costs due to tariffs, labor shortages, etc.. certainly haven't helped. \n\nI might get flamed for this, but maybe we should have publicly funded housing that doesn't need to turn a profit -- hell, Anthropic reportedly gave $200 million to finance affordable housing construction, make the big companies driving the AI boom pay their fair share to the city that they are transforming. I'm certainly preaching to the choir, but as a San Francisco native, I hate to see it become a place where only AI tech bros can afford to live, and the actual cultural backbone gets priced out.",
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yyf803/san_francisco_added_a_net_total_of_553_housing/",
+   "comments": 85,
+   "age_days": 0.9,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "50+ comments already"
+   ],
+   "neighborhoods": []
+  },
+  {
+   "id": "t3_1yy8odl",
+   "subreddit": "BayAreaRealEstate",
+   "title": "Can’t Make This Up: Listing Agent Confirms Receipt of Offer, Then Says She Never Received It a Week Later",
+   "body": "",
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yy8odl/cant_make_this_up_listing_agent_confirms_receipt/",
+   "comments": 39,
+   "age_days": 1.1,
+   "rule_verdict": "watch",
+   "rule_reasons": [
+    "Not clearly San Francisco"
+   ],
+   "neighborhoods": []
+  }
+ ]
 }

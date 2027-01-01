@@ -1,67 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2027-01-01T14:21:05+00:00",
+ "last_successful_crawl": "2027-01-01T18:26:32+00:00",
  "posts": {
-  "t3_1xm0br8": {
-   "author": "AcademicSand1034",
-   "author_url": "https://www.reddit.com/user/AcademicSand1034",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793633534,
-   "domain": "missionlocal.org",
-   "excerpt": "",
-   "external_url": "https://missionlocal.org/2026/11/san-francisco-housing-affordability-plans/",
-   "first_seen": "2026-11-02T15:55:39+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "housing",
-    "housing affordability",
-    "missionlocal.org"
-   ],
-   "id": "t3_1xm0br8",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-04T01:23:19+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xm0br8/we_asked_every_sf_politician_and_major_candidate/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "missionlocal.org"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "housing",
-      "housing affordability"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    }
-   },
-   "title": "We asked every S.F. politician and major candidate: How would you fix housing affordability?",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1xmd0l6": {
    "author": "ken-reddit",
    "author_url": "https://www.reddit.com/user/ken-reddit",
@@ -8442,7 +8382,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:51+00:00",
+   "last_seen": "2027-01-01T18:26:21+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8584,7 +8524,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:50+00:00",
+   "last_seen": "2027-01-01T18:26:20+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8723,7 +8663,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:50+00:00",
+   "last_seen": "2027-01-01T18:26:20+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9051,7 +8991,7 @@
    "id": "t3_1ysbtef",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:50+00:00",
+   "last_seen": "2027-01-01T18:26:20+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -9315,7 +9255,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 110,
+   "comments": 113,
    "created_utc": 1798218080,
    "domain": "self.BayAreaRealEstate",
    "excerpt": "With 2026 almost behind us, I’m curious to hear what prospective homebuyers are thinking. Are you planning to buy in 2027, or are you still waiting for interest rates or home prices to come down? What’s your biggest concern right now - affordability, down payment, competition, or finding the right neighborhood? As a local Realtor, I’d...",
@@ -9335,7 +9275,7 @@
    "id": "t3_1yteuu1",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:50+00:00",
+   "last_seen": "2027-01-01T18:26:20+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9346,7 +9286,7 @@
     "why": "Another realtor polling who plans to buy in 2027, 97 comments already. Competitor engagement post, not a client question.",
     "worth_reply": false
    },
-   "score": 27,
+   "score": 29,
    "sources": "safari",
    "subreddit": "BayAreaRealEstate",
    "tiers": {
@@ -9417,7 +9357,7 @@
    "id": "t3_1ytg8su",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:50+00:00",
+   "last_seen": "2027-01-01T18:26:20+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Parkside",
@@ -9509,7 +9449,7 @@
    "id": "t3_1yth2zz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:50+00:00",
+   "last_seen": "2027-01-01T18:26:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9583,7 +9523,7 @@
    "id": "t3_1ytoj67",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:49+00:00",
+   "last_seen": "2027-01-01T18:26:19+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9821,40 +9761,34 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 85,
+   "comments": 91,
    "created_utc": 1798543892,
    "domain": "self.AskSF",
-   "excerpt": "Hey everyone! I’m moving to San Francisco soon for work and looking at apartments around the Caltrain corridor, particularly Mission Bay and Dogpatch. I’ve been browsing Zillow, and I’m seeing studios going for around $3,900–4,300/month. Interestingly, some 2-bedroom apartments seem to come out to around $3,100 per person when splitting...",
+   "excerpt": "",
    "external_url": "",
    "first_seen": "2026-12-29T14:57:26+00:00",
    "flair": "",
-   "found_via": null,
-   "has_body": true,
+   "found_via": "rent out",
+   "has_body": false,
    "hits": [
-    "moving to san francisco",
     "moving to sf",
-    "apartments",
-    "Central Waterfront / Dogpatch",
-    "Mission Bay"
+    "apartments"
    ],
    "id": "t3_1ywdu40",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:35+00:00",
-   "neighborhoods": [
-    "Central Waterfront / Dogpatch",
-    "Mission Bay"
-   ],
+   "last_seen": "2027-01-01T18:26:15+00:00",
+   "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1ywdu40/moving_to_sf_are_4k_studios_and_31kperson/",
-   "relevance": 18,
+   "relevance": 14,
    "review": {
     "kind": "renter",
     "why": "Newcomer asking about San Francisco apartment rents, 75 comments already. A renter question, not a buyer or seller.",
     "worth_reply": false
    },
-   "score": 48,
+   "score": 50,
    "sources": "safari",
    "subreddit": "AskSF",
    "tiers": {
@@ -9866,23 +9800,13 @@
      "label": "Market talk",
      "points": 6.0
     },
-    "neighborhoods": {
-     "count": 2,
-     "hits": [
-      "Central Waterfront / Dogpatch",
-      "Mission Bay"
-     ],
-     "label": "Team Howe neighborhood",
-     "points": 2.5
-    },
     "relocation": {
-     "count": 2,
+     "count": 1,
      "hits": [
-      "moving to san francisco",
       "moving to sf"
      ],
      "label": "Moving to the area",
-     "points": 10.0
+     "points": 8.0
     }
    },
    "title": "Moving to SF – Are $4k studios and $3.1k/person 2-bedroom apartments the norm?",
@@ -10122,7 +10046,7 @@
    "id": "t3_1ywweei",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:48+00:00",
+   "last_seen": "2027-01-01T18:26:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10178,7 +10102,7 @@
    "id": "t3_1ywz6m4",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:48+00:00",
+   "last_seen": "2027-01-01T18:26:18+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10285,7 +10209,7 @@
    "base_is_lead": false,
    "base_verdict": "watch",
    "city_unknown": false,
-   "comments": 144,
+   "comments": 230,
    "created_utc": 1798673689,
    "domain": "self.AskSF",
    "excerpt": "Hi! I'm considering moving to the Bay Area. I've lived in NYC for about 10 years and have loved it, but loved it more in my 20s. I have a job offer for a position in Mission Bay. From what I understand, that's kind of the Hudson Yards of SF? Looking for any neighborhood recs for a decent commute and more neighborhood-y vibes... good...",
@@ -10303,7 +10227,7 @@
    "id": "t3_1yxosmp",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2027-01-01T14:20:33+00:00",
+   "last_seen": "2027-01-01T18:26:14+00:00",
    "neighborhoods": [
     "Mission Bay"
    ],
@@ -10316,7 +10240,7 @@
     "why": "NYC mover asking for neighborhood vibes near Mission Bay, no buy or rent decision stated, and already 144 comments so the thread is saturated.",
     "worth_reply": false
    },
-   "score": 31,
+   "score": 38,
    "sources": "safari",
    "subreddit": "AskSF",
    "tiers": {
@@ -10345,59 +10269,118 @@
    ],
    "unplaced": false,
    "verdict": "watch"
+  },
+  "t3_1yy8odl": {
+   "author": "ShopProp",
+   "author_url": "https://www.reddit.com/user/ShopProp",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 39,
+   "created_utc": 1798736303,
+   "domain": "reddit.com",
+   "excerpt": "",
+   "external_url": "",
+   "first_seen": "2027-01-01T18:26:17+00:00",
+   "flair": "Discussion",
+   "found_via": null,
+   "has_body": false,
+   "hits": [
+    "listing agent"
+   ],
+   "id": "t3_1yy8odl",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2027-01-01T18:26:17+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1yy8odl/cant_make_this_up_listing_agent_confirms_receipt/",
+   "relevance": 14,
+   "review": null,
+   "score": 72,
+   "sources": "safari",
+   "subreddit": "BayAreaRealEstate",
+   "tiers": {
+    "intent": {
+     "count": 1,
+     "hits": [
+      "listing agent"
+     ],
+     "label": "Buyer / seller intent",
+     "points": 14.0
+    }
+   },
+   "title": "Can’t Make This Up: Listing Agent Confirms Receipt of Offer, Then Says She Never Received It a Week Later",
+   "triage": [
+    "Not clearly San Francisco"
+   ],
+   "unplaced": true,
+   "verdict": "watch"
+  },
+  "t3_1yyf803": {
+   "author": "fulldroid",
+   "author_url": "https://www.reddit.com/user/fulldroid",
+   "base_is_lead": false,
+   "base_verdict": "watch",
+   "city_unknown": false,
+   "comments": 85,
+   "created_utc": 1798754457,
+   "domain": "self.sanfrancisco",
+   "excerpt": "EDIT: I don't know why this post was tagged under 'Crime', if mods could please fix. Source, the San Francisco housing dashboard completed section: San Francisco Housing Dashboard | SF Planning. This only makes room for about 1000 -1500 net new residents. On top of this, there are only 2854 units authorized to begin, or currently under,...",
+   "external_url": "",
+   "first_seen": "2027-01-01T18:26:07+00:00",
+   "flair": "Crime",
+   "found_via": null,
+   "has_body": true,
+   "hits": [
+    "housing",
+    "affordable housing",
+    "priced out",
+    "sf planning"
+   ],
+   "id": "t3_1yyf803",
+   "is_lead": false,
+   "is_new": true,
+   "last_seen": "2027-01-01T18:26:07+00:00",
+   "neighborhoods": [],
+   "out_of_area": [],
+   "owner_leasing": false,
+   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1yyf803/san_francisco_added_a_net_total_of_553_housing/",
+   "relevance": 17,
+   "review": null,
+   "score": 132,
+   "sources": "safari",
+   "subreddit": "sanfrancisco",
+   "tiers": {
+    "market": {
+     "count": 3,
+     "hits": [
+      "housing",
+      "affordable housing",
+      "priced out"
+     ],
+     "label": "Market talk",
+     "points": 9.0
+    },
+    "sf_specific": {
+     "count": 1,
+     "hits": [
+      "sf planning"
+     ],
+     "label": "SF-specific real estate signals",
+     "points": 8.0
+    }
+   },
+   "title": "San Francisco added a net total of 553 housing units in 2026, an 80% decrease from the 2832 units in 2025.",
+   "triage": [
+    "50+ comments already"
+   ],
+   "unplaced": false,
+   "verdict": "watch"
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 567,
-   "duration_seconds": 41.5,
-   "fetch_log": [],
-   "fetched": 677,
-   "finished_at": "2026-12-08T22:30:35+00:00",
-   "healthy": true,
-   "hot": 1,
-   "kept": 22,
-   "last_successful_crawl": "2026-12-08T22:30:35+00:00",
-   "leads": 1,
-   "mode": "safari",
-   "new": 0,
-   "new_worth_reply": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 2,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [],
-   "subreddits_ok": 12,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "home prices",
-    "first time home buyer",
-    "condo",
-    "tenants in common"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 677
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 602,
@@ -12494,9 +12477,62 @@
     "rss": 0,
     "safari": 707
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 367,
+   "duration_seconds": 141.3,
+   "fetch_log": [],
+   "fetched": 525,
+   "finished_at": "2027-01-01T18:26:32+00:00",
+   "healthy": true,
+   "hot": 3,
+   "kept": 14,
+   "last_successful_crawl": "2027-01-01T18:26:32+00:00",
+   "leads": 2,
+   "mode": "safari",
+   "new": 2,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 1,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "property tax",
+    "hoa",
+    "should i buy",
+    "rent vs buy"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 525
+   }
   }
  ],
- "subreddit_cursor": 4,
- "sweep_cursor": 11,
+ "subreddit_cursor": 6,
+ "sweep_cursor": 15,
  "version": 1
 }
