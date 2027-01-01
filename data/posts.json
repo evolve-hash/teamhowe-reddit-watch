@@ -1,385 +1,7 @@
 {
  "alerted": {},
- "last_successful_crawl": "2026-12-31T17:06:01+00:00",
+ "last_successful_crawl": "2027-01-01T14:21:05+00:00",
  "posts": {
-  "t3_1xl951v": {
-   "author": "Spacecowboy3541",
-   "author_url": "https://www.reddit.com/user/Spacecowboy3541",
-   "base_is_lead": true,
-   "base_verdict": "hot",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793554569,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "So I’ve spent the past month or so looking for a 1bd apartment and average price is around 4k. My budget is around 3-3.3k and I am having luck finding units that check my boxes. I also think that instead of paying so much for rent, I can just throw all this money into equity. Is it better to just buy a condo instead of spending this much...",
-   "external_url": "",
-   "first_seen": "2026-11-01T19:43:29+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buy a condo",
-    "preapproval",
-    "fha loan",
-    "hoa"
-   ],
-   "id": "t3_1xl951v",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-17T13:30:19+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xl951v/rent_is_so_expensive_is_it_better_to_just_buy_a/",
-   "relevance": 30,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 2,
-     "hits": [
-      "buy a condo",
-      "preapproval"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 17.5
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "hoa"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "transaction": {
-     "count": 1,
-     "hits": [
-      "fha loan"
-     ],
-     "label": "Transaction mechanics",
-     "points": 7.0
-    }
-   },
-   "title": "Rent is so expensive is it better to just buy a condo",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xlaodu": {
-   "author": "Qpac18",
-   "author_url": "https://www.reddit.com/user/Qpac18",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793558144,
-   "domain": "sfstandard.com",
-   "excerpt": "",
-   "external_url": "https://sfstandard.com/2026/11/01/marina-safeway-nimby-civil-rights-lawsuit/",
-   "first_seen": "2026-11-01T19:41:38+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": false,
-   "hits": [
-    "nimby",
-    "sfstandard.com"
-   ],
-   "id": "t3_1xlaodu",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-03T21:00:08+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xlaodu/marina_safeway_lawsuit_hinges_on_this_klanera_law/",
-   "relevance": 13,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "sfstandard.com"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "nimby"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Marina Safeway lawsuit hinges on this Klan-era law",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xlhdfk": {
-   "author": "holdontoyourbuttress",
-   "author_url": "https://www.reddit.com/user/holdontoyourbuttress",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793574702,
-   "domain": "self.sanfrancisco",
-   "excerpt": "You can see it for yourself here. https://www.localcandidates.org/politicians/scott-wiener/donors open ai, anthropic, google, and other tech companies are betting big on him. do you think they would do that if they thought he was going to regulate them? Other top donors includes multiple realtor associations, which again is a big red...",
-   "external_url": "",
-   "first_seen": "2026-11-01T23:37:02+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buy a house",
-    "rent or buy",
-    "realtor",
-    "missionlocal.org",
-    "want to rent"
-   ],
-   "id": "t3_1xlhdfk",
-   "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-11-01T23:37:02+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/sanfrancisco/comments/1xlhdfk/even_if_you_know_nothing_about_their_positions/",
-   "relevance": 16,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "sanfrancisco",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "missionlocal.org"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "intent": {
-     "count": 2,
-     "hits": [
-      "buy a house",
-      "rent or buy"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 17.5
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "realtor"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "negative": {
-     "count": 1,
-     "hits": [
-      "want to rent"
-     ],
-     "label": "Not a sale conversation",
-     "points": -14.0
-    }
-   },
-   "title": "Even if you know nothing about their positions, Chan's donors vs. Weiner's should tell you a lot.",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xlsrnn": {
-   "author": "Particular_Pound3286",
-   "author_url": "https://www.reddit.com/user/Particular_Pound3286",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793611947,
-   "domain": "self.AskSF",
-   "excerpt": "Hi sorry I’m sure it’s been asked plenty, but I’m a new grad trying to move to SF, and I know it’s ideal to have roommates, but I’m really not sure where to look! I’m trying Facebook groups and I’m doing Craigslist, but I feel like neither are yielding too much results. I’m also wondering if there’s somewhere I can go to look much more...",
-   "external_url": "",
-   "first_seen": "2026-11-02T15:55:46+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "move to sf",
-    "housing"
-   ],
-   "id": "t3_1xlsrnn",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-06T17:58:30+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/AskSF/comments/1xlsrnn/howwhere_to_find_housing/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "AskSF",
-   "tiers": {
-    "market": {
-     "count": 1,
-     "hits": [
-      "housing"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    },
-    "relocation": {
-     "count": 1,
-     "hits": [
-      "move to sf"
-     ],
-     "label": "Moving to the area",
-     "points": 8.0
-    }
-   },
-   "title": "How/Where to Find Housing",
-   "triage": [
-    "Older than 10 days"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
-  "t3_1xltk9g": {
-   "author": "marinagirl101",
-   "author_url": "https://www.reddit.com/user/marinagirl101",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793614907,
-   "domain": "self.BayAreaRealEstate",
-   "excerpt": "I don’t understand the Bay Area anthropic ipo real estate panic. Many anthropic employees work in nyc. Additionally they may not originally be from the Bay Area and therefore may have no interest in buying a home here!",
-   "external_url": "",
-   "first_seen": "2026-11-02T15:57:31+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "buying a home",
-    "real estate"
-   ],
-   "id": "t3_1xltk9g",
-   "is_lead": false,
-   "is_new": false,
-   "last_seen": "2026-11-17T13:30:19+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/BayAreaRealEstate/comments/1xltk9g/anthropic/",
-   "relevance": 20,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "BayAreaRealEstate",
-   "tiers": {
-    "intent": {
-     "count": 1,
-     "hits": [
-      "buying a home"
-     ],
-     "label": "Buyer / seller intent",
-     "points": 14.0
-    },
-    "market": {
-     "count": 1,
-     "hits": [
-      "real estate"
-     ],
-     "label": "Market talk",
-     "points": 6.0
-    }
-   },
-   "title": "Anthropic",
-   "triage": [
-    "Not clearly San Francisco",
-    "Older than 10 days"
-   ],
-   "unplaced": true,
-   "verdict": "watch"
-  },
-  "t3_1xlxe9m": {
-   "author": "PacificaPal",
-   "author_url": "https://www.reddit.com/user/PacificaPal",
-   "base_is_lead": false,
-   "base_verdict": "watch",
-   "city_unknown": false,
-   "comments": null,
-   "created_utc": 1793626666,
-   "domain": "missionlocal.org",
-   "excerpt": "Mission Local-- some of the best reporting in San Francisco",
-   "external_url": "https://missionlocal.org/2026/11/san-francisco-housing-affordability-plans/",
-   "first_seen": "2026-11-04T09:17:11+00:00",
-   "flair": "",
-   "found_via": null,
-   "has_body": true,
-   "hits": [
-    "housing",
-    "housing affordability",
-    "missionlocal.org"
-   ],
-   "id": "t3_1xlxe9m",
-   "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-11-04T09:17:11+00:00",
-   "neighborhoods": [],
-   "out_of_area": [],
-   "owner_leasing": false,
-   "permalink": "https://www.reddit.com/r/bayarea/comments/1xlxe9m/housing_affordability_here_are_san_francisco/",
-   "relevance": 14,
-   "review": null,
-   "score": null,
-   "sources": "rss",
-   "subreddit": "bayarea",
-   "tiers": {
-    "domains": {
-     "count": 1,
-     "hits": [
-      "missionlocal.org"
-     ],
-     "label": "Real estate news / listing source",
-     "points": 7.0
-    },
-    "market": {
-     "count": 2,
-     "hits": [
-      "housing",
-      "housing affordability"
-     ],
-     "label": "Market talk",
-     "points": 7.5
-    }
-   },
-   "title": "Housing affordability: Here are San Francisco officials' plans",
-   "triage": [
-    "Older than 10 days",
-    "News or article link"
-   ],
-   "unplaced": false,
-   "verdict": "watch"
-  },
   "t3_1xm0br8": {
    "author": "AcademicSand1034",
    "author_url": "https://www.reddit.com/user/AcademicSand1034",
@@ -8187,7 +7809,7 @@
    "id": "t3_1yl418r",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:48+00:00",
+   "last_seen": "2027-01-01T14:20:52+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8376,7 +7998,7 @@
    "id": "t3_1ynnfg2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:48+00:00",
+   "last_seen": "2027-01-01T14:20:51+00:00",
    "neighborhoods": [
     "Portola"
    ],
@@ -8449,7 +8071,7 @@
    "id": "t3_1yo4mn2",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:47+00:00",
+   "last_seen": "2027-01-01T14:20:51+00:00",
    "neighborhoods": [
     "Bernal Heights",
     "Noe Valley",
@@ -8820,7 +8442,7 @@
    "id": "t3_1ypq3vc",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:47+00:00",
+   "last_seen": "2027-01-01T14:20:51+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -8927,6 +8549,7 @@
    },
    "title": "SF home values are up 18.3% in a year. The typical home now costs about $1.5M, an all-time high",
    "triage": [
+    "Older than 10 days",
     "50+ comments already",
     "News or article link"
    ],
@@ -8961,7 +8584,7 @@
    "id": "t3_1yqi9dw",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:47+00:00",
+   "last_seen": "2027-01-01T14:20:50+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9007,7 +8630,9 @@
     }
    },
    "title": "Buying a $1.2M–$4M home in the Bay Area?",
-   "triage": [],
+   "triage": [
+    "Older than 10 days"
+   ],
    "unplaced": false,
    "verdict": "watch"
   },
@@ -9067,6 +8692,7 @@
    },
    "title": "California's ADU boom is uneven — and experts say it could slow",
    "triage": [
+    "Older than 10 days",
     "News or article link"
    ],
    "unplaced": false,
@@ -9097,7 +8723,7 @@
    "id": "t3_1yrdfza",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:46+00:00",
+   "last_seen": "2027-01-01T14:20:50+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9170,7 +8796,7 @@
    "id": "t3_1yrn4bn",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:42+00:00",
+   "last_seen": "2027-01-01T14:20:45+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9425,7 +9051,7 @@
    "id": "t3_1ysbtef",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:46+00:00",
+   "last_seen": "2027-01-01T14:20:50+00:00",
    "neighborhoods": [],
    "out_of_area": [
     "the peninsula"
@@ -9709,7 +9335,7 @@
    "id": "t3_1yteuu1",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:46+00:00",
+   "last_seen": "2027-01-01T14:20:50+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9791,7 +9417,7 @@
    "id": "t3_1ytg8su",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:46+00:00",
+   "last_seen": "2027-01-01T14:20:50+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Parkside",
@@ -9883,7 +9509,7 @@
    "id": "t3_1yth2zz",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:46+00:00",
+   "last_seen": "2027-01-01T14:20:50+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -9957,7 +9583,7 @@
    "id": "t3_1ytoj67",
    "is_lead": true,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:46+00:00",
+   "last_seen": "2027-01-01T14:20:49+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10214,7 +9840,7 @@
    "id": "t3_1ywdu40",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:03:35+00:00",
+   "last_seen": "2027-01-01T14:20:35+00:00",
    "neighborhoods": [
     "Central Waterfront / Dogpatch",
     "Mission Bay"
@@ -10288,7 +9914,7 @@
    "id": "t3_1ywm5kb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:03:29+00:00",
+   "last_seen": "2027-01-01T14:20:30+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10350,7 +9976,7 @@
    "id": "t3_1ywohbb",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:03:29+00:00",
+   "last_seen": "2027-01-01T14:20:29+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10422,7 +10048,7 @@
    "id": "t3_1ywqsqy",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:03:43+00:00",
+   "last_seen": "2027-01-01T14:20:44+00:00",
    "neighborhoods": [
     "Noe Valley",
     "Hayes Valley",
@@ -10496,7 +10122,7 @@
    "id": "t3_1ywweei",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:44+00:00",
+   "last_seen": "2027-01-01T14:20:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10552,7 +10178,7 @@
    "id": "t3_1ywz6m4",
    "is_lead": false,
    "is_new": false,
-   "last_seen": "2026-12-31T17:05:44+00:00",
+   "last_seen": "2027-01-01T14:20:48+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
@@ -10612,14 +10238,18 @@
    ],
    "id": "t3_1yxdott",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-31T17:03:41+00:00",
+   "is_new": false,
+   "last_seen": "2027-01-01T14:20:42+00:00",
    "neighborhoods": [],
    "out_of_area": [],
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/bayarea/comments/1yxdott/bay_area_mall_sells_for_316_million_after_over_a/",
    "relevance": 12,
-   "review": null,
+   "review": {
+    "kind": "news",
+    "why": "News link about a Bay Area mall sale, not clearly San Francisco and not a buy or sell decision by a person.",
+    "worth_reply": false
+   },
    "score": 201,
    "sources": "safari",
    "subreddit": "bayarea",
@@ -10672,8 +10302,8 @@
    ],
    "id": "t3_1yxosmp",
    "is_lead": false,
-   "is_new": true,
-   "last_seen": "2026-12-31T17:03:32+00:00",
+   "is_new": false,
+   "last_seen": "2027-01-01T14:20:33+00:00",
    "neighborhoods": [
     "Mission Bay"
    ],
@@ -10681,7 +10311,11 @@
    "owner_leasing": false,
    "permalink": "https://www.reddit.com/r/AskSF/comments/1yxosmp/mid30s_considering_moving_to_sf_from_nyc/",
    "relevance": 12,
-   "review": null,
+   "review": {
+    "kind": "other",
+    "why": "NYC mover asking for neighborhood vibes near Mission Bay, no buy or rent decision stated, and already 144 comments so the thread is saturated.",
+    "worth_reply": false
+   },
    "score": 31,
    "sources": "safari",
    "subreddit": "AskSF",
@@ -10714,56 +10348,6 @@
   }
  },
  "runs": [
-  {
-   "blocked_hosts": {},
-   "considered": 594,
-   "duration_seconds": 36.7,
-   "fetch_log": [],
-   "fetched": 704,
-   "finished_at": "2026-12-08T21:21:48+00:00",
-   "healthy": true,
-   "hot": 1,
-   "kept": 23,
-   "last_successful_crawl": "2026-12-08T21:21:48+00:00",
-   "leads": 1,
-   "mode": "safari",
-   "new": 0,
-   "new_worth_reply": 0,
-   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
-   "pruned": 0,
-   "rate_limit_wait_seconds": 0.0,
-   "rate_limited": 0,
-   "subreddits_configured": 12,
-   "subreddits_failed": [],
-   "subreddits_ok": 12,
-   "subreddits_this_run": [
-    "sanfrancisco",
-    "AskSF",
-    "bayarea",
-    "SFBayHousing",
-    "BayAreaRealEstate",
-    "sanfranciscohousing",
-    "SFHousing",
-    "OaklandCA",
-    "marincounty",
-    "SouthBay",
-    "RealEstate",
-    "FirstTimeHomeBuyer"
-   ],
-   "sweeps_this_run": [
-    "realtor",
-    "real estate agent",
-    "buying a house",
-    "selling my house"
-   ],
-   "transport_counts": {
-    "old_html": 0,
-    "old_search": 0,
-    "pullpush": 0,
-    "rss": 0,
-    "safari": 704
-   }
-  },
   {
    "blocked_hosts": {},
    "considered": 567,
@@ -12857,9 +12441,62 @@
     "rss": 0,
     "safari": 707
    }
+  },
+  {
+   "blocked_hosts": {},
+   "considered": 530,
+   "duration_seconds": 39.1,
+   "fetch_log": [],
+   "fetched": 707,
+   "finished_at": "2027-01-01T14:21:05+00:00",
+   "healthy": true,
+   "hot": 3,
+   "kept": 20,
+   "last_successful_crawl": "2027-01-01T14:21:05+00:00",
+   "leads": 2,
+   "mode": "safari",
+   "new": 0,
+   "new_worth_reply": 0,
+   "proxy_base": "https://teamhowe-reddit-watch.teamhowe.workers.dev",
+   "pruned": 6,
+   "rate_limit_wait_seconds": 0.0,
+   "rate_limited": 0,
+   "subreddits_configured": 12,
+   "subreddits_failed": [
+    "sanfranciscohousing",
+    "marincounty"
+   ],
+   "subreddits_ok": 10,
+   "subreddits_this_run": [
+    "sanfrancisco",
+    "AskSF",
+    "bayarea",
+    "SFBayHousing",
+    "BayAreaRealEstate",
+    "sanfranciscohousing",
+    "SFHousing",
+    "OaklandCA",
+    "marincounty",
+    "SouthBay",
+    "RealEstate",
+    "FirstTimeHomeBuyer"
+   ],
+   "sweeps_this_run": [
+    "tenants in common",
+    "mortgage",
+    "open house",
+    "housing market"
+   ],
+   "transport_counts": {
+    "old_html": 0,
+    "old_search": 0,
+    "pullpush": 0,
+    "rss": 0,
+    "safari": 707
+   }
   }
  ],
- "subreddit_cursor": 2,
- "sweep_cursor": 7,
+ "subreddit_cursor": 4,
+ "sweep_cursor": 11,
  "version": 1
 }

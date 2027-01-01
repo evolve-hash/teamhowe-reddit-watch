@@ -1,6 +1,6 @@
 {
  "reviewed_by": "Claude",
- "updated_at": "2026-12-30T15:04:19Z",
+ "updated_at": "2027-01-01T04:24:54Z",
  "reviews": {
   "t3_1y8nhwo": {
    "worth_reply": false,
@@ -427,6 +427,18 @@
    "kind": "other",
    "why": "Seller opinion on buyer commission clauses, no city named. Venting about agents rather than a decision to help with.",
    "reviewed_at": "2026-12-30T15:04:19Z"
+  },
+  "t3_1yxosmp": {
+   "worth_reply": false,
+   "kind": "other",
+   "why": "NYC mover asking for neighborhood vibes near Mission Bay, no buy or rent decision stated, and already 144 comments so the thread is saturated.",
+   "reviewed_at": "2027-01-01T04:24:54Z"
+  },
+  "t3_1yxdott": {
+   "worth_reply": false,
+   "kind": "news",
+   "why": "News link about a Bay Area mall sale, not clearly San Francisco and not a buy or sell decision by a person.",
+   "reviewed_at": "2027-01-01T04:24:54Z"
   }
  }
 }
